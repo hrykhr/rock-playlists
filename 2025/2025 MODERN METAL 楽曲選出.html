@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2025 MODERN METAL 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="year-line">
+      <span class="year">2025</span>
+      <span class="year-sub">Track Selection — Evidence</span>
+    </div>
+    <h1>MODERN METAL 楽曲選出
+      <span class="en">Genre 6 — MODERN METAL</span>
+    </h1>
+    <p class="lead">2025年の <strong>MODERN METAL</strong> 最終選出10枚から、各アルバム2曲ずつ計 <strong>20曲</strong> を選出したエビデンスページ。<strong>全20曲がシングル</strong>で統一でき、バラード例外・カバー採用・2分以下の曲はいずれもゼロ。収録確認は全曲2サイト以上で行い、全10枚とも Wikipedia にアルバム単独ページがあった。Spotify プレイリストは全曲を選出アルバムの収録版で作成し、曲数と順番を読み戻して確認済み（日本での再生可否は Hiro が自分のアプリで確認する運用）。</p>
+  </header>
+
+  <div class="flow" aria-label="選出の流れ">
+    <h2>選出の流れ — 概要</h2>
+    <div class="flow-steps">
+      <div class="step">
+        <div class="num">10<small> 枚</small></div>
+        <div class="label">最終アルバム</div>
+        <div class="note">S 10枚（メタルコア5／メロデス3／ゴシック・シンフォニック2）</div>
+      </div>
+      <div class="step">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">楽曲を選出</div>
+        <div class="note">各アルバム2曲、シングルと人気曲を優先し2サイトで収録確認</div>
+      </div>
+      <div class="step">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">全曲シングル</div>
+        <div class="note">バラード例外なし、カバー採用なし、2分以下なし</div>
+      </div>
+      <div class="step">
+        <div class="num">3<small> 曲</small></div>
+        <div class="label">再生回数を確認</div>
+        <div class="note">出典付きで数字が取れたのは3曲のみ。残りは「確認できない」と明記</div>
+      </div>
+      <div class="step final">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">Spotify照合</div>
+        <div class="note">全曲アルバム収録版でプレイリスト作成、順番まで読み戻し確認済み</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="tracks">
+    <div class="sec-head">
+      <span class="sec-no">01</span>
+      <h2>選出曲 — 20曲</h2>
+      <span class="count">20 TRACKS</span>
+    </div>
+    <p class="sec-desc">アルバムの発売日順に各2曲。区分はシングルの順番。人気指標は YouTube 公式動画の再生回数を優先し、取れたものだけ出典付きで記した。</p>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th style="width:36px">#</th><th>アーティスト ／ アルバム</th><th>曲名</th><th>長さ</th><th>区分</th><th>選出根拠</th><th>出典</th></tr>
+        </thead>
+        <tbody>
+<tr>
+<td class="no-cell" data-label="No.">1</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">The Halo Effect</div><div class="album">March of the Unheard</div></td>
+<td data-label="曲名"><div class="album">Detonate</div></td>
+<td data-label="長さ"><span class="date">3:58</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">先行第1シングルで公式MVあり。再生回数は確認できない。Wikipedia＋Discogs で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=dVcLxVrhRWc" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/March_of_the_Unheard" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">2</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">The Halo Effect</div><div class="album">March of the Unheard</div></td>
+<td data-label="曲名"><div class="album">March of the Unheard</div></td>
+<td data-label="長さ"><span class="date">2:59</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">タイトル曲。ライヴ96公演のイントロテーマを基にした、バンドにとって重要な曲。再生回数は確認できない。Wikipedia＋Discogs で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=9ZG2matuCUM" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/March_of_the_Unheard" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">3</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Lacuna Coil</div><div class="album">Sleepless Empire</div></td>
+<td data-label="曲名"><div class="album">Never Dawn</div></td>
+<td data-label="長さ"><span class="date">4:49</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">『Black Anima』以来のカムバック・シングルで、バンドにとって重要な曲。公式リリックビデオあり。再生回数は確認できない。Wikipedia＋Metal Music Archives で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=ZLQiD4_OiLU" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Sleepless_Empire" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">4</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Lacuna Coil</div><div class="album">Sleepless Empire</div></td>
+<td data-label="曲名"><div class="album">Oxygen</div></td>
+<td data-label="長さ"><span class="date">3:44</span></td>
+<td class="rank-cell" data-label="区分">第4シングル</td>
+<td class="basis" data-label="選出根拠">公式MV付きシングルで、アルバム発表と同時に公開されたプロモーションの中心曲。再生回数は確認できない。Wikipedia＋Metal Music Archives で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=0Y1BqJzHPtY" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Sleepless_Empire" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">5</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Killswitch Engage</div><div class="album">This Consequence</div></td>
+<td data-label="曲名"><div class="album">Forever Aligned</div></td>
+<td data-label="長さ"><span class="date">4:05</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リードシングルで公式MVあり。再生回数は確認できない。Wikipedia＋Metal Archives で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=omcLZOCLHBI" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/This_Consequence" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">6</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Killswitch Engage</div><div class="album">This Consequence</div></td>
+<td data-label="曲名"><div class="album">I Believe</div></td>
+<td data-label="長さ"><span class="date">3:54</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">「undying hope」がテーマのアンセム型シングルで、バラードではない。再生回数は確認できない。Wikipedia＋Discogs で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=LgS-fkFOsRA" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/This_Consequence" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">7</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Architects</div><div class="album">The Sky, the Earth &amp; All Between</div></td>
+<td data-label="曲名"><div class="album">Seeing Red</div></td>
+<td data-label="長さ"><span class="date">3:40</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">サプライズ発売されたリードシングル。再生回数【第三者の数字】Popnable／Music Metrics 約11.2M（第三者集計値）。Wikipedia＋Blabbermouth で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=1YxNiEl_Fic" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/The_Sky,_the_Earth_%26_All_Between" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">8</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Architects</div><div class="album">The Sky, the Earth &amp; All Between</div></td>
+<td data-label="曲名"><div class="album">Blackhole</div></td>
+<td data-label="長さ"><span class="date">3:20</span></td>
+<td class="rank-cell" data-label="区分">第4シングル</td>
+<td class="basis" data-label="選出根拠">シネマティックな公式MV付きシングル。Sam Carter 自身が「one of my favorite songs from the album」と発言。再生回数は確認できない。Wikipedia＋Blabbermouth で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=8SoLPeFquLM" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/The_Sky,_the_Earth_%26_All_Between" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">9</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Spiritbox</div><div class="album">Tsunami Sea</div></td>
+<td data-label="曲名"><div class="album">Soft Spine</div></td>
+<td data-label="長さ"><span class="date">3:03</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">先行第1シングルで公式MVあり。YouTube公式チャンネルページ掲載の再生回数 約3.2M回。Wikipedia＋Discogs で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=80VTmBAnTSE" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Tsunami_Sea" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">10</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Spiritbox</div><div class="album">Tsunami Sea</div></td>
+<td data-label="曲名"><div class="album">Perfect Soul</div></td>
+<td data-label="長さ"><span class="date">3:59</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">第2シングルで公式MVあり。Billboard Mainstream Rock Airplay 18位。YouTube公式チャンネルページ掲載の再生回数 約6.1M回。Wikipedia＋Discogs で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=kEOctaHwmbc" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Tsunami_Sea" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">11</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Arch Enemy</div><div class="album">Blood Dynasty</div></td>
+<td data-label="曲名"><div class="album">Dream Stealer</div></td>
+<td data-label="長さ"><span class="date">4:29</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">サプライズ発売されたリードシングルで公式MVあり。再生回数は確認できない。Wikipedia＋Metal Archives で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=cJBmX5aU1DA" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Blood_Dynasty" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">12</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Arch Enemy</div><div class="album">Blood Dynasty</div></td>
+<td data-label="曲名"><div class="album">Blood Dynasty</div></td>
+<td data-label="長さ"><span class="date">3:51</span></td>
+<td class="rank-cell" data-label="区分">第3シングル</td>
+<td class="basis" data-label="選出根拠">タイトル曲。「melody and atmosphere」に寄せた曲だがバラードではない。再生回数は確認できない。Wikipedia＋Metal Archives で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=sIrRewJVeHI" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Blood_Dynasty" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">13</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Bleed from Within</div><div class="album">Zenith</div></td>
+<td data-label="曲名"><div class="album">Hands of Sin</div></td>
+<td data-label="長さ"><span class="date">4:02</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">先行第1シングルで公式MVあり。feat. Josh Middleton（Sylosis）。再生回数は確認できない。Wikipedia＋Apple Music で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=k-aixHbS1NM" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Zenith_(Bleed_from_Within_album)" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">14</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Bleed from Within</div><div class="album">Zenith</div></td>
+<td data-label="曲名"><div class="album">In Place of Your Halo</div></td>
+<td data-label="長さ"><span class="date">3:43</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">アルバム発表と同時に公開された第2シングル。バグパイプを取り入れた故郷スコットランド色の強い曲。再生回数は確認できない。Wikipedia＋Discogs で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=42-e9zFmgPA" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Zenith_(Bleed_from_Within_album)" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">15</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Epica</div><div class="album">Aspiral</div></td>
+<td data-label="曲名"><div class="album">Arcana</div></td>
+<td data-label="長さ"><span class="date">5:02</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">先行第1シングルで公式MVあり。新章の幕開け曲。再生回数は確認できない。Wikipedia＋Metal Archives で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=MOD50EoFqdg" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Aspiral_(album)" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">16</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Epica</div><div class="album">Aspiral</div></td>
+<td data-label="曲名"><div class="album">Cross the Divide</div></td>
+<td data-label="長さ"><span class="date">4:18</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">アルバム発表と同時にMV公開された第2シングルで、オープニング曲。アップテンポなアンセム。再生回数は確認できない。Wikipedia＋Metal Archives で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=fXeGXZqckF8" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Aspiral_(album)" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">17</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Orbit Culture</div><div class="album">Death Above Life</div></td>
+<td data-label="曲名"><div class="album">The Tales of War</div></td>
+<td data-label="長さ"><span class="date">5:08</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">新章の幕開けとなる第1シングルで公式MVあり。再生回数は確認できない。Wikipedia＋Blabbermouth で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=Y5SpGQMoaUU" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Death_Above_Life" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">18</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Orbit Culture</div><div class="album">Death Above Life</div></td>
+<td data-label="曲名"><div class="album">Death Above Life</div></td>
+<td data-label="長さ"><span class="date">5:29</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">タイトル曲。曲長は OTOTOY 5:29／レビューサイト 5:31 と2秒の表記差があったが、Spotify 収録版は 5:29 で OTOTOY 側と一致した。再生回数は確認できない。Wikipedia＋Blabbermouth で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=4Z5KP0qRS3M" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Death_Above_Life" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">19</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Dayseeker</div><div class="album">Creature in the Black Night</div></td>
+<td data-label="曲名"><div class="album">Pale Moonlight</div></td>
+<td data-label="長さ"><span class="date">3:40</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リードシングルで公式MVあり。2025年7月時点で全プラットフォーム合算1,000万回超のストリーミング（Blabbermouth報道）。YouTube単体の再生回数は確認できない。Wikipedia＋Blabbermouth で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=k95oDnsCu_8" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Creature_in_the_Black_Night" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">20</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Dayseeker</div><div class="album">Creature in the Black Night</div></td>
+<td data-label="曲名"><div class="album">Creature in the Black Night</div></td>
+<td data-label="長さ"><span class="date">3:49</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">タイトル曲かつ第2シングルで公式MVあり。再生回数は確認できない。Wikipedia＋Blabbermouth で収録確認。</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=X-mNYFFP1aw" target="_blank" rel="noopener">YouTube</a><a href="https://en.wikipedia.org/wiki/Creature_in_the_Black_Night" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="sec-head">
+      <span class="sec-no">02</span>
+      <h2>次点・除外メモ</h2>
+    </div>
+    <div class="notes">
+      <div class="note-card">
+        <h3>次点にした曲</h3>
+        <p>The Halo Effect「Cruel Perception」（第3シングル）・「What We Become」（第4シングル）、Lacuna Coil「Hosting the Shadow」（第3シングル、feat. Randy Blythe）・「Gravity」（第5シングル）・「In the Mean Time」（第2シングル）、Killswitch Engage「Collusion」（第3シングル）・「Aftermath」（第4シングル）、Architects「Whiplash」（第3シングル）・「Curse」（第2シングル）、Spiritbox「No Loss, No Love」（第3シングル）、Arch Enemy「Liars &amp; Thieves」（第2シングル）・「Paper Tiger」（第4シングル）、Bleed from Within「A Hope in Hell」（第3シングル）・「God Complex」（第4シングル）・「Zenith」（タイトル曲）、Epica「T.I.M.E.」（第3シングル）・「Fight to Survive – The Overview Effect」（第4シングル）、Orbit Culture「Hydra」（第3シングル）・「Nerve」（第4シングル）・「Bloodhound」（第5シングル）、Dayseeker「Crawl Back to My Coffin」（第5シングル、バンド初のロックラジオNo.1との報道）・「Shapeshift」（第3シングル）・「Bloodlust」（第4シングル）。シングルが豊作な年で、各アルバムとも先行2曲を優先した。</p>
+      </div>
+      <div class="note-card">
+        <h3>除外した曲</h3>
+        <p>Arch Enemy「Vivre Libre」は Blasphème のカバー曲のため除外。「Presage」（0:47）は2分以下の間奏曲のため除外。Bleed from Within「Edge of Infinity」はバラード色のあるクローザー、Orbit Culture「The Path I Walk」はバラード寄りのため不採用。Architects「Chandelier」と Epica「Aspiral」（タイトル曲）はバラード該当が未確認だが、いずれもシングルではなく不採用としたため影響はない。バラード例外は使わなかった。</p>
+      </div>
+      <div class="note-card">
+        <h3>人気指標について</h3>
+        <p>YouTube 公式ページ上の現在の正確な再生回数は大半の曲で直接確認できていない。数字があるものは公式チャンネルページ掲載値（Spiritbox 2曲）と第三者集計（Architects「Seeing Red」約11.2M、第三者集計と明記）、全プラットフォーム合算の報道値（Dayseeker「Pale Moonlight」）で、種別は各行に明記した。数字が確認できない曲は、シングル順位と公式MVの有無で順位付けした。</p>
+      </div>
+      <div class="note-card">
+        <h3>表記差について</h3>
+        <p>Orbit Culture「Death Above Life」の長さは OTOTOY 5:29／レビューサイト 5:31 と2秒差があったが、Spotify 収録版は 5:29 で OTOTOY 側と一致した。Bleed from Within の最終曲名は Wikipedia／Apple Music「Edge of Infinity」／Discogs 盤面「Edge of Sanity」と表記が食い違うが、不採用曲のため影響はない。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>2025年 MODERN METAL 楽曲選出エビデンス。収録確認は各行の出典2サイト以上で行った。</footer>
+</div>
+</body>
+</html>

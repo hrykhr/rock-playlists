@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2025 MODERN METAL 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="year-line">
+      <span class="year">2025</span>
+      <span class="year-sub">Album Selection — Evidence</span>
+    </div>
+    <h1>MODERN METAL 候補一覧
+      <span class="en">Genre 6 — MODERN METAL</span>
+    </h1>
+    <p class="lead">2025年の <strong>MODERN METAL</strong>（2026-11-27新設ジャンルの初回）におけるアルバム選出のエビデンスページ。棚はメタルコア／メロディック・デス／ゴシック／シンフォニックの自由競争で、配分枠は設けない。候補27枚を収集し重複除外は0件。Sランク検証の結果は <strong>S 17枚</strong>で、最終枠の上限10枚を超えたためゲートで停止した。Hiro が <strong>推薦の10枚で確定する</strong> を選択し、<strong>最終選出10枚</strong>（メタルコア5／メロデス3／ゴシック・シンフォニック2）が確定した。LANDMVRKS はラップ色による絶対除外で不適合となった。</p>
+  </header>
+
+  <div class="flow" aria-label="選出の流れ">
+    <h2>選出の流れ — 概要</h2>
+    <div class="flow-steps">
+      <div class="step">
+        <div class="num">27<small> 枚</small></div>
+        <div class="label">候補を収集</div>
+        <div class="note">2025年リリース作から候補27枚を収集（収集時 S 23／A 3／B 1）</div>
+      </div>
+      <div class="step">
+        <div class="num">0<small> 枚</small></div>
+        <div class="label">重複除外</div>
+        <div class="note">既出アルバム累積リストと照合し重複ゼロ、全27枚が残った</div>
+      </div>
+      <div class="step">
+        <div class="num">17<small> 枚</small></div>
+        <div class="label">Sランク候補を検証</div>
+        <div class="note">S判定17枚で上限10枚を超えゲート停止（A判定5枚、不適合1枚）</div>
+      </div>
+      <div class="step">
+        <div class="num">Hiro<small> 判断</small></div>
+        <div class="label">ゲート判断</div>
+        <div class="note">推薦の10枚（有名どころ中心）を提示し「推薦の10枚で確定する」を選択</div>
+      </div>
+      <div class="step final">
+        <div class="num">10<small> 枚</small></div>
+        <div class="label">最終選出</div>
+        <div class="note">S 10枚で確定（メタルコア5／メロデス3／ゴシック・シンフォニック2）</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="final">
+    <div class="sec-head">
+      <span class="sec-no">01</span>
+      <h2>最終選出 — S 10枚</h2>
+      <span class="count">10 ALBUMS</span>
+    </div>
+    <p class="sec-desc">S検証でS確定した17枚から Hiro が承認した10枚（発売日順）。全10枚とも Wikipedia にアルバム単独ページがあり、2ソース以上で検証した。いずれも絶対除外要素には該当しない。Architects の第2出典は、検証時に誤った Discogs リンクが記録されていたため、トラックリストを掲載する Blabbermouth の記事に差し替えて明記する。</p>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th style="width:36px">#</th><th>アーティスト ／ アルバム</th><th>発売日</th><th>区分</th><th>ジャンル根拠</th><th>出典</th></tr>
+        </thead>
+        <tbody>
+<tr>
+<td class="no-cell" data-label="No.">1</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">The Halo Effect</div><div class="album">March of the Unheard</div></td>
+<td data-label="発売日"><span class="date">2025-01-10</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Melodic death metal。2nd studio album, 44:06。Blabbermouth/Nuclear Blastも同日程で確認 ヨーテボリ・メロデスの正統。Coda等のインスト/コーラス曲を含む12曲構成。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/March_of_the_Unheard" target="_blank" rel="noopener">Wikipedia</a><a href="https://blabbermouth.net/news/the-halo-effect-announces-second-album-march-of-the-unheard" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">2</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Lacuna Coil</div><div class="album">Sleepless Empire</div></td>
+<td data-label="発売日"><span class="date">2025-02-14</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Gothic metal, metalcore。10th studio album, 46:41。Sonic PerspectivesもGenre: Gothic Metal ゴシック×モダンなメタルコア要素でMODERN METALのゴシック枠に適合。電子音の影響への言及はあるがエレクトロニカ盤ではない。通算表記に揺れ: ディスコグラフィ頁本文にnine studio albumsとあるが本作は10th</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Sleepless_Empire" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.sonicperspectives.com/album-reviews/lacuna-coil-sleepless-empire/" target="_blank" rel="noopener">Sonic Perspectives</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">3</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Killswitch Engage</div><div class="album">This Consequence</div></td>
+<td data-label="発売日"><span class="date">2025-02-21</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Melodic metalcore。9th studio album。Discogs Style: Metalcore 短いアルバム: 10曲・35:02。長さは短いがフルアルバムとして成立。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/This_Consequence" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.discogs.com/release/33217644-Killswitch-Engage-This-Consequence" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">4</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Architects</div><div class="album">The Sky, the Earth &amp; All Between</div></td>
+<td data-label="発売日"><span class="date">2025-02-28</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Metalcore, alternative metal。11th studio album。MODERN METALの中核であるモダン・メタルコアそのもの オリジナル・スタジオ盤。絶対除外要素なし。12曲</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Sky,_the_Earth_%26_All_Between" target="_blank" rel="noopener">Wikipedia</a><a href="https://blabbermouth.net/news/architects-share-music-video-for-new-single-blackhole" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">5</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Spiritbox</div><div class="album">Tsunami Sea</div></td>
+<td data-label="発売日"><span class="date">2025-03-07</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Metalcore, progressive metalcore, alternative metal, djent。2nd studio album。DiscogsもStyle: Metalcore, Progressive Metal 電子音/EDM的実験に言及があるがトランス/エレクトロニカ盤ではなくメタルコアが支配的。絶対除外には当たらない</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Tsunami_Sea" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.discogs.com/release/33337922-Spiritbox-Tsunami-Sea" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">6</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Arch Enemy</div><div class="album">Blood Dynasty</div></td>
+<td data-label="発売日"><span class="date">2025-03-28</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Melodic death metal。12th studio album, 42:41。Blabbermouthも12th studio albumとして報道 メロデスの代表格でMODERN METALのメロデス枠に適合。Alissa White-Gluz最後のアルバム。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Blood_Dynasty" target="_blank" rel="noopener">Wikipedia</a><a href="http://blabbermouth.net/news/arch-enemy-announces-new-album-blood-dynasty" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">7</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Bleed from Within</div><div class="album">Zenith</div></td>
+<td data-label="発売日"><span class="date">2025-04-04</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Metalcore, melodic death metal, groove metal。7th studio album, 47:10。Louderの2025年ベスト・メタルコアにも選出 メタルコア×メロデスのMODERN METALど真ん中。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Zenith_(Bleed_from_Within_album)" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.loudersound.com/features/best-metalcore-albums-2025" target="_blank" rel="noopener">Louder</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">8</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Epica</div><div class="album">Aspiral</div></td>
+<td data-label="発売日"><span class="date">2025-04-11</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Symphonic metal。9th studio album, 11曲。BlabbermouthもDutch symphonic metal titansの9thとして報道 MODERN METALのシンフォニック枠の代表格。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Aspiral_(album)" target="_blank" rel="noopener">Wikipedia</a><a href="https://blabbermouth.net/news/epica-announces-aspiral-album-shares-music-video-for-cross-the-divide-single" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">9</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Orbit Culture</div><div class="album">Death Above Life</div></td>
+<td data-label="発売日"><span class="date">2025-10-03</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Melodic death metal, groove metal。5th studio album, 53:04, 10曲 現代的グルーヴ・メロデスでMODERN METAL適合度が高い。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Death_Above_Life" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.discogs.com/release/35274214-Orbit-Culture-Death-Above-Life" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">10</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Dayseeker</div><div class="album">Creature in the Black Night</div></td>
+<td data-label="発売日"><span class="date">2025-10-24</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Wikipedia: Metalcore, post-hardcore, melodic metalcore。6th studio album。BlabbermouthもSpinefarmからの新作として報道 オルタナ・ロック要素はあるがメタルコア/ポストハードコアが支配的。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Creature_in_the_Black_Night" target="_blank" rel="noopener">Wikipedia</a><a href="https://blabbermouth.net/news/dayseeker-announces-new-album-creature-in-the-black-night" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="pool">
+    <div class="sec-head">
+      <span class="sec-no">02</span>
+      <h2>候補プール — 不採用 17枚</h2>
+      <span class="count">17 ALBUMS</span>
+    </div>
+    <p class="sec-desc">S判定だが枠外となった7枚、検証でA判定（境界）となった5枚、候補収集で A／B 判定となり S検証に進まなかった4枚、絶対除外で不適合となった1枚。</p>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th style="width:36px">#</th><th>アーティスト ／ アルバム</th><th>発売日</th><th>区分</th><th>ジャンル根拠</th><th>出典</th></tr>
+        </thead>
+        <tbody>
+<tr>
+<td class="no-cell" data-label="No.">1</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Malevolence</div><div class="album">Where Only the Truth Is Spoken</div></td>
+<td data-label="発売日"><span class="date">2025-06-20</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">S判定だが枠外で不採用。ビートダウン・ハードコア寄りで、この顔ぶれでは知名度が一段落ちるため。Wikipedia: Beatdown hardcore, metalcore, sludge metal, groove metal。4th studio album。Louder 2025ベスト・メタルコア選出 Wikipediaにアルバム単独ページはなくバンドページ＋Official Chartsで確認。11曲・約42分。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Malevolence_(band)" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.officialcharts.com/albums/malevolence-where-only-the-truth-is-spoken/" target="_blank" rel="noopener">Official Charts</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">2</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">I Prevail</div><div class="album">Violent Nature</div></td>
+<td data-label="発売日"><span class="date">2025-09-19</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">S判定だが枠外で不採用。約32分と最短級で、バンドにニューメタル／ラップ歴があり境界リスクがS内で最も高いため。Wikipedia: Genre Metalcore, heavy metal, post-hardcore。本作はクリーン担当脱退後で最もヘヴィとされる 要注意: Wikipediaの作風説明にnu metal要素への言及があり、バンド自体にラップ/ニューメタル歴がある。ただし本作自体はラップ支配的との証拠はなくメタルコアとしてS維持。短いアルバム約32分。通算枚数の数え方に違いあり: Wikipediaは4th studio album、一部媒体は5thと表記（Post Traumatic等の数え方の差とみられる）</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Violent_Nature" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.wallofsoundau.com/reviews/i-prevail-violent-nature-album-review" target="_blank" rel="noopener">Wall of Sound</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">3</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Fit for a King</div><div class="album">Lonely God</div></td>
+<td data-label="発売日"><span class="date">2025-08-01</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">S判定だが枠外で不採用。米メタルコア枠の競合で、採用5枚に譲ったため。Wikipedia: Metalcore, alternative metal, djent。8th studio album, 40:08 当初発表で13曲予定とされたが最終盤は12曲。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Lonely_God_(album)" target="_blank" rel="noopener">Wikipedia</a><a href="https://loadedradio.com/fit-for-a-king-lonely-god/" target="_blank" rel="noopener">Loaded Radio</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">4</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">We Came as Romans</div><div class="album">All Is Beautiful... Because We're Doomed</div></td>
+<td data-label="発売日"><span class="date">2025-08-22</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">S判定だが枠外で不採用。米メタルコア枠の競合で、採用5枚に譲ったため。Wikipedia: Alternative metal, metalcore。7th studio album, 41:00。Discogs Style: Metalcore 電子テクスチャはあるがトランス/エレクトロニカではない。トラック数表記に揺れ: Apple/Discogsはイントロ込み13曲、告知側リストは12曲</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/All_Is_Beautiful..._Because_We%27re_Doomed" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.discogs.com/release/34997210-We-Came-As-Romans-All-Is-BeautifulBecause-Were-Doomed" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">5</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Eluveitie</div><div class="album">Ànv</div></td>
+<td data-label="発売日"><span class="date">2025-04-25</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">S判定だが枠外で不採用。間奏3曲で実質の曲数が少なく最短級で、フォーク寄りのため。Wikipedia: Folk metal, melodic death metal, Celtic metal。9th studio album。複数レビューがGothenburg melodic death metal色の強まりを指摘 バンド史上最短級・約41分で、イントロ/間奏3曲を含む12曲。その分実質曲数は少なめだがメロデス核は明確。フォーク色はMODERN METALの範囲内と判断しS</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/%C3%80nv" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.discogs.com/release/33859239-Eluveitie-%C3%80nv" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">6</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Shadow of Intent</div><div class="album">Imperium Delirium</div></td>
+<td data-label="発売日"><span class="date">2025-06-27</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">S判定だが枠外で不採用。デスコアは棚の4分野（メタルコア／メロデス／ゴシック／シンフォニック）の外側のため。Wikipedia: Deathcore, symphonic death metal, melodic death metal。5th studio album, 54:36 シンフォニック・デスコア/メロデスでMODERN METAL適合。曲数は媒体により11曲/12曲表記に揺れあり。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Imperium_Delirium" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.musicscenemedia.com/shadow-of-intent-releases-new-album-imperium-delirium-and-hell-followed-with/" target="_blank" rel="noopener">musicscenemedia.com</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">7</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Blackbriar</div><div class="album">A Thousand Little Deaths</div></td>
+<td data-label="発売日"><span class="date">2025-08-22</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">S判定だが枠外で不採用。新進バンドで実績・知名度が最も薄く、Wikipediaのアルバム頁もないため。Nuclear Blast公式: Dutch symphonic metal bandの新作。Discogs Style: Gothic Metal, Symphonic Metal。10曲・約43分、3rd full-length Wikipediaでは確認できない（アルバム単独ページを確認できず、レーベル公式Nuclear BlastとDiscogs/Tuonelaで確認）。発売日は公式2025-08-22を採用（Metal TempleレビューにAug 28表記あり、公式を優先）。ゴシック/シンフォニック適合は明確でSだが、実績・知名度は候補中最下位層</td>
+<td data-label="出典"><div class="sources"><a href="https://www.nuclearblast.com/blogs/news/blackbriar-announce-new-album-a-thousand-little-deaths" target="_blank" rel="noopener">nuclearblast.com</a><a href="https://www.discogs.com/master/3953513-BlackBriar-A-Thousand-Little-Deaths" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">8</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Amorphis</div><div class="album">Borderland</div></td>
+<td data-label="発売日"><span class="date">2025-09-26</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">検証でA判定（境界）。Metal Epidemic: Melodic Death Metal, Progressive Metal。Discogs: Melodic Death Metal, Folk Metal, Progressive Metal。ただしLouder/Prog文脈ではプログ・メタル、ポップロック寄りの曲やディスコ的なDancing Shadowも指摘 Wikipediaでは確認できない（アルバム単独ページを確認できず、Blabbermouth等で確認）。15th studio album。メロデス要素はあるがプログ/メロディック・ロック色が支配的でMODERN METALの現代性・攻撃性からは外れるためA（境界例）。フォーク/プログ寄り</td>
+<td data-label="出典"><div class="sources"><a href="https://blabbermouth.net/news/amorphis-shares-music-video-for-the-lantern-from-borderland-album" target="_blank" rel="noopener">Blabbermouth</a><a href="https://www.discogs.com/release/35217736-Amorphis-Borderland" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">9</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Paradise Lost</div><div class="album">Ascension</div></td>
+<td data-label="発売日"><span class="date">2025-09-19</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">検証でA判定（境界）。Wikipedia: Gothic metal, death-doom。17th studio album, 51:02 ゴシック枠には入るがドゥーム/デスドゥームの遅重さが支配的で、MODERN METALの現代的アグレッションとは距離があるためA（境界例）。通算枚数に違い: 一部データベースは18thと数える（再録盤Icon 30の数え方の差）。前作的オリジナル新曲盤としてはObsidian以来</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Ascension_(Paradise_Lost_album)" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.metalkingdom.net/album/paradise-lost-ascension-188771" target="_blank" rel="noopener">metalkingdom.net</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">10</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Cradle of Filth</div><div class="album">The Screaming of the Valkyries</div></td>
+<td data-label="発売日"><span class="date">2025-03-21</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">検証でA判定（境界）。Wikipedia: Extreme metal。14th studio album, 56:13。Metal Kingdom: Symphonic Black Metal, Gothic Metal シンフォニック/ゴシック要素はあるが核はクラシックなシンフォニック・ブラック/エクストリーム・メタルで、王道寄り。MODERN METALの『現代的なもの』基準からは境界のためA。除外要素なし</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Screaming_of_the_Valkyries" target="_blank" rel="noopener">Wikipedia</a><a href="http://blabbermouth.net/news/cradle-of-filth-announces-new-album-the-screaming-of-the-valkyries-shares-new-single-to-live-deliciously" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">11</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Katatonia</div><div class="album">Nightmares as Extensions of the Waking State</div></td>
+<td data-label="発売日"><span class="date">2025-06-06</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">検証でA判定（境界）。Blabbermouth/Napalm: melancholic heaviness、プログレ要素。MetalMusicArchives: Alternative Metal。10曲・約45分 Wikipediaでは確認できない（アルバム単独ページを確認できず、バンド頁/ディスコグラフィ頁とBlabbermouthで確認）。通算枚数に違い: Wikipediaバンド頁は13th、一部データベースは14thと表記。ゴシック/ドゥーム系ではあるがメランコリックなオルタナ/プログ色が支配的でMODERN METAL適合は弱くA（境界例）</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Katatonia" target="_blank" rel="noopener">Wikipedia</a><a href="http://blabbermouth.net/news/katatonia-announces-new-lineup-and-upcoming-album-nightmares-as-extensions-of-the-waking-state" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">12</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Lord of the Lost</div><div class="album">Opvs Noir Vol. 1</div></td>
+<td data-label="発売日"><span class="date">2025-08-08</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">検証でA判定（境界）。Wikipedia: Gothic rock, gothic metal, industrial rock, glam rock。Napalm側はDark Wave Metalと表現。11曲 Wikipediaにアルバム単独ページはなくバンド頁ディスコグラフィ＋Napalm系報道で確認。ゴシック枠には入るがインダストリアル/ダークウェイヴ/グラム色が強くメタル度は相対的に弱いためA。33曲3部作のVol.1である点も注記（単独スタジオ盤としては成立）。電子/インダストリアル要素はトランス/エレクトロニカ除外には直結しない</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Lord_of_the_Lost" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.metal-rules.com/2025/03/06/lord-of-the-lost-unveils-new-album-trilogy-beginning-with-opvs-noir-vol-1/" target="_blank" rel="noopener">metal-rules.com</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">13</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Sleep Token</div><div class="album">Even in Arcadia</div></td>
+<td data-label="発売日"><span class="date">2025-05-09</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">候補収集でA判定。2025年最大級の話題作だが、ポップ／R&B色が強くジャンル適合はAどまりとした。Wikipedia: Genres Alternative metal, pop, R&amp;B, djent, progressive metal; 4th studio album, RCA</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Even_in_Arcadia" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">14</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Sleep Theory</div><div class="album">Afterglow</div></td>
+<td data-label="発売日"><span class="date">2025-05-16</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">候補収集でA判定。AllMusic: Styles Alternative Metal, Metalcore, Post-Hardcore; Discogs: Style Metalcore. Debut studio album, Epitaph</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Afterglow_(Sleep_Theory_album)" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.allmusic.com/album/afterglow-mw0004469866" target="_blank" rel="noopener">allmusic.com</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">15</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Thornhill</div><div class="album">Bodies</div></td>
+<td data-label="発売日"><span class="date">2025-04-04</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">候補収集でA判定。Wikipedia: Genres Nu metalcore, alternative metal, progressive metalcore; Australian alternative metal band, 3rd studio album, UNFD. ARIA Best Hard Rock or Heavy Metal Album受賞</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Bodies_(Thornhill_album)" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">16</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Lorna Shore</div><div class="album">I Feel the Everblack Festering Within Me</div></td>
+<td data-label="発売日"><span class="date">2025-09-12</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">候補収集でB判定（デスコア）。Wikipedia: Genre Deathcore, symphonic deathcore, extreme metal; 5th studio album, Century Media. Band genres include symphonic metal, metalcore (early)</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/I_Feel_the_Everblack_Festering_Within_Me" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">17</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">LANDMVRKS</div><div class="album">The Darkest Place I've Ever Been</div></td>
+<td data-label="発売日"><span class="date">2025-04-25</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">除外</span></td>
+<td class="basis" data-label="ジャンル根拠">ラップ色が強く、絶対除外（ミクスチャー／ニューメタル）に該当するため不適合。Wikipedia上のバンドジャンルは Metalcore, nu metal。Discogs Style: Metalcoreで4th studio albumだが、複数レビューがヒップホップ・ビートとフランス語ラップの多用を指摘 絶対除外フラグ: Creatureはhip-hop beat+French rapで始まり、Blood Red、Sombre 16、Deep Inferno等複数曲でラップが支配的。Distorted SoundはLinkin Park『Hybrid Theory』への回帰とも評述。マニュアルの『メタルコアでもラップ色が強いものはミクスチャーとして絶対除外』に抵触するため不適合。Wikipediaにアルバム単独ページはなくバンドページで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Landmvrks" target="_blank" rel="noopener">Wikipedia</a><a href="https://distortedsoundmag.com/album-review-the-darkest-place-ive-ever-been-landmvrks/" target="_blank" rel="noopener">distortedsoundmag.com</a></div></td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="sec-head">
+      <span class="sec-no">03</span>
+      <h2>判定メモ</h2>
+    </div>
+    <div class="notes">
+      <div class="note-card">
+        <h3>ゲートと Hiro の判断</h3>
+        <p>S判定が17枚で最終枠（5〜10枚）の上限を超えたため停止。有名どころを中心に推薦の10枚を提示し、Hiro は <strong>「推薦の10枚で確定する」</strong> を選択した。落とした7枚はいずれもS判定であり、品質ではなく枠の競争で外れた。これは今回限りの絞り込みであり、恒常ルールの変更ではない。</p>
+      </div>
+      <div class="note-card">
+        <h3>MELODIC POWER &amp; TRADITIONAL METAL との境界</h3>
+        <p>王道クラシックメタル／パワーメタル（クラシック寄りのシンフォニックを含む）は MELODIC POWER 側に残すのが新ジャンル設立時の線引き。Paradise Lost、Amorphis、Cradle of Filth、Katatonia、Lord of the Lost はドゥーム／クラシック色が強く、検証でA判定（境界）とした。Epica『Aspiral』は前ジャンルでは候補収集でA（シンフォニック）だったが、本ジャンルのシンフォニック枠の代表格としてSで採用した。</p>
+      </div>
+      <div class="note-card">
+        <h3>Sleep Token の扱い</h3>
+        <p>『Even in Arcadia』は2025年最大級の話題作だが、ポップ／R&B／オルタナ色が支配的で、ジャンル適合の観点ではA判定とした。話題性だけでSに上げることはしなかった。</p>
+      </div>
+      <div class="note-card">
+        <h3>Dynazty について</h3>
+        <p>前ジャンル MELODIC POWER で「現代的メロディック・メタル色が強く A」とされ本ジャンルの候補に残ると記録された Dynazty『Game of Faces』は、今回の候補収集には入らなかった（メロディック寄りで本棚の収集対象外と判断された）。記録との差異として明記する。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>2025年 MODERN METAL アルバム選出エビデンス。発売日とジャンル適合は各行の出典で確認。再生回数等の第三者集計は第三者集計と明記している。</footer>
+</div>
+</body>
+</html>
