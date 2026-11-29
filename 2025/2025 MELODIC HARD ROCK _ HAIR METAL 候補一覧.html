@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2025 MELODIC HARD ROCK / HAIR METAL 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="year-line">
+      <span class="year">2025</span>
+      <span class="year-sub">Album Selection — Evidence</span>
+    </div>
+    <h1>MELODIC HARD ROCK / HAIR METAL 候補一覧
+      <span class="en">Genre 7 — MELODIC HARD ROCK / HAIR METAL</span>
+    </h1>
+    <p class="lead">2025年の <strong>MELODIC HARD ROCK / HAIR METAL</strong>（2023年新設のジャンル）におけるアルバム選出のエビデンスページ。候補32枚を収集し、2025年の他ジャンルで採用済みの6枚を重複除外、Sランク検証で10枚が確定した。ところが楽曲選出の段階で <strong>Deraps『Viva Rock N' Roll』のアルバム本編が Spotify に未収録</strong>と判明し、ゲートで停止。Hiro が A候補だった <strong>FM『Brotherhood』の昇格</strong>を選択し、最終選出10枚が確定した。なおベンチマークの H.E.A.T、Treat、W.E.T. はいずれも HARD ROCK 側で採用済みで、2024年の Nestor／Eclipse と同じ構図になった。</p>
+  </header>
+
+  <div class="flow" aria-label="選出の流れ">
+    <h2>選出の流れ — 概要</h2>
+    <div class="flow-steps">
+      <div class="step">
+        <div class="num">32<small> 枚</small></div>
+        <div class="label">候補を収集</div>
+        <div class="note">Rush On Rock／Sleaze Roxx／Melodic Rock.it の年間リストから候補32枚を収集</div>
+      </div>
+      <div class="step">
+        <div class="num">6<small> 枚</small></div>
+        <div class="label">重複除外</div>
+        <div class="note">H.E.A.T、Treat、W.E.T.、Battle Beast、Alice Cooper、Buckcherry は2025年の他ジャンルで採用済み</div>
+      </div>
+      <div class="step">
+        <div class="num">10<small> 枚</small></div>
+        <div class="label">Sランク検証</div>
+        <div class="note">発売年とジャンル適合を2ソース以上で確認し、S 10枚が確定</div>
+      </div>
+      <div class="step">
+        <div class="num">1<small> 件</small></div>
+        <div class="label">ゲート発生</div>
+        <div class="note">Deraps が Spotify 未収録と判明し停止。Hiro が FM『Brotherhood』の昇格を選択</div>
+      </div>
+      <div class="step final">
+        <div class="num">10<small> 枚</small></div>
+        <div class="label">最終選出</div>
+        <div class="note">S 9枚＋昇格1枚で最終選出10枚が確定</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="final">
+    <div class="sec-head">
+      <span class="sec-no">01</span>
+      <h2>最終選出 — 10枚</h2>
+      <span class="count">10 ALBUMS</span>
+    </div>
+    <p class="sec-desc">S検証で確定した9枚と、ゲートで Hiro が昇格を選択した FM の1枚（発売日順）。発売年とジャンル適合はいずれも2ソース以上で検証した。FM は日本盤（Avalon）も同日発売されている。</p>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th style="width:36px">#</th><th>アーティスト ／ アルバム</th><th>発売日</th><th>区分</th><th>ジャンル根拠</th><th>出典</th></tr>
+        </thead>
+        <tbody>
+<tr>
+<td class="no-cell" data-label="No.">1</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Crazy Lixx</div><div class="album">Thrill of the Bite</div></td>
+<td data-label="発売日"><span class="date">2025-02-14</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">本ジャンルのベンチマークバンドそのもの（hair metal / hard rock）。通算8枚目・10曲。Rush On Rock 年間1位、Sleaze Roxx 読者投票3位。発売日は Wikipedia＋MetalTalk＋Discogs で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/reviews/crazy-lixx-thrill-of-the-bite/" target="_blank" rel="noopener">Sleaze Roxx レビュー</a><a href="https://bravewords.com/news/crazy-lixx-to-release-thrill-of-the-bite-album-in-february-midnight-rebels-single-and-music-video-out-now/" target="_blank" rel="noopener">Bravewords</a><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">2</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Streetlight</div><div class="album">Night Vision</div></td>
+<td data-label="発売日"><span class="date">2025-03-14</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">スウェーデンの AOR／メロディック・ロック、通算2枚目・10曲。発売日は Metal Temple＋MyGlobalMind＋Heavy Metal Resource で確認。Melodic Rock.it 年間トップ10<span class="flag"><b>境界メモ:</b> ソースのジャンル表記は一貫して「AOR/Melodic Rock」で本ジャンル内では最もAOR寄り。ただし美旋律とコーラスの支配という本ジャンルの定義に合致するため S に留めた</span></td>
+<td data-label="出典"><div class="sources"><a href="https://www.fireworks-magazine.com/post/streetlight-announce-new-studio-album-night-vision-out-on-march-14th-via-frontiers-music-srl" target="_blank" rel="noopener">Fireworks Magazine</a><a href="https://bravewords.com/news/streetlight-release-captured-in-the-night-music-video-3/" target="_blank" rel="noopener">Bravewords</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">3</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Gotthard</div><div class="album">Stereo Crush</div></td>
+<td data-label="発売日"><span class="date">2025-03-21</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">スイスのメロディック・ハードロックの重鎮、通算14枚目・12曲。Wikipedia にアルバム単独ページあり。Rush On Rock 年間5位、Melodic Rock.it 年間トップ10。収録の「Drive My Car」は Beatles のカバー（楽曲選出で回避）</td>
+<td data-label="出典"><div class="sources"><a href="https://bravewords.com/news/gotthard-release-thunder-lightning-single-and-music-video-stereo-crush-album-details-revealed/" target="_blank" rel="noopener">Bravewords</a><a href="https://ghostcultmag.com/gotthard-share-their-single-and-video-rusty-rose-new-album-coming-soon/" target="_blank" rel="noopener">Ghost Cult</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">4</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Harem Scarem</div><div class="album">Chasing Euphoria</div></td>
+<td data-label="発売日"><span class="date">2025-04-25</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">カナダのメロディック・ロックの伝説級バンド、5年ぶりの新作・10曲で本ジャンルの中核。AllMusic Release Info（Frontiers FRCD 1481、Studio Recording）＋MetalTalk で発売日確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.allmusic.com/album/release/chasing-euphoria-mr0006635667" target="_blank" rel="noopener">AllMusic</a><a href="https://www.metaltalk.net/harem-scarem-melodic-rock-icons-unleash-first-album-in-five-years.php" target="_blank" rel="noopener">MetalTalk</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">5</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Ready To Strike</div><div class="album">First Bite</div></td>
+<td data-label="発売日"><span class="date">2025-04-25</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">米シラキュースの若手による自主制作デビュー作。80年代ヘアメタルの再現度と曲の強さが評価され、Sleaze Roxx 年間トップ10の第1位（H.E.A.T を抑えた）<span class="flag"><b>注記:</b> Wikipedia では確認できない（Sleaze Roxx、Heavy Harmonies、Rockum で確認）</span></td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxxs-top-ten-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">6</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Giant</div><div class="album">Stand and Deliver</div></td>
+<td data-label="発売日"><span class="date">2025-05-16</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">Kent Hilli 期2作目・11曲。Dangerdog のジャンル表記は Melodic Hard Rock/AOR。Rush On Rock 年間10位。発売日は Wikipedia＋Sleaze Roxx＋Blabbermouth で確認<span class="flag"><b>境界メモ:</b> AOR の名門だが、Dann Huff 由来のギターの厚みを持つメロディック・ロックであり本ジャンルに留めた。バラード「Time To Call It Love」は楽曲選出で回避</span></td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/reviews/giant-stand-and-deliver/" target="_blank" rel="noopener">Sleaze Roxx レビュー</a><a href="https://dangerdog.com/2025-music-reviews/giant-stand-and-deliver.php" target="_blank" rel="noopener">Dangerdog</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">7</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Babylon A.D.</div><div class="album">When the World Stops</div></td>
+<td data-label="発売日"><span class="date">2025-09-01</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">80年代ヘアメタル出身のベテラン、通算11枚目・11曲（51:33）。CD先行 9/1・配信 9/26 と媒体で日付がずれるため CD の 9/1 を採用。発売年2025は Sleaze Roxx＋Metalheads Forever＋Qobuz で確定</td>
+<td data-label="出典"><div class="sources"><a href="https://mhf-mag.com/babylon-a-d-when-the-world-stops/" target="_blank" rel="noopener">Metalheads Forever</a><a href="https://sleazeroxx.com/premiere-of-babylon-a-d-s-video-for-their-new-single-love-is-cruel-on-sleaze-roxx/" target="_blank" rel="noopener">Sleaze Roxx</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">8</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">FM</div><div class="album">Brotherhood</div></td>
+<td data-label="発売日"><span class="date">2025-09-05</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">S（昇格）</span></td>
+<td class="basis" data-label="ジャンル根拠">Steve Overland 率いる英国メロディック・ロックの重鎮、通算15枚目・11曲。Deraps の Spotify 未収録に伴うゲートで、A候補から Hiro が昇格を選択。発売日は Discogs＋Metal Express Radio＋Get Ready To Rock で確認。Rush On Rock 年間9位</td>
+<td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/35069042-FM-Brotherhood-%E3%83%96%E3%83%A9%E3%82%B6%E3%83%95%E3%83%83%E3%83%89-?srsltid=AfmBOoqRiYbruWlKbI4jwgEAvv-mBqd5MCUeZrhygjds44AqJrTwhVg1" target="_blank" rel="noopener">Discogs</a><a href="https://blabbermouth.net/news/british-melodic-rockers-fm-announce-new-album-brotherhood" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">9</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Shiraz Lane</div><div class="album">In Vertigo</div></td>
+<td data-label="発売日"><span class="date">2025-10-24</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">フィンランドのハードロック、10曲。Rush On Rock 年間3位、Sleaze Roxx クルー年間5位圏。発売日は MetalTalk＋Discogs＋Music Life Magazine で確認<span class="flag"><b>境界メモ:</b> レーベルは「pop-metal」と表現し現代的なポップ色があるが、Rush On Rock が「sleaze-soaked Scandi melodic rock」と評した通り美旋律とコーラスが支配的で本ジャンルに留めた</span></td>
+<td data-label="出典"><div class="sources"><a href="https://www.metaltalk.net/album-review-shiraz-lane-in-vertigo-is-pop-rock-fusion-at-its-very-best.php" target="_blank" rel="noopener">MetalTalk</a><a href="https://www.discogs.com/release/35493079-Shiraz-Lane-In-Vertigo?srsltid=AfmBOoqzkGQldnIRIDgTiALe-fA0mJcsQ4luIMfgJbUp0kE2qXP3ySaO" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">10</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Midnite City</div><div class="album">Bite the Bullet</div></td>
+<td data-label="発売日"><span class="date">2025-11-21</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-s">S</span></td>
+<td class="basis" data-label="ジャンル根拠">元 Tigertailz の Rob Wylde 率いる英国メロディック・ハードロック、11曲。Heavy Harmonies の分類は Melodic Hard Rock。Pride &amp; Joy Music の2025年11月度セールスチャート1位。Melodic Rock.it 年間トップ10。日本盤は 11-19（Avalon）。発売日は Discogs＋CDJapan＋Heavy Harmonies で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/35733778-Midnite-City-Bite-The-Bullet" target="_blank" rel="noopener">Discogs</a><a href="https://heavyharmonies.com/cgi-bin/glamcd.cgi?BandNum=7989&amp;CDName=Bite%20the%20Bullet" target="_blank" rel="noopener">Heavy Harmonies</a></div></td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="pool">
+    <div class="sec-head">
+      <span class="sec-no">02</span>
+      <h2>候補プール — 不採用</h2>
+      <span class="count">29 ALBUMS</span>
+    </div>
+    <p class="sec-desc">最終10枚以外の候補・参考候補の一覧。重複除外の6枚、S検証まで進んだ Deraps、A／B候補と対象外を含む。区分は収集・検証段階の評価で、最終選出には至らなかった理由を根拠欄に記した。</p>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th style="width:36px">#</th><th>アーティスト ／ アルバム</th><th>発売日</th><th>区分</th><th>ジャンル根拠</th><th>出典</th></tr>
+        </thead>
+        <tbody>
+<tr class="group-row"><td colspan="6">重複除外 — 2025年の他ジャンルで採用済み（6枚）</td></tr>
+<tr>
+<td class="no-cell" data-label="No.">1</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">H.E.A.T</div><div class="album">Welcome to the Future</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">重複</span></td>
+<td class="basis" data-label="ジャンル根拠">本ジャンルのベンチマークだが、2025年 HARD ROCK で先に採用済み。2024年の Nestor／Eclipse と同じパターン</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">2</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Treat</div><div class="album">The Wild Card</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">重複</span></td>
+<td class="basis" data-label="ジャンル根拠">ベンチマークだが、2025年 HARD ROCK で採用済み</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">3</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">W.E.T.</div><div class="album">Apex</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">重複</span></td>
+<td class="basis" data-label="ジャンル根拠">Rush On Rock 年間3位級の評価だったが、2025年 HARD ROCK で採用済み</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">4</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Battle Beast</div><div class="album">Steelbound</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">重複</span></td>
+<td class="basis" data-label="ジャンル根拠">2025年 MELODIC POWER &amp; TRADITIONAL METAL で採用済み</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxxs-top-ten-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">5</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Alice Cooper</div><div class="album">The Revenge of Alice Cooper</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">重複</span></td>
+<td class="basis" data-label="ジャンル根拠">2025年 MAINSTREAM ROCK / ARENA HEROES で採用済み</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-readers-top-20-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 読者</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">6</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Buckcherry</div><div class="album">Roar Like Thunder</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">重複</span></td>
+<td class="basis" data-label="ジャンル根拠">2025年 HARD ROCK で採用済み</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-readers-top-20-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 読者</a></div></td>
+</tr>
+<tr class="group-row"><td colspan="6">S検証済み — ゲートで不採用（1枚）</td></tr>
+<tr>
+<td class="no-cell" data-label="No.">7</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Deraps</div><div class="album">Viva Rock N' Roll</div></td>
+<td data-label="発売日"><span class="date">2025-05-23</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">S→不採用</span></td>
+<td class="basis" data-label="ジャンル根拠">Van Halen 直系のパーティ・ハードロックで S 検証は通過（AllMusic＋CDJapan＋Discogs で発売日確認、Sleaze Roxx 年間8位）。本編11曲・48分<span class="flag"><b>不採用理由:</b> Spotify には発売前の先行シングル3曲しかなく、アルバム本編のエントリが存在しない。残りの収録曲も個別検索で不在を確認。シングル版での代用はルール上できないため、Hiro の判断で FM と入れ替えた</span></td>
+<td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/34238533-Deraps-Viva-Rock-n-Roll?srsltid=AfmBOooLPwWYnp_4TBV_n_hCHE0gyZL-EMKwqyM0KBz13rY5DIPkxNen" target="_blank" rel="noopener">Discogs</a><a href="https://heavyharmonies.com/cgi-bin/glamcd.cgi?BandNum=9774&amp;CDName=Viva+Rock+N%27+Roll&amp;Letter=A" target="_blank" rel="noopener">Heavy Harmonies</a><a href="https://sleazeroxx.com/deraps-unveil-lyric-video-for-new-track-setting-sun/" target="_blank" rel="noopener">Sleaze Roxx</a></div></td>
+</tr>
+<tr class="group-row"><td colspan="6">A候補 — 不採用（7枚）</td></tr>
+<tr>
+<td class="no-cell" data-label="No.">8</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Honeymoon Suite</div><div class="album">Wake Me Up When the Sun Goes Down</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">カナダのAORベテラン。Rush On Rock 年間6位。AOR色が強く、最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">9</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">First Light</div><div class="album">Elemental</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">Rush On Rock 年間2位だが、Asia／FM 系の純AORで本ジャンルのギター色が薄い</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">10</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">The Switch</div><div class="album">No Way Out</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">Rush On Rock 年間7位の洗練AOR。最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">11</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Alliance</div><div class="album">Before Our Eyes</div></td>
+<td data-label="発売日"><span class="date">2025-03-28</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">Frontiers のメロディック・ハードロック・スーパーグループ。品質は高いが最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">12</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Cassidy Paris</div><div class="album">Bittersweet</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">女性フロント、Lita Ford 系。Rush On Rock 年間8位。最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">13</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Sleazy Sweet</div><div class="album">Sleazy Party</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">ポーランドのグラム新鋭。Sleaze Roxx 年間3位と評価は高いが、最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxxs-top-ten-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">14</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Angeline</div><div class="album">Rhythm of One</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A</span></td>
+<td class="basis" data-label="ジャンル根拠">スウェーデンのメロディック・ロック。最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-crew-members-top-five-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx クルー</a></div></td>
+</tr>
+<tr class="group-row"><td colspan="6">A（境界）— 他ジャンル側と判定（2枚）</td></tr>
+<tr>
+<td class="no-cell" data-label="No.">15</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Thundermother</div><div class="album">Dirty &amp; Divine</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A（境界）</span></td>
+<td class="basis" data-label="ジャンル根拠">Sleaze Roxx 年間2位だが、作風はブルース色のあるストレート・ハードロックで HARD ROCK 側の境界と判定</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxxs-top-ten-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">16</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Dynazty</div><div class="album">Game of Faces</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-a">A（境界）</span></td>
+<td class="basis" data-label="ジャンル根拠">疾走・ツーバス要素が強く MELODIC POWER 側の境界と判定。同ジャンルでは選出済みのため本ジャンルでは採らない</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-crew-members-top-five-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx クルー</a></div></td>
+</tr>
+<tr class="group-row"><td colspan="6">B候補・対象外（13枚）</td></tr>
+<tr>
+<td class="no-cell" data-label="No.">17</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Dirty Skirty</div><div class="album">Aces in Your Faces</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">Sleaze Roxx 年間7位だが、アルバムがストリーミング未配信で Spotify プレイリスト化が困難</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxxs-top-ten-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">18</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Gyasi</div><div class="album">Here Comes the Good Part</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">グラム・ロック寄りの境界で本ジャンルの中心からは外れる</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-readers-top-20-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 読者</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">19</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Love/Hate</div><div class="album">Punk Rock Fiesta!</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">パンク色が強く本ジャンルの美旋律の定義から外れる</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-readers-top-20-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 読者</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">20</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Razorbats</div><div class="album">Anthems of a Lost Century</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">グラムパンク寄りで本ジャンルの中心からは外れる</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-crew-members-top-five-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx クルー</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">21</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Animalyze</div><div class="album">Powerhouse</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">デンマークのグラムメタル。評価エビデンスが薄く最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-crew-members-top-five-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx クルー</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">22</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Overdrivers</div><div class="album">Glory or Nothing</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">AC/DC 型で HARD ROCK 側の境界と判定</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-readers-top-20-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 読者</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">23</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Cheap Trick</div><div class="album">All Washed Up</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">パワーポップで MAINSTREAM 側の境界と判定</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-readers-top-20-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 読者</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">24</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Heart Line</div><div class="album">Falling Heaven</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">フランスのAOR。エビデンスが薄く最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">25</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Caught in Action</div><div class="album">Out of the Cold</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">欧州AOR。エビデンスが薄く最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://rushonrock.com/2025/12/21/the-best-melodic-rock-albums-of-2025/amp/" target="_blank" rel="noopener">Rush On Rock 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">26</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">BlitZ</div><div class="album">Rock City Symphony</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">英メロディック・ハードロック。エビデンスが薄く最終枠には至らなかった</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-crew-members-top-five-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx クルー</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">27</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Ginevra</div><div class="album">Beyond Tomorrow</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-b">B</span></td>
+<td class="basis" data-label="ジャンル根拠">女性フロントのメロディック・メタルで MELODIC POWER／MODERN 側の境界と判定</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-crew-members-top-five-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx クルー</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">28</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Notörious</div><div class="album">Notörious</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">対象外</span></td>
+<td class="basis" data-label="ジャンル根拠">EP のため選出対象外</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-readers-top-20-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 読者</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">29</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Kickin Valentina</div><div class="album">Raw Trax, B-Sides and Bootlegs</div></td>
+<td data-label="発売日"><span class="date">2025</span></td>
+<td class="rank-cell" data-label="区分"><span class="badge badge-down">対象外</span></td>
+<td class="basis" data-label="ジャンル根拠">コンピレーションのため選出対象外</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxx-readers-top-20-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 読者</a></div></td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="sec-head">
+      <span class="sec-no">03</span>
+      <h2>判定メモ</h2>
+    </div>
+    <div class="notes">
+      <div class="note-card">
+        <h3>ゲートと Hiro の判断</h3>
+        <p>S検証では Deraps を含む10枚で上限ちょうどに収まりゲートなしの見込みだったが、Spotify のアルバム確認で <strong>Deraps『Viva Rock N' Roll』の本編が未収録</strong>（先行シングル3曲のみ）と判明した。アルバムは Heavy Harmonies／Discogs／Sleaze Roxx／MyGlobalMind で本編11曲を確認済みで、作品自体の検証は問題ない。ただし Hiro のルール「必ず選出アルバムの収録版を使う。見つからなければ勝手に別版を入れず報告する」に従って停止し、Hiro が <strong>A候補の FM『Brotherhood』の昇格</strong>を選択した。FM は Spotify に本編11曲が揃っていることを確認済み。</p>
+      </div>
+      <div class="note-card">
+        <h3>ベンチマークの行方</h3>
+        <p>本ジャンルのベンチマークである <strong>H.E.A.T、Treat は2024年に続いて今年も HARD ROCK 側で採用</strong>され、W.E.T. も同ジャンルに回った。2024年の Nestor／Eclipse と同じ構図で、棚の中心バンドが骨太な年は HARD ROCK に寄る傾向が続いている。代わって今年の棚は Crazy Lixx（ベンチマーク）と、Gotthard、Harem Scarem、Giant、FM というベテラン勢が軸になった。</p>
+      </div>
+      <div class="note-card">
+        <h3>HARD ROCK／MELODIC POWER との境界</h3>
+        <p>美旋律とコーラスの華やかさが支配的なら本ジャンル、骨太リフやブルース／クラシック色が支配的なら HARD ROCK、パワーメタル的疾走は MELODIC POWER という基準で判定した。Streetlight と FM はAOR寄りだが旋律支配で本ジャンルに残し、Thundermother（ブルース色のストレート・ハードロック）は HARD ROCK 側、Dynazty（疾走・ツーバス）は MELODIC POWER 側と判定して本ジャンルでは採らなかった。</p>
+      </div>
+      <div class="note-card">
+        <h3>Ready To Strike の検証について</h3>
+        <p>Sleaze Roxx の年間トップ10で第1位となったデビュー作だが、<strong>Wikipedia では確認できない</strong>。発売日と作品情報は Sleaze Roxx のレビュー、Heavy Harmonies、Rockum の3ソースで確認した。自主制作盤のため大手データベースへの収録が薄いケースで、確認できないことは明記して採用している。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>2025年 MELODIC HARD ROCK / HAIR METAL アルバム選出エビデンス。発売日とジャンル適合は各行の出典で確認。再生回数等の第三者集計は第三者集計と明記している。</footer>
+</div>
+</body>
+</html>

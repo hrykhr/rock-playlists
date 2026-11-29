@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2025 MELODIC HARD ROCK / HAIR METAL 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="year-line">
+      <span class="year">2025</span>
+      <span class="year-sub">Track Selection — Evidence</span>
+    </div>
+    <h1>MELODIC HARD ROCK / HAIR METAL 楽曲選出
+      <span class="en">Genre 7 — MELODIC HARD ROCK / HAIR METAL</span>
+    </h1>
+    <p class="lead">2025年の <strong>MELODIC HARD ROCK / HAIR METAL</strong> 最終選出10枚から、各アルバム2曲ずつ計 <strong>20曲</strong> を選出したエビデンスページ。<strong>20曲中18曲がシングル</strong>（うち第1シングル5曲）で、残り2曲はレビューでハイライトされた人気曲。バラード例外・カバー採用・2分以下の曲はいずれもゼロ。収録確認は選出アルバムのトラックリストと Web の2ソース以上で行った。Spotify プレイリストは全曲を選出アルバムの収録版で作成し、曲数と順番を読み戻して確認済み（日本での再生可否は Hiro が自分のアプリで確認する運用）。</p>
+  </header>
+
+  <div class="flow" aria-label="選出の流れ">
+    <h2>選出の流れ — 概要</h2>
+    <div class="flow-steps">
+      <div class="step">
+        <div class="num">10<small> 枚</small></div>
+        <div class="label">最終アルバム</div>
+        <div class="note">S 9枚＋FM昇格1枚（Deraps は Spotify 未収録で入替）</div>
+      </div>
+      <div class="step">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">楽曲を選出</div>
+        <div class="note">各アルバム2曲、シングルと人気曲を優先し収録を確認</div>
+      </div>
+      <div class="step">
+        <div class="num">18<small> 曲</small></div>
+        <div class="label">シングル</div>
+        <div class="note">第1シングル5曲を含む。バラード例外なし、カバー採用なし、2分以下なし</div>
+      </div>
+      <div class="step">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">公式動画を確認</div>
+        <div class="note">公式MV／リリックビデオの有無を確認。再生回数の正確な数字は取得できなかったため記載しない</div>
+      </div>
+      <div class="step final">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">Spotify照合</div>
+        <div class="note">全曲アルバム収録版でプレイリスト作成、順番まで読み戻し確認済み</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="tracks">
+    <div class="sec-head">
+      <span class="sec-no">01</span>
+      <h2>選出曲 — 20曲</h2>
+      <span class="count">20 TRACKS</span>
+    </div>
+    <p class="sec-desc">アルバムの発売日順に各2曲（アルバム内の収録順）。人気指標は YouTube 公式動画の再生回数を優先する方針だが、今回は動画ページから正確な数字を取得できなかったため、シングル順位と公式動画の有無を選出根拠として記した。</p>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th style="width:36px">#</th><th>アーティスト ／ アルバム</th><th>曲名</th><th>長さ</th><th>区分</th><th>選出根拠</th><th>出典</th></tr>
+        </thead>
+        <tbody>
+<tr>
+<td class="no-cell" data-label="No.">1</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Crazy Lixx</div><div class="album">Thrill of the Bite</div></td>
+<td data-label="曲名"><div class="album">Call of the Wild</div></td>
+<td data-label="長さ"><span class="date">4:13</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">先行シングルで公式UST動画あり（映画『ロスト・ボーイズ』の映像）。Sleaze Roxx レビューが「my favorite song on this album」と評した曲。再生回数は確認できない。収録は Sleaze Roxx レビュー＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=2D3Xx7ZUw7w" target="_blank" rel="noopener">YouTube</a><a href="https://sleazeroxx.com/reviews/crazy-lixx-thrill-of-the-bite/" target="_blank" rel="noopener">Sleaze Roxx</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">2</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Crazy Lixx</div><div class="album">Thrill of the Bite</div></td>
+<td data-label="曲名"><div class="album">Midnight Rebels</div></td>
+<td data-label="長さ"><span class="date">3:56</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">アルバムの第1シングルで公式UST動画あり（映画『Trick or Treat』の映像）。再生回数は確認できない。収録は Bravewords＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=mQ3vSuFSiIE" target="_blank" rel="noopener">YouTube</a><a href="https://bravewords.com/news/crazy-lixx-to-release-thrill-of-the-bite-album-in-february-midnight-rebels-single-and-music-video-out-now/" target="_blank" rel="noopener">Bravewords</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">3</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Streetlight</div><div class="album">Night Vision</div></td>
+<td data-label="曲名"><div class="album">Long-Distance Runner</div></td>
+<td data-label="長さ"><span class="date">3:56</span></td>
+<td class="rank-cell" data-label="区分">第4シングル</td>
+<td class="basis" data-label="選出根拠">アルバムのオープニング曲で第4シングル（RAMzine）。再生回数は確認できない。収録は Fireworks のトラックリスト＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://ramzine.co.uk/news/streetlight/" target="_blank" rel="noopener">RAMzine</a><a href="https://www.fireworks-magazine.com/post/streetlight-announce-new-studio-album-night-vision-out-on-march-14th-via-frontiers-music-srl" target="_blank" rel="noopener">Fireworks Magazine</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">4</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Streetlight</div><div class="album">Night Vision</div></td>
+<td data-label="曲名"><div class="album">Captured In The Night</div></td>
+<td data-label="長さ"><span class="date">3:40</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">リードシングルで公式ビデオあり。再生回数は確認できない。収録は Fireworks＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=7D2YdGd-UX0" target="_blank" rel="noopener">YouTube</a><a href="https://www.fireworks-magazine.com/post/streetlight-announce-new-studio-album-night-vision-out-on-march-14th-via-frontiers-music-srl" target="_blank" rel="noopener">Fireworks Magazine</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">5</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Gotthard</div><div class="album">Stereo Crush</div></td>
+<td data-label="曲名"><div class="album">Thunder &amp; Lightning</div></td>
+<td data-label="長さ"><span class="date">3:37</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">第2シングルで公式MVあり。再生回数は確認できない。収録は Bravewords＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=Z1swDgrXvxo" target="_blank" rel="noopener">YouTube</a><a href="https://bravewords.com/news/gotthard-release-thunder-lightning-single-and-music-video-stereo-crush-album-details-revealed/" target="_blank" rel="noopener">Bravewords</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">6</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Gotthard</div><div class="album">Stereo Crush</div></td>
+<td data-label="曲名"><div class="album">Rusty Rose</div></td>
+<td data-label="長さ"><span class="date">4:14</span></td>
+<td class="rank-cell" data-label="区分">第3シングル</td>
+<td class="basis" data-label="選出根拠">第3シングルで公式リリックビデオあり。癌と闘う内容の歌詞で、徐々に熱を帯びる構成が評価された。再生回数は確認できない。収録は Ghost Cult＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/watch?v=_98qwErwJKA" target="_blank" rel="noopener">YouTube</a><a href="https://ghostcultmag.com/gotthard-share-their-single-and-video-rusty-rose-new-album-coming-soon/" target="_blank" rel="noopener">Ghost Cult</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">7</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Harem Scarem</div><div class="album">Chasing Euphoria</div></td>
+<td data-label="曲名"><div class="album">Chasing Euphoria</div></td>
+<td data-label="長さ"><span class="date">3:31</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">タイトル曲で第1シングル（Harry Hess が明言）、公式MVあり。再生回数は確認できない。収録は AllMusic＋Grande Rock のトラックリストで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.allmusic.com/album/release/chasing-euphoria-mr0006635667" target="_blank" rel="noopener">AllMusic</a><a href="https://grande-rock.com/news/harem-scarem-to-release-new-studio-album-chasing-euphoria-on-april-25th-2025/" target="_blank" rel="noopener">Grande Rock</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">8</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Harem Scarem</div><div class="album">Chasing Euphoria</div></td>
+<td data-label="曲名"><div class="album">Better The Devil You Know</div></td>
+<td data-label="長さ"><span class="date">3:54</span></td>
+<td class="rank-cell" data-label="区分">アルバム曲</td>
+<td class="basis" data-label="選出根拠">トラック2の人気曲枠。先行公開された「Reliving History」は Hess 本人がシングルではないと明言したため、シングル扱いにはせず本曲を選んだ。再生回数は確認できない。収録は AllMusic＋MetalTalk で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.allmusic.com/album/release/chasing-euphoria-mr0006635667" target="_blank" rel="noopener">AllMusic</a><a href="https://www.metaltalk.net/harem-scarem-melodic-rock-icons-unleash-first-album-in-five-years.php" target="_blank" rel="noopener">MetalTalk</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">9</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Ready To Strike</div><div class="album">First Bite</div></td>
+<td data-label="曲名"><div class="album">Screwdriver</div></td>
+<td data-label="長さ"><span class="date">3:37</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">ビデオ付きシングル。Spotify 上の表記は「Screwdriver - Album Mix」で、アルバム収録版そのものを選出アルバムから取得した。再生回数は確認できない。収録は Sleaze Roxx＋Heavy Harmonies で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxxs-top-ten-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">10</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Ready To Strike</div><div class="album">First Bite</div></td>
+<td data-label="曲名"><div class="album">Racin' Rosie</div></td>
+<td data-label="長さ"><span class="date">2:48</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">ビデオ付きシングル（Album Mix 表記は前曲と同様）。2分超でルール内。バンドが映像化した W.A.S.P.「Wild Child」のカバーはアルバム未収録のため対象外。再生回数は確認できない</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/best-of/sleaze-roxxs-top-ten-albums-of-2025/" target="_blank" rel="noopener">Sleaze Roxx 年間</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">11</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Giant</div><div class="album">Stand and Deliver</div></td>
+<td data-label="曲名"><div class="album">A Night To Remember</div></td>
+<td data-label="長さ"><span class="date">4:12</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">シングル曲。レビュー各誌が初期 Giant を思わせるハイライトとして挙げた。再生回数は確認できない。収録は Sleaze Roxx レビューのトラックリスト＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/reviews/giant-stand-and-deliver/" target="_blank" rel="noopener">Sleaze Roxx</a><a href="https://dangerdog.com/2025-music-reviews/giant-stand-and-deliver.php" target="_blank" rel="noopener">Dangerdog</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">12</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Giant</div><div class="album">Stand and Deliver</div></td>
+<td data-label="曲名"><div class="album">Hold The Night</div></td>
+<td data-label="長さ"><span class="date">3:57</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">シングル曲で公式リリックビデオあり。再生回数は確認できない。バラード「Time To Call It Love」（Sleaze Roxx が powerful ballad と明記）は回避した</td>
+<td data-label="出典"><div class="sources"><a href="https://www.youtube.com/embed/b-mtxepaLOk" target="_blank" rel="noopener">YouTube</a><a href="https://sleazeroxx.com/reviews/giant-stand-and-deliver/" target="_blank" rel="noopener">Sleaze Roxx</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">13</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Babylon A.D.</div><div class="album">When the World Stops</div></td>
+<td data-label="曲名"><div class="album">When The World Stops</div></td>
+<td data-label="長さ"><span class="date">3:24</span></td>
+<td class="rank-cell" data-label="区分">タイトル曲</td>
+<td class="basis" data-label="選出根拠">オープニングのタイトル曲でビデオあり。The Rockpit が「huge anthemic chorus」と評した。再生回数は確認できない。収録は Sleaze Roxx のトラックリスト（3:25）＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://youtu.be/mlyu7PSfu1w?si=MJFDkyI_SmWAetfo" target="_blank" rel="noopener">YouTube</a><a href="https://mhf-mag.com/babylon-a-d-when-the-world-stops/" target="_blank" rel="noopener">Metalheads Forever</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">14</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Babylon A.D.</div><div class="album">When the World Stops</div></td>
+<td data-label="曲名"><div class="album">Power of Music</div></td>
+<td data-label="長さ"><span class="date">4:21</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">シングル曲でアンセム枠。バラード「Love Is Cruel」（Sleaze Roxx が ballad と明記、第2シングル）は回避した。再生回数は確認できない。収録は Metalheads Forever のトラックリスト＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/premiere-of-babylon-a-d-s-video-for-their-new-single-love-is-cruel-on-sleaze-roxx/" target="_blank" rel="noopener">Sleaze Roxx</a><a href="https://mhf-mag.com/babylon-a-d-when-the-world-stops/" target="_blank" rel="noopener">Metalheads Forever</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">15</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">FM</div><div class="album">Brotherhood</div></td>
+<td data-label="曲名"><div class="album">Living On The Run</div></td>
+<td data-label="長さ"><span class="date">4:19</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">第1シングルでリリックビデオあり。Steve Overland「hard-hitting melodic fast-moving track」。再生回数は確認できない。収録は Discogs＋Blabbermouth のトラックリストで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://blabbermouth.net/news/british-melodic-rockers-fm-announce-new-album-brotherhood" target="_blank" rel="noopener">Blabbermouth</a><a href="https://www.discogs.com/release/35069042-FM-Brotherhood-%E3%83%96%E3%83%A9%E3%82%B6%E3%83%95%E3%83%83%E3%83%89-?srsltid=AfmBOoqRiYbruWlKbI4jwgEAvv-mBqd5MCUeZrhygjds44AqJrTwhVg1" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">16</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">FM</div><div class="album">Brotherhood</div></td>
+<td data-label="曲名"><div class="album">Don't Call It Love</div></td>
+<td data-label="長さ"><span class="date">5:00</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">後発シングル。レーベル発表で「unforgettable anthemic rocker」とされた曲。再生回数は確認できない。バラード「Just Walk Away」（Overland が the album's big ballad と明言）は回避した</td>
+<td data-label="出典"><div class="sources"><a href="https://rockpages.gr/fm-release-new-single-dont-call-it-love/?lang=en" target="_blank" rel="noopener">Rockpages</a><a href="https://blabbermouth.net/news/british-melodic-rockers-fm-announce-new-album-brotherhood" target="_blank" rel="noopener">Blabbermouth</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">17</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Shiraz Lane</div><div class="album">In Vertigo</div></td>
+<td data-label="曲名"><div class="album">The Ray of Light</div></td>
+<td data-label="長さ"><span class="date">3:46</span></td>
+<td class="rank-cell" data-label="区分">アルバム曲</td>
+<td class="basis" data-label="選出根拠">Rush On Rock がハイライトに挙げた曲。再生回数は確認できない。収録は Discogs＋Distorted Sound のトラックリストで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/35493079-Shiraz-Lane-In-Vertigo?srsltid=AfmBOoqzkGQldnIRIDgTiALe-fA0mJcsQ4luIMfgJbUp0kE2qXP3ySaO" target="_blank" rel="noopener">Discogs</a><a href="https://distortedsoundmag.com/shiraz-lane-announce-new-album-in-vertigo/" target="_blank" rel="noopener">Distorted Sound</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">18</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Shiraz Lane</div><div class="album">In Vertigo</div></td>
+<td data-label="曲名"><div class="album">Live A Little More</div></td>
+<td data-label="長さ"><span class="date">3:03</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">シングル曲。再生回数は確認できない。収録は MetalTalk＋Music Life Magazine で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.metaltalk.net/album-review-shiraz-lane-in-vertigo-is-pop-rock-fusion-at-its-very-best.php" target="_blank" rel="noopener">MetalTalk</a><a href="https://www.musiclifemagazine.net/shiraz-lane-announce-new-album-in-vertigo-to-be-released-oct-24-via-frontiers-music-srl/" target="_blank" rel="noopener">Music Life Magazine</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">19</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Midnite City</div><div class="album">Bite the Bullet</div></td>
+<td data-label="曲名"><div class="album">Heaven In This Hell</div></td>
+<td data-label="長さ"><span class="date">3:47</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">第1シングル。再生回数は確認できない。収録は Discogs＋Heavy Harmonies（長さまで一致）で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/35733778-Midnite-City-Bite-The-Bullet" target="_blank" rel="noopener">Discogs</a><a href="https://heavyharmonies.com/cgi-bin/glamcd.cgi?BandNum=7989&amp;CDName=Bite%20the%20Bullet" target="_blank" rel="noopener">Heavy Harmonies</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">20</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Midnite City</div><div class="album">Bite the Bullet</div></td>
+<td data-label="曲名"><div class="album">When The Summer Ends</div></td>
+<td data-label="長さ"><span class="date">4:41</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">第2シングル。再生回数は確認できない。収録は Discogs＋Fireworks で確認。1:07 のインタールード「Archer's Song」は2分以下ルールで対象外</td>
+<td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/35733778-Midnite-City-Bite-The-Bullet" target="_blank" rel="noopener">Discogs</a><a href="https://www.fireworks-magazine.com/aotw/bite-the-bullet" target="_blank" rel="noopener">Fireworks Magazine</a></div></td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="sec-head">
+      <span class="sec-no">02</span>
+      <h2>次点・除外メモ</h2>
+    </div>
+    <div class="notes">
+      <div class="note-card">
+        <h3>次点にした曲</h3>
+        <p>Crazy Lixx「Hunt For Danger」「Little Miss Dangerous」（いずれもシングル）、Streetlight「Sleep Walk」（公式ビデオあり）、Gotthard「Boom Boom」（リリックビデオ付きでシングル格）、Giant「Stand And Deliver」（タイトル曲）、Shiraz Lane「Sayonara Love」「Brand New Day」（Rush On Rock のハイライト）、Midnite City「Seeing Is Believing」（第3シングル）、FM「Coming For You」「Time Waits For No-One」（レーベルのハイライト）。いずれも甲乙つけがたく、シングル順位と曲の勢いで選出曲を優先した。</p>
+      </div>
+      <div class="note-card">
+        <h3>除外した曲</h3>
+        <p><strong>バラード</strong>: Giant「Time To Call It Love」（Sleaze Roxx が powerful ballad と明記）、Babylon A.D.「Love Is Cruel」（同 ballad と明記、第2シングルだったが除外）、FM「Just Walk Away」（Overland が the album's big ballad と明言）、Streetlight「Learn To Love Again」（スローな第3シングル）。<strong>カバー</strong>: Gotthard「Drive My Car」（Beatles のカバーと Ghost Cult が明記）。<strong>2分以下</strong>: Midnite City「Archer's Song」（1:07、インタールード）。いずれもバラード例外は使っていない。</p>
+      </div>
+      <div class="note-card">
+        <h3>人気指標について</h3>
+        <p>YouTube 公式動画の再生回数を優先する方針だが、動画ページの取得テキストに再生回数が含まれず、<strong>全20曲とも正確な数字は確認できなかった</strong>。そのため今回は数字を記載せず、シングル順位と公式動画の有無で根拠を示した。参考として、Crazy Lixx はバンドのインタビュー（Heavy Music HQ）で「YouTube は Spotify より大きなプラットフォームで、動画は昨年2,000万回以上再生された」と語っているが、これはバンド全体の実績であり本アルバムの数字ではない。</p>
+      </div>
+      <div class="note-card">
+        <h3>表記差について</h3>
+        <p>Ready To Strike の2曲は Spotify 上で「- Album Mix」付きの表記だが、これはアルバム収録版そのものの表示で、選出アルバムのトラックリストから取得した（シングル版の流用ではない）。Streetlight の「Fly With Eagles」は一部媒体で「Where Eagles Fly」と表記されるが選出曲ではないため影響なし。Babylon A.D. のタイトル曲の長さは Sleaze Roxx のトラックリストで 3:25、Spotify で 3:24 と1秒差があるが同一録音と判断した。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>2025年 MELODIC HARD ROCK / HAIR METAL 楽曲選出エビデンス。収録確認は各行の出典2サイト以上で行った。</footer>
+</div>
+</body>
+</html>
