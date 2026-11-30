@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2025 YEARLY MASTERPIECES & HITS 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="year-line">
+      <span class="year">2025</span>
+      <span class="year-sub">Track Selection — Evidence</span>
+    </div>
+    <h1>YEARLY MASTERPIECES & HITS 楽曲選出
+      <span class="en">Genre 8 — YEARLY MASTERPIECES & HITS</span>
+    </h1>
+    <p class="lead">2025年の <strong>YEARLY MASTERPIECES & HITS</strong> 最終選出20枚から、各アルバム1曲ずつ計 <strong>20曲</strong> を選出したエビデンスページ。<strong>全20曲がシングル</strong>で、その年を象徴するヒット曲を選んだ。バラード例外は2件（Lady Gaga「Die With A Smile」と Alex Warren「Ordinary」、いずれも2025年最大級のヒットであることを理由に採用）。2分以下の曲はゼロ。人気指標は YouTube 公式動画の再生回数を取得できなかったため、チャート実績を出典付きで記した。Spotify プレイリストは全曲を選出アルバムの収録版で作成し、曲数と順番を読み戻して確認済み（日本での再生可否は Hiro が自分のアプリで確認する運用）。これで <strong>2025年は全8ジャンル完了</strong>となった。</p>
+  </header>
+
+  <div class="flow" aria-label="選出の流れ">
+    <h2>選出の流れ — 概要</h2>
+    <div class="flow-steps">
+      <div class="step">
+        <div class="num">20<small> 枚</small></div>
+        <div class="label">最終アルバム</div>
+        <div class="note">S 4枚＋A 16枚（ゲートで Hiro が確定）</div>
+      </div>
+      <div class="step">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">楽曲を選出</div>
+        <div class="note">各アルバム1曲、その年の象徴となるヒット・シングルを優先</div>
+      </div>
+      <div class="step">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">シングル</div>
+        <div class="note">全曲シングル。バラード例外2件、2分以下なし</div>
+      </div>
+      <div class="step">
+        <div class="num">2<small> 件</small></div>
+        <div class="label">回避した大ヒット</div>
+        <div class="note">The Weeknd「Timeless」（ラッパー客演）と Morgan Wallen「What I Want」（バラード＋トラップ色）はルール境界で回避</div>
+      </div>
+      <div class="step final">
+        <div class="num">20<small> 曲</small></div>
+        <div class="label">Spotify照合</div>
+        <div class="note">全曲アルバム収録版でプレイリスト作成、順番まで読み戻し確認済み</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="tracks">
+    <div class="sec-head">
+      <span class="sec-no">01</span>
+      <h2>選出曲 — 20曲</h2>
+      <span class="count">20 TRACKS</span>
+    </div>
+    <p class="sec-desc">アルバムの発売日順に各1曲。人気指標は YouTube 公式動画の再生回数を優先する方針だが、今回は動画ページから正確な数字を取得できなかったため、<strong>チャート実績と年間リストの評価</strong>を選出根拠として出典付きで記した。</p>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th style="width:36px">#</th><th>アーティスト ／ アルバム</th><th>曲名</th><th>長さ</th><th>区分</th><th>選出根拠</th><th>出典</th></tr>
+        </thead>
+        <tbody>
+<tr>
+<td class="no-cell" data-label="No.">1</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">The Weeknd</div><div class="album">Hurry Up Tomorrow</div></td>
+<td data-label="曲名"><div class="album">Cry For Me</div></td>
+<td data-label="長さ"><span class="date">3:44</span></td>
+<td class="rank-cell" data-label="区分">第3シングル</td>
+<td class="basis" data-label="選出根拠">Hot 100 最高12位、Global 200 で7位、米 Rhythmic Airplay 1位。最大ヒット「Timeless」（最高3位）は Playboi Carti（ラッパー）客演のため、2024年 YEARLY の Coldplay「We Pray」回避と同じルールで選外とし、客演なしの本曲を選出。収録は Wikipedia の収録曲リスト＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Hurry_Up_Tomorrow" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.universalmusic.ca/2025/01/31/the-weeknd-officially-releases-heavily-anticipated-new-album-hurry-up-tomorrow/" target="_blank" rel="noopener">Universal Music Canada</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">2</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Sam Fender</div><div class="album">People Watching</div></td>
+<td data-label="曲名"><div class="album">People Watching</div></td>
+<td data-label="長さ"><span class="date">5:04</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">タイトル曲＝リード・シングル。UK シングル最高4位・BPI プラチナ。アルバムは UK 初登場1位・2025 Mercury Prize 受賞。収録は Wikipedia＋Qobuz の収録曲リストで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/People_Watching_(Sam_Fender_song)" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.officialcharts.com/artist/54705/sam-fender/" target="_blank" rel="noopener">Official Charts</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">3</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Tate McRae</div><div class="album">So Close to What</div></td>
+<td data-label="曲名"><div class="album">Sports car</div></td>
+<td data-label="長さ"><span class="date">2:45</span></td>
+<td class="rank-cell" data-label="区分">第3シングル</td>
+<td class="basis" data-label="選出根拠">本編シングル中で最高位（Hot 100 16位、カナダ9位、豪・愛・NZ・UK でトップ10）。デラックス版追加曲「Tit for Tat」は本編ではないため対象外。収録は Wikipedia の収録曲リスト＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Sports_Car_(song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/So_Close_To_What" target="_blank" rel="noopener">Wikipedia（アルバム）</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">4</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Lady Gaga</div><div class="album">Mayhem</div></td>
+<td data-label="曲名"><div class="album">Die With A Smile</div></td>
+<td data-label="長さ"><span class="date">4:11</span></td>
+<td class="rank-cell" data-label="区分">シングル（バラード例外）</td>
+<td class="basis" data-label="選出根拠">Bruno Mars とのデュエット。標準盤の最終トラックとして収録されていることを NME の公式トラックリストと日本盤 Discogs で確認（ボーナス扱いではない）。<strong>バラード例外</strong>：Billboard 年間 Hot 100 の2025年第1位、Global 200 で18週1位、Spotify の2025年最多ストリーミング曲であり、2025年を象徴する曲として外せないため例外採用。曲自体の単独発売は2024年8月だが、Mayhem 標準盤の収録版を採用した</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Die_with_a_Smile" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://www.nme.com/news/music/check-out-lady-gagas-mayhem-tracklist-3839142" target="_blank" rel="noopener">NME トラックリスト</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">5</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Morgan Wallen</div><div class="album">I'm the Problem</div></td>
+<td data-label="曲名"><div class="album">Love Somebody</div></td>
+<td data-label="長さ"><span class="date">3:24</span></td>
+<td class="rank-cell" data-label="区分">シングル</td>
+<td class="basis" data-label="選出根拠">ソロ・シングルで Hot 100 初登場1位、Hot Country Songs 等でも1位デビュー。もう一つの No.1「What I Want」（Tate McRae とのデュエット）はバラードでトラップ色のビートの指摘があるため、境界回避でこちらを選択。収録は Wikipedia＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Love_Somebody_(Morgan_Wallen_song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/I%27m_the_Problem_(Morgan_Wallen_album)" target="_blank" rel="noopener">Wikipedia（アルバム）</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">6</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">SEVENTEEN</div><div class="album">HAPPY BURSTDAY</div></td>
+<td data-label="曲名"><div class="album">THUNDER</div></td>
+<td data-label="長さ"><span class="date">2:44</span></td>
+<td class="rank-cell" data-label="区分">タイトル曲（唯一のシングル）</td>
+<td class="basis" data-label="選出根拠">本作唯一のシングル。アルバムは IFPI Global Album Sales 2025 第3位（2.63百万枚）、Billboard 200 で2位。収録は Wikipedia の収録曲リスト＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Happy_Burstday" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.ifpi.org/taylor-swifts-the-life-of-a-showgirl-named-ifpis-official-biggest-selling-global-album-of-the-year-2025/" target="_blank" rel="noopener">IFPI</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">7</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Miley Cyrus</div><div class="album">Something Beautiful</div></td>
+<td data-label="曲名"><div class="album">End of the World</div></td>
+<td data-label="長さ"><span class="date">4:10</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。Hot 100 最高52位、英23位、欧州複数国でトップ10。アルバムは Billboard 200 初登場4位。収録は Wikipedia＋Discogs で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Something_Beautiful_(Miley_Cyrus_album)" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.discogs.com/release/34045246-Miley-Cyrus-Something-Beautiful" target="_blank" rel="noopener">Discogs</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">8</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Turnstile</div><div class="album">Never Enough</div></td>
+<td data-label="曲名"><div class="album">NEVER ENOUGH</div></td>
+<td data-label="長さ"><span class="date">4:47</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">タイトル曲＝リード・シングル。バンド初の Billboard Alternative Airplay 1位。アルバムはグラミー Best Rock Album 受賞。Spotify 表記は大文字「NEVER ENOUGH」で、アルバム収録版の正式表記。収録は Wikipedia＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Never_Enough_(Turnstile_song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/Never_Enough_(Turnstile_album)" target="_blank" rel="noopener">Wikipedia（アルバム）</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">9</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Benson Boone</div><div class="album">American Heart</div></td>
+<td data-label="曲名"><div class="album">Mystical Magical</div></td>
+<td data-label="長さ"><span class="date">2:45</span></td>
+<td class="rank-cell" data-label="区分">第2シングル</td>
+<td class="basis" data-label="選出根拠">収録シングル中で最高位（Hot 100 17位、Global 200 で17位、UK13位）。Olivia Newton-John「Physical」のインターポレーションを含むが客演ではない。収録は Wikipedia＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Mystical_Magical" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/Benson_Boone_discography" target="_blank" rel="noopener">Wikipedia（ディスコグラフィ）</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">10</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Lorde</div><div class="album">Virgin</div></td>
+<td data-label="曲名"><div class="album">What Was That</div></td>
+<td data-label="長さ"><span class="date">3:29</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。NZ1位、英11位、Hot 100 で36位、Rolling Stone「2025年のベストソング」選出。収録は Wikipedia＋Official Charts で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/What_Was_That" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.officialcharts.com/songs/lorde-what-was-that/" target="_blank" rel="noopener">Official Charts</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">11</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Justin Bieber</div><div class="album">Swag</div></td>
+<td data-label="曲名"><div class="album">DAISIES</div></td>
+<td data-label="長さ"><span class="date">2:56</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。Hot 100 初登場2位、英・豪・NZ 等で1位、グラミー最優秀ポップ・ソロ・パフォーマンスノミネート。Gunna／Lil B 等のラッパー客演曲は選外。Spotify 表記は大文字「DAISIES」。収録は Wikipedia＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Daisies_(Justin_Bieber_song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/Swag_(Justin_Bieber_album)" target="_blank" rel="noopener">Wikipedia（アルバム）</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">12</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Alex Warren</div><div class="album">You'll Be Alright, Kid</div></td>
+<td data-label="曲名"><div class="album">Ordinary</div></td>
+<td data-label="長さ"><span class="date">3:06</span></td>
+<td class="rank-cell" data-label="区分">第1シングル（バラード例外）</td>
+<td class="basis" data-label="選出根拠"><strong>バラード例外</strong>：チェンバー・ポップのバラードだが、Hot 100 で10週1位、UK で13週1位（UK 年間最大シングル）、Billboard「Song of the Summer 2025」であり、2025年最大級のヒットとして象徴性を理由に例外採用。アルバムは2024年 EP の全曲＋新曲11曲の正式スタジオ・アルバム（Wikipedia が debut studio album と明記）。収録は Wikipedia＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Ordinary_(Alex_Warren_song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://newsroom.spotify.com/2025-12-03/wrapped-top-artists-songs-albums-podcasts-audiobooks/" target="_blank" rel="noopener">Spotify Wrapped 2025</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">13</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Deftones</div><div class="album">private music</div></td>
+<td data-label="曲名"><div class="album">my mind is a mountain</div></td>
+<td data-label="長さ"><span class="date">2:50</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。Hot Hard Rock Songs 1位、バンド初の Mainstream Rock Airplay 1位。Spotify 表記は小文字のまま。収録は Billboard 系報道＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://www.955klos.com/2025/09/03/deftones-private-music-debuts-atop-all-of-billboards-rock-album-charts/" target="_blank" rel="noopener">KLOS（Billboard報道）</a><a href="https://en.wikipedia.org/wiki/Private_Music" target="_blank" rel="noopener">Wikipedia</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">14</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Stray Kids</div><div class="album">KARMA</div></td>
+<td data-label="曲名"><div class="album">CEREMONY</div></td>
+<td data-label="長さ"><span class="date">2:44</span></td>
+<td class="rank-cell" data-label="区分">タイトル曲</td>
+<td class="basis" data-label="選出根拠">タイトル曲／リード・シングル。Hot 100 で52位、韓国音楽番組6冠。EDM trap／baile funk でラップパートを含むが、アルバム自体がゲートで Hiro の明示判断により採用されたもの。Spotify 表記は大文字「CEREMONY」。収録は Wikipedia＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Ceremony_(Stray_Kids_song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://www.ifpi.org/taylor-swifts-the-life-of-a-showgirl-named-ifpis-official-biggest-selling-global-album-of-the-year-2025/" target="_blank" rel="noopener">IFPI</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">15</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Sabrina Carpenter</div><div class="album">Man's Best Friend</div></td>
+<td data-label="曲名"><div class="album">Manchild</div></td>
+<td data-label="長さ"><span class="date">3:33</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。Hot 100 初登場1位（自身初の初登場1位）、英・愛でも1位。収録は Wikipedia＋Official Charts で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Manchild_(Sabrina_Carpenter_song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/Man%27s_Best_Friend_(album)" target="_blank" rel="noopener">Wikipedia（アルバム）</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">16</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Ed Sheeran</div><div class="album">Play</div></td>
+<td data-label="曲名"><div class="album">Azizam</div></td>
+<td data-label="長さ"><span class="date">2:42</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。英シングル3位、Hot 100 で28位。ペルシャ音楽影響のアップテンポなダンス・ポップ。収録は Wikipedia＋Official Charts で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Play_(Ed_Sheeran_album)" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.officialcharts.com/albums/ed-sheeran-play/" target="_blank" rel="noopener">Official Charts</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">17</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Geese</div><div class="album">Getting Killed</div></td>
+<td data-label="曲名"><div class="album">Taxes</div></td>
+<td data-label="長さ"><span class="date">3:17</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。アルバムは主要メディア年間ベスト集計で総合第1位（NME／Stereogum 等で1位）、Metacritic 89。売上型ではなく批評・話題性型の代表曲。収録は Wikipedia＋Discogs で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Taxes_(song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/Getting_Killed" target="_blank" rel="noopener">Wikipedia（アルバム）</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">18</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Olivia Dean</div><div class="album">The Art of Loving</div></td>
+<td data-label="曲名"><div class="album">Man I Need</div></td>
+<td data-label="長さ"><span class="date">3:04</span></td>
+<td class="rank-cell" data-label="区分">第3シングル</td>
+<td class="basis" data-label="選出根拠">UK シングル1位・5×プラチナ、Hot 100 最高2位。アルバムとシングルの同週1位は英国女性として Adele 以来。収録は Wikipedia＋Official Charts で確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Man_I_Need" target="_blank" rel="noopener">Wikipedia</a><a href="https://www.officialcharts.com/charts/albums-chart-update/20251110/7502u/" target="_blank" rel="noopener">Official Charts</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">19</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Taylor Swift</div><div class="album">The Life of a Showgirl</div></td>
+<td data-label="曲名"><div class="album">The Fate of Ophelia</div></td>
+<td data-label="長さ"><span class="date">3:46</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。Hot 100 で10週1位（自身最長）、Global 200 で7週1位、Spotify 史上初の1日3,000万再生超。アルバムは IFPI 世界ベストセラー2025年第1位。収録は Wikipedia＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Fate_of_Ophelia" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/The_Life_of_a_Showgirl" target="_blank" rel="noopener">Wikipedia（アルバム）</a></div></td>
+</tr>
+<tr>
+<td class="no-cell" data-label="No.">20</td>
+<td data-label="アーティスト ／ アルバム"><div class="artist">Rosalía</div><div class="album">LUX</div></td>
+<td data-label="曲名"><div class="album">Berghain</div></td>
+<td data-label="長さ"><span class="date">2:58</span></td>
+<td class="rank-cell" data-label="区分">第1シングル</td>
+<td class="basis" data-label="選出根拠">リード・シングル。スペイン1位、Global 200 で22位、The Guardian 等の「2025年ベストソング」で1位。客演の Björk と Yves Tumor はラッパーではない。アルバムは Metacritic 95、主要メディア年間ベスト集計で総合第2位。収録は Wikipedia＋選出アルバムで確認</td>
+<td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Berghain_(song)" target="_blank" rel="noopener">Wikipedia（曲）</a><a href="https://en.wikipedia.org/wiki/Lux_(Rosal%C3%ADa_album)" target="_blank" rel="noopener">Wikipedia（アルバム）</a></div></td>
+</tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="sec-head">
+      <span class="sec-no">02</span>
+      <h2>判定メモ</h2>
+    </div>
+    <div class="notes">
+      <div class="note-card">
+        <h3>バラード例外（2件）</h3>
+        <p><strong>Lady Gaga「Die With A Smile」</strong>は Wikipedia が sentimental ballad と明記するバラードだが、Billboard 年間 Hot 100 の2025年第1位、Global 200 で18週1位、Spotify の2025年最多ストリーミング曲であり、その年を象徴する曲として例外採用した。標準盤の最終トラックとして収録されていることを NME の公式トラックリストと日本盤 Discogs で確認済みで、シングル版の流用ではない。<strong>Alex Warren「Ordinary」</strong>もバラードだが、Hot 100 で10週1位・UK で13週1位・UK 年間最大シングルという2025年最大級の実績を理由に例外採用した。</p>
+      </div>
+      <div class="note-card">
+        <h3>回避した曲</h3>
+        <p><strong>The Weeknd「Timeless」</strong>（Hot 100 最高3位）は Playboi Carti（ラッパー）の客演曲のため、2024年 YEARLY で Coldplay「We Pray」を回避した前例と同じルールで選外とし、「Cry For Me」を選んだ。<strong>Morgan Wallen「What I Want」</strong>（Tate McRae とのデュエット、Hot Country Songs で20週1位）はバラードであり、ジャンル表記に trap を含みヒップホップ・ビートの指摘があるため、絶対除外との境界を避けてソロ・シングル「Love Somebody」（Hot 100 初登場1位）を選んだ。<strong>Justin Bieber『Swag』</strong>の Gunna／Lil B 等のラッパー客演曲もすべて選外。</p>
+      </div>
+      <div class="note-card">
+        <h3>人気指標について</h3>
+        <p>YouTube 公式動画の再生回数を優先する方針だが、動画ページの取得テキストに再生回数が含まれず、<strong>正確な数字は確認できなかった</strong>。そのため今回は数字を記載せず、各曲のチャート最高位・1位週数・年間リスト評価を出典付きで根拠とした。</p>
+      </div>
+      <div class="note-card">
+        <h3>表記差について</h3>
+        <p>Turnstile「NEVER ENOUGH」、Stray Kids「CEREMONY」、SEVENTEEN「THUNDER」、Justin Bieber「DAISIES」の大文字表記と、Deftones「my mind is a mountain」の小文字表記は、いずれも選出アルバムの Spotify 収録版の正式表記そのものである。曲の長さは Spotify のアルバム収録版の実測値で、検証時の報告値と1秒差がある曲（Sports car、Mystical Magical、my mind is a mountain）も同一録音と判断した。</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>2025年 YEARLY MASTERPIECES & HITS 楽曲選出エビデンス。収録確認は各行の出典2サイト以上で行った。</footer>
+</div>
+</body>
+</html>
