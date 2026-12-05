@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 MAINSTREAM ROCK / ARENA HEROES 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">MAINSTREAM ROCK / ARENA HEROES</span></h1>
+  <p class="lead">最終9枚から各2曲、計<strong>18曲</strong>。全曲シングル、バラード例外なし、2分以下の曲なし。収録確認は2サイト以上、人気指標は YouTube 公開再生回数を優先し、第三者集計はその旨を明記した。</p>
+</header>
+
+<section><h2>選出曲一覧</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Silent Divide</h3><p style="margin:0;color:var(--muted);font-size:13px">Alter Bridge『Alter Bridge』／ 5:06 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル（2025-09-03）。WikipediaとPremier Guitarの収録曲表で1曲目5:06を確認。公式MVのYouTube再生回数は第三者集計vidIQ経由で約10.95M（https://www.youtube.com/embed/tOpu6CFBZJo?feature=oembed）。Active Rockでも上昇中と報じられた。バラードではなくロック曲、2分超。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Premier Guitar）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Alter_Bridge_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.premierguitar.com/news/alter-bridge-latest-single-playing-aces" target="_blank" rel="noopener">出典2</a> <a href="https://vidiq.com/youtube-stats/channel/@alterbridgeofficial/" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/tOpu6CFBZJo?feature=oembed" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Playing Aces</h3><p style="margin:0;color:var(--muted);font-size:13px">Alter Bridge『Alter Bridge』／ 4:05 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2025-12-03）。WikipediaとPremier Guitarで10曲目4:05を確認。公式MVのYouTube再生回数は第三者集計vidIQ経由で約7.48M（https://www.youtube.com/embed/LKPGXoHVbMY?feature=oembed）で、シングル中Silent Divideに次ぐ。dual-guitar firepowerと評されるロック曲でバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Premier Guitar）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Alter_Bridge_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.premierguitar.com/news/alter-bridge-latest-single-playing-aces" target="_blank" rel="noopener">出典2</a> <a href="https://vidiq.com/youtube-stats/channel/@alterbridgeofficial/" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/LKPGXoHVbMY?feature=oembed" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rockin&#x27; Horse</h3><p style="margin:0;color:var(--muted);font-size:13px">Michael Monroe『Outerstellar』／ 2:34 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル。Blabbermouthの収録曲表で1曲目、Discogsで2:34を確認。公式MVのYouTube再生回数は第三者ミラーInvidious表示で約91K（https://www.youtube.com/embed/ffWbaYsOGHU?feature=oembed）。swaggering, riff-fueled anthemと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（アルバム単独ページが検索で確認できず）。BlabbermouthとDiscogsでクロスチェック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/michael-monroe-announces-new-studio-album-outerstellar-shares-rockin-horse-single" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/36559258-Michael-Monroe-Outerstellar" target="_blank" rel="noopener">出典2</a> <a href="https://invidious.tiekoetter.com/hashtag/michaelmonroe" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/ffWbaYsOGHU?feature=oembed" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Disconnected</h3><p style="margin:0;color:var(--muted);font-size:13px">Michael Monroe『Outerstellar』／ 3:12 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル。Blabbermouthの収録曲表で7曲目、Discogsで3:12を確認。公式MVのYouTube再生回数は第三者ミラーInvidious表示で約101K（https://www.youtube.com/watch?v=L2JOFNhhdPg）でRockin&#x27; Horseを上回る。irresistibly anthemicと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（アルバム単独ページが検索で確認できず）。BlabbermouthとDiscogsでクロスチェック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/michael-monroe-releases-music-video-for-disconnected-from-upcoming-outerstellar-album" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/36559258-Michael-Monroe-Outerstellar" target="_blank" rel="noopener">出典2</a> <a href="https://invidious.tiekoetter.com/hashtag/michaelmonroe" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/watch?v=L2JOFNhhdPg" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Asking for a Friend</h3><p style="margin:0;color:var(--muted);font-size:13px">Foo Fighters『Your Favorite Toy』／ 4:29 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2025-10-23）。Wikipedia（アルバム／楽曲ページ）とBlabbermouthで最終曲4:29を確認。Billboard Rock &amp; Alternative AirplayとCanada Mainstream Rockで1位。YouTube再生回数は第三者集計MusicMetricsで約1M。uptempo and crunchyと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト以上（Wikipedia／Blabbermouth）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Your_Favorite_Toy" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Asking_for_a_Friend" target="_blank" rel="noopener">出典2</a> <a href="https://blabbermouth.net/news/foo-fighters-announce-new-album-your-favorite-toy-share-title-track" target="_blank" rel="noopener">出典3</a> <a href="https://musicmetrics.net/artists/foo-fighters/" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Window</h3><p style="margin:0;color:var(--muted);font-size:13px">Foo Fighters『Your Favorite Toy』／ 3:37 ／ シングル：はい</p><p style="margin:8px 0 0">第5シングル（2026-04-24）。WikipediaとBlabbermouthで3曲目3:37を確認。Billboard Alternative Airplayで1位（2026-12-05付）。公式MV（https://www.youtube.com/watch?v=OZ-ywVT052U）のYouTube再生回数は第三者集計MusicMetricsで約2Mとアルバム曲中最多級。upbeat rock songと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Blabbermouth）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Your_Favorite_Toy" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/foo-fighters-announce-new-album-your-favorite-toy-share-title-track" target="_blank" rel="noopener">出典2</a> <a href="https://hallaback.com/nice-view-foo-fighters-no-1-on-alternative-airplay-with-window-645509.html" target="_blank" rel="noopener">出典3</a> <a href="https://musicmetrics.net/artists/foo-fighters/" target="_blank" rel="noopener">出典4</a> <a href="https://www.youtube.com/watch?v=OZ-ywVT052U" target="_blank" rel="noopener">出典5</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Dance, Kid, Dance</h3><p style="margin:0;color:var(--muted);font-size:13px">Shinedown『Ei8ht』／ 3:32 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2025-01-24）。WikipediaとApple Musicで2曲目3:32を確認。Billboard Mainstream RockとMediabase Active Rockで1位、バンド史上20曲目のMainstream Rock首位。公式MVはhttps://www.youtube.com/embed/f6JC-rCWGAc?feature=oembed 。正確な現在のYouTube再生回数は確認できない。high-energy rockと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Apple Music）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ei8ht_(Shinedown_Album)" target="_blank" rel="noopener">出典1</a> <a href="https://music.apple.com/cz/album/ei8ht/1877229738" target="_blank" rel="noopener">出典2</a> <a href="https://blabbermouth.net/news/shinedown-releases-music-video-for-dance-kid-dance" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/f6JC-rCWGAc?feature=oembed" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Killing Fields</h3><p style="margin:0;color:var(--muted);font-size:13px">Shinedown『Ei8ht』／ 3:43 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2025-07-15）。Wikipediaのシングル一覧とApple Musicの収録曲表（14曲目3:43）で確認。BraveWordsによればThree Six Five／Dance, Kid, Danceと並ぶUSラジオ1位曲。公式MVはhttps://www.youtube.com/watch?v=eTLEoxDT31A 。正確な現在のYouTube再生回数は確認できない。juggernautと評されバラードではない。カントリー・バラードのSearchlightは原則により不採用。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Apple Music）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ei8ht_(Shinedown_Album)" target="_blank" rel="noopener">出典1</a> <a href="https://music.apple.com/cz/album/ei8ht/1877229738" target="_blank" rel="noopener">出典2</a> <a href="https://bravewords.com/news/shinedown-to-release-ei8ht-album-in-may-safe-and-sound-single-lyric-video-released-global-tour-confirmed/" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/watch?v=eTLEoxDT31A" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Kerosene</h3><p style="margin:0;color:var(--muted);font-size:13px">The Warning『Everything&#x27;s Falling』／ 3:25 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル（2026-03-06）。WikipediaとThe Warning Pitで最終曲3:25を確認。Billboard Mainstream Rock Airplayで1位（全員女性・メキシコのバンドとして史上初）。公式MV（https://www.youtube.com/embed/xGRH6MvX2Oo）のYouTube再生回数は2026-11-23時点で400万超と記録。incendiary／hard-hittingと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／The Warning Pit）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Everything%27s_Falling" target="_blank" rel="noopener">出典1</a> <a href="https://thewarningpit.com/everythings-falling-the-warning-album/" target="_blank" rel="noopener">出典2</a> <a href="https://www.meetthewarning.com/milestones?lang=en" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/xGRH6MvX2Oo" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Ritual</h3><p style="margin:0;color:var(--muted);font-size:13px">The Warning『Everything&#x27;s Falling』／ 3:23 ／ シングル：はい</p><p style="margin:8px 0 0">第3シングル（2026-06-12）。WikipediaとThe Warning Pitで1曲目3:23を確認。公式MVのYouTube再生回数は2026-11-09時点で200万超と記録。explosive with heavy riffsと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／The Warning Pit）。公式MVの正確なURLは検索結果で確認できないため再生回数記録サイトを出典とした。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Everything%27s_Falling" target="_blank" rel="noopener">出典1</a> <a href="https://thewarningpit.com/everythings-falling-the-warning-album/" target="_blank" rel="noopener">出典2</a> <a href="https://www.meetthewarning.com/milestones?lang=en" target="_blank" rel="noopener">出典3</a> <a href="https://www.rockdnamag.com/post/music-review-the-warning-everything-s-falling" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Gutsy</h3><p style="margin:0;color:var(--muted);font-size:13px">Airbourne『Airbourne』／ 4:41 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2025-06-06）。WikipediaとBlabbermouthで1曲目4:41を確認。公式動画はhttps://www.youtube.com/embed/_u-ZxXgkcyQ?feature=oembed 。正確な現在のYouTube再生回数は確認できない。do-or-die anthemと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Blabbermouth）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Airbourne_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/airbourne-announces-new-self-titled-album-via-letter-to-lemmy" target="_blank" rel="noopener">出典2</a> <a href="https://blabbermouth.net/news/airbourne-shares-kid-in-a-candy-store-track-from-upcoming-self-titled-album" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/_u-ZxXgkcyQ?feature=oembed" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Alive After Death (Last Plane Out)</h3><p style="margin:0;color:var(--muted);font-size:13px">Airbourne『Airbourne』／ 3:30 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2026-04-22、アルバム発表と同時）。WikipediaとBlabbermouthで2曲目3:30を確認。公式MVはhttps://www.youtube.com/embed/6IMg6TRZK-k?feature=oembed 。正確な現在のYouTube再生回数は確認できない。storming anthem／high-voltage saluteと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Blabbermouth）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Airbourne_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/airbourne-announces-new-self-titled-album-via-letter-to-lemmy" target="_blank" rel="noopener">出典2</a> <a href="https://www.youtube.com/embed/6IMg6TRZK-k?feature=oembed" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Cult of Ignorance</h3><p style="margin:0;color:var(--muted);font-size:13px">Europe『Come This Madness』／ 3:31 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル（2026-06-03）。WikipediaとBlabbermouthで2曲目3:31を確認。公式MV（https://www.youtube.com/embed/p-IOsjOJpnA?feature=oembed）のYouTube再生回数は第三者集計vidIQ経由で約1.24Mとシングル中最多。anthemic chorusと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Blabbermouth）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Come_This_Madness" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/europe-shares-music-video-for-new-single-scandinavian-eyes-from-upcoming-come-this-madness-album" target="_blank" rel="noopener">出典2</a> <a href="https://vidiq.com/youtube-stats/channel/@europethebandtv/" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/p-IOsjOJpnA?feature=oembed" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Scandinavian Eyes</h3><p style="margin:0;color:var(--muted);font-size:13px">Europe『Come This Madness』／ 4:51 ／ シングル：はい</p><p style="margin:8px 0 0">第3シングル（2026-09-01）。WikipediaとBraveWordsで6曲目4:51を確認。公式MV（https://www.youtube.com/embed/9ap4QXClL3A?feature=oembed）のYouTube再生回数は第三者集計vidIQ経由で約1.14MでOne on One（約1.11M）を上回る。driving riff／anthemicと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／BraveWords）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Come_This_Madness" target="_blank" rel="noopener">出典1</a> <a href="https://bravewords.com/news/europe-unleash-anthemic-new-single-scandinavian-eyes-official-music-video/" target="_blank" rel="noopener">出典2</a> <a href="https://vidiq.com/youtube-stats/channel/@europethebandtv/" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/9ap4QXClL3A?feature=oembed" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Play Your Games</h3><p style="margin:0;color:var(--muted);font-size:13px">Greta Van Fleet『Palace for the People』／ 3:15 ／ シングル：はい</p><p style="margin:8px 0 0">リードシングル。Blabbermouth／Delta Centerの収録曲表で6曲目、Amoeba Musicで3:15を確認。公式MVはhttps://www.youtube.com/embed/CJsfI1QVBEM 。正確な現在のYouTube再生回数は確認できない。raw, irreverent and instinctive／loud, fearlessと評されバラードではない。power balladと評されたSaw You Standは原則により不採用。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（アルバム単独ページが検索で確認できず、discographyページのみ）。BlabbermouthとAmoeba Musicでクロスチェック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/greta-van-fleet-shares-tear-it-down-single-from-upcoming-palace-for-the-people-album" target="_blank" rel="noopener">出典1</a> <a href="https://www.deltacenter.com/news/greta-van-fleet-march-29/" target="_blank" rel="noopener">出典2</a> <a href="https://www.amoeba.com/palace-for-the-people-oracle-variant-w-signed-insert-lp-greta-van-fleet/albums/4499429/?code=AALqO14qDFA" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/CJsfI1QVBEM" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Tear It Down</h3><p style="margin:0;color:var(--muted);font-size:13px">Greta Van Fleet『Palace for the People』／ 4:23 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2026-09-18）。Blabbermouth／Delta Centerの収録曲表で2曲目、Amoeba Musicで4:23を確認。公式ビジュアライザーはhttps://www.youtube.com/embed/u7ersgydXC8?si=QmuGq6wpQjSVQIWX 。正確な現在のYouTube再生回数は確認できない。bold riffと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（アルバム単独ページが検索で確認できず、discographyページのみ）。BlabbermouthとAmoeba Musicでクロスチェック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/greta-van-fleet-shares-tear-it-down-single-from-upcoming-palace-for-the-people-album" target="_blank" rel="noopener">出典1</a> <a href="https://www.deltacenter.com/news/greta-van-fleet-march-29/" target="_blank" rel="noopener">出典2</a> <a href="https://www.amoeba.com/palace-for-the-people-oracle-variant-w-signed-insert-lp-greta-van-fleet/albums/4499429/?code=AALqO14qDFA" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/u7ersgydXC8?si=QmuGq6wpQjSVQIWX" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rattle the Cage</h3><p style="margin:0;color:var(--muted);font-size:13px">Nickelback『Everything Under the Sun』／ 3:55 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2026-07-14、John 5参加）。WikipediaとBlabbermouthで1曲目3:55を確認。Billboard Mainstream Rock Airplayで1位（約12年ぶり）。公式MV（https://www.youtube.com/embed/qki8O42Ct1w）のYouTube再生回数は公式チャンネル表示で約4.2M。blistering heavy rockと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／Blabbermouth）。最多再生のMake Me Love You（公式MV約9.5M）はmid-tempo rock ballad／power balladと評されるためバラード原則により不採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Everything_Under_the_Sun_(Nickelback_album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/reviews/everything-under-the-sun" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockumweb.com/reportes/2482/nickelback-scores-first-billboard-mainstream-rock-no-1-in-nearly-12-years-with-rattle-the-cage-featuring-john-5" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/embed/qki8O42Ct1w" target="_blank" rel="noopener">出典4</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Bones for the Crows</h3><p style="margin:0;color:var(--muted);font-size:13px">Nickelback『Everything Under the Sun』／ 4:05 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（2026-03-20）。WikipediaとCDJapan／Blabbermouthで2曲目4:05を確認。Billboard Canada Mainstream RockとUS Rock Digital Song Salesで1位、WrestleMania 42公式テーマ。公式リリック動画のYouTube再生回数は公式チャンネル表示で約920K。high-energy／heavy trackと評されバラードではない。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録確認2サイト（Wikipedia／CDJapan）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Everything_Under_the_Sun_(Nickelback_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.cdjapan.co.jp/product/UICB-1039" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockumweb.com/reportes/2353/nickelback-release-new-single-leave-me-behind-from-everything-under-the-sun" target="_blank" rel="noopener">出典3</a> <a href="https://www.youtube.com/channel/UCz8FPpkJMwayyReSDLTX8IQ" target="_blank" rel="noopener">出典4</a></p></article></section>
+<section><h2>選出ルールと注記</h2>
+<h3>全曲シングル</h3><p>18曲すべてシングルカット曲で確定した。</p>
+<h3>バラード例外なし</h3><p>バラード例外の適用はなし。2分以下の曲もなし。</p>
+<h3>人気指標について</h3><p>Spotify公式の曲別再生回数は取得できないため、YouTube の公開再生回数（公式MV／公式オーディオ）を優先した。vidIQ 等の第三者集計を使った箇所は第三者の数字と明記している。</p></section>
+<section><h2>最終TSV</h2><pre style="overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;font-size:13px">GENRE	ARTIST	ALBUM	TRACK
+MAINSTREAM ROCK / ARENA HEROES	Alter Bridge	Alter Bridge	Silent Divide
+MAINSTREAM ROCK / ARENA HEROES	Alter Bridge	Alter Bridge	Playing Aces
+MAINSTREAM ROCK / ARENA HEROES	Michael Monroe	Outerstellar	Rockin&#x27; Horse
+MAINSTREAM ROCK / ARENA HEROES	Michael Monroe	Outerstellar	Disconnected
+MAINSTREAM ROCK / ARENA HEROES	Foo Fighters	Your Favorite Toy	Asking for a Friend
+MAINSTREAM ROCK / ARENA HEROES	Foo Fighters	Your Favorite Toy	Window
+MAINSTREAM ROCK / ARENA HEROES	Shinedown	Ei8ht	Dance, Kid, Dance
+MAINSTREAM ROCK / ARENA HEROES	Shinedown	Ei8ht	Killing Fields
+MAINSTREAM ROCK / ARENA HEROES	The Warning	Everything&#x27;s Falling	Kerosene
+MAINSTREAM ROCK / ARENA HEROES	The Warning	Everything&#x27;s Falling	Ritual
+MAINSTREAM ROCK / ARENA HEROES	Airbourne	Airbourne	Gutsy
+MAINSTREAM ROCK / ARENA HEROES	Airbourne	Airbourne	Alive After Death (Last Plane Out)
+MAINSTREAM ROCK / ARENA HEROES	Europe	Come This Madness	The Cult of Ignorance
+MAINSTREAM ROCK / ARENA HEROES	Europe	Come This Madness	Scandinavian Eyes
+MAINSTREAM ROCK / ARENA HEROES	Greta Van Fleet	Palace for the People	Play Your Games
+MAINSTREAM ROCK / ARENA HEROES	Greta Van Fleet	Palace for the People	Tear It Down
+MAINSTREAM ROCK / ARENA HEROES	Nickelback	Everything Under the Sun	Rattle the Cage
+MAINSTREAM ROCK / ARENA HEROES	Nickelback	Everything Under the Sun	Bones for the Crows</pre></section>
+
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：指定年厳守・アルバム重複禁止・品質優先で5〜10枚（5枚で合格、10枚は最大）。絶対除外：ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ。発売年とジャンル適合は2ソース以上で確認し、確認できないものはその旨を明記する。</p>
+</footer>
+</div>
+</body>
+</html>

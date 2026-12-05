@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 MAINSTREAM ROCK / ARENA HEROES 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">MAINSTREAM ROCK / ARENA HEROES</span></h1>
+  <p class="lead">候補29枚を収集し、累積リストと照合して重複なし。S候補10枚を2ソースで検証し、U2『Carnaval de Luz』は rock/pop 主体でA判定に降格。最終選出は<strong>S9枚</strong>（5〜10枚の枠内、ゲートなし）。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>候補29枚（S10／A13／B6）→ 重複排除（除去0枚）→ S候補10枚を2ソース検証 → U2をA降格 → 最終9枚・楽曲18曲。A／B候補は品質優先のため未採用で、無理に10枚へは揃えていない。</p></section>
+<section><h2>最終選出 — S確定</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Alter Bridge『Alter Bridge』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-01-09</p><p style="margin:8px 0 0">WikipediaでHard rock、8th studio albumと確認。モダン・ハードロック／アリーナ級フック。</p><p style="margin:6px 0 0">Wikipedia: 8th studio album, American rock band, Napalm Records; MetalTalk: veteran hard rockers / hard rock scene. 12 tracks. 絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">2026年内、オリジナル・スタジオ盤（通算8枚目）を確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Alter_Bridge_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/myles-kennedy-why-now-was-right-time-for-alter-bridge-to-release-self-titled-album" target="_blank" rel="noopener">出典2</a> <a href="https://label.napalmrecords.com/images/bands/alterbridge/ALTERBRIDGE_AlterBridge_PI_ENG.pdf" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Michael Monroe『Outerstellar』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-02-20</p><p style="margin:8px 0 0">Loudwireの2026 hard rock calendar掲載。グラム／クラシック・ロック・リバイバル系の王道。</p><p style="margin:6px 0 0">Blabbermouth: new studio album via Silver Lining Music; Discogs style Hard Rock、Qobuz Rock/Punk。グラム／パンク色はあるがハードロック／ロックンロールが支配的。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（アルバム単独ページなし。アーティスト／一覧ページに2026年作として記載のみ）。Blabbermouth・Qobuz・Cryptic Rockで確認。12曲・約43:45。通算枚数は数え方に差あり：Cryptic Rock等はソロ11枚目、一部レビューは13枚目と表記。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/michael-monroe-releases-music-video-for-disconnected-from-upcoming-outerstellar-album" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com:443/se-en/album/outerstellar-michael-monroe/rf1yq2iynygob" target="_blank" rel="noopener">出典2</a> <a href="https://crypticrock.com/michael-monroe-outerstellar-album-review/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Foo Fighters『Your Favorite Toy』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-04-24</p><p style="margin:8px 0 0">WikipediaでGarage rock / Hard rock、12th studio album。ベンチマーク本人。</p><p style="margin:6px 0 0">Wikipedia: 12th studio album by American rock band, Roswell/RCA; Under the Radar等も12th albumと確認。オルタナティブ・ロック寄りだが大衆的ハード／スタジアム・ロックとしてS範囲。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">10曲構成でやや短めだがフル・スタジオ盤。2026年内確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Your_Favorite_Toy" target="_blank" rel="noopener">出典1</a> <a href="https://www.undertheradarmag.com/news/foo_fighters_announce_new_album_share_title_track_your_favorite_toy/" target="_blank" rel="noopener">出典2</a> <a href="https://rockcellarmagazine.com/foo-fighters-your-favorite-toy-new-album-listen-stream-2026/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Shinedown『Ei8ht』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-05-29</p><p style="margin:8px 0 0">WikipediaでHard rock / Arena rock等、8th studio album。ベンチマーク本人。正式表記Eight、様式化Ei8ht。</p><p style="margin:6px 0 0">Wikipedia: Eight (stylized Ei8ht), 8th studio album, Atlantic; Blabbermouth／Atlantic公式プレスも同日・8枚目。ハードロック中核。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">18曲・約64分と長尺。表記はEi8ht／Eightの両方あり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Eight_(Shinedown_album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/shinedown-announces-new-album-ei8ht-shares-safe-and-sound-single-and-unveils-2026-world-tour" target="_blank" rel="noopener">出典2</a> <a href="https://press.atlanticrecords.com/sites/g/files/g2000014001/files/2026-02/Shinedown%20-%20Album%20Announcement%20-%202.17.26.pdf" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Warning『Everything&#x27;s Falling』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-08-28</p><p style="margin:8px 0 0">WikipediaでAlternative rock / Hard rock / Post-grunge、5th studio album。</p><p style="margin:6px 0 0">Wikipedia genres: Alternative rock, hard rock, alternative metal, post-grunge; 5th studio album, Lava/Republic。ハードロック明記あり。絶対除外要素なし（スペイン語曲Ego含むが除外要素ではない）。</p><p style="margin:6px 0 0;color:var(--ink-2)">12曲・39:04と短めだがフル盤。Billboard Top Hard Rock Albums 1位との報道もあり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Everything%27s_Falling" target="_blank" rel="noopener">出典1</a> <a href="https://www.udiscovermusic.com/news/the-warning-everythings-falling/" target="_blank" rel="noopener">出典2</a> <a href="https://music.apple.com/th/album/everythings-falling/6776723739" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Airbourne『Airbourne』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-08-28</p><p style="margin:8px 0 0">WikipediaでHard rock、6th studio album。AC/DC系クラシック・ハードロック・リバイバル。</p><p style="margin:6px 0 0">Wikipedia: 6th studio album by Australian hard rock band, Spinefarm; MyGlobalMind genre Hard rock。AC/DC系王道ハードロック。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">12曲、Boneshaker (2019)以来7年ぶり。</p><p style="margin:6px 0 0;color:var(--ink-2)">一部媒体は2026-09-04発売と表記し日付に食い違いあり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Airbourne_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://crypticrock.com/airbourne-airbourne-album-review/" target="_blank" rel="noopener">出典2</a> <a href="https://myglobalmind.com/2026/08/27/airbourne-self-titled-album-review/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Europe『Come This Madness』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-09-25</p><p style="margin:8px 0 0">12th studio album、Hard Rock、arena-oriented／anthemic hard rockとレビュー。</p><p style="margin:6px 0 0">Wikipedia: 12th studio album, Swedish rock band; Sonic Perspectives genre Hard Rock、Apple Music Hard Rock。80s AORと現代ハードロックの融合。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">11曲・約41分。Walk the Earth (2017)以来9年ぶり。ゲストTobias Forge／Mikael Åkerfeldt参加だがジャンル逸脱なし。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Come_This_Madness" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/europe-releases-music-video-for-come-this-madness-title-track" target="_blank" rel="noopener">出典2</a> <a href="https://www.sonicperspectives.com/album-reviews/europe-come-this-madness/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Greta Van Fleet『Palace for the People』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-10-09</p><p style="margin:8px 0 0">Hard rock、arena-driven sound、classic rock influences and modern songwritingと報道。ベンチマーク本人。</p><p style="margin:6px 0 0">Blabbermouth: new studio album due Oct 9, Republic, rock and roll record; Apple Music: hard rockers／still very much a hard-rock band、13曲58分。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（アルバム単独ページは見つからず、バンド／ディスコグラフィーページに4th studio album・2026-10-09と記載）。Blabbermouth・Louder・Apple Musicで確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/greta-van-fleet-shares-tear-it-down-single-from-upcoming-palace-for-the-people-album" target="_blank" rel="noopener">出典1</a> <a href="https://www.loudersound.com/bands-artists/greta-van-fleet-announce-palace-for-the-people-album-share-ballad-saw-you-stand" target="_blank" rel="noopener">出典2</a> <a href="https://en.wikipedia.org/wiki/Greta_Van_Fleet_discography" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Nickelback『Everything Under the Sun』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-10-30</p><p style="margin:8px 0 0">WikipediaでHard rock / Pop rock、11th studio album。post-grunge riffsとarena-ready chorusesの報道あり。</p><p style="margin:6px 0 0">Wikipedia: 11th studio album, Virgin Music Group; Apple Music Hard Rock。ただしレビューではカントリー・ロック色が強いとの指摘あり、境界線は明示する。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">12曲・約44分（デラックスにボーナス3曲）。カントリー寄りの曲が多めな点はS内での弱点として記録。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Everything_Under_the_Sun_(Nickelback_album)" target="_blank" rel="noopener">出典1</a> <a href="https://music.apple.com/th/album/everything-under-the-sun/6784018115" target="_blank" rel="noopener">出典2</a> <a href="https://www.soundlinkmagazine.com/nickelback-everything-under-the-sun-2026-album-review/" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>A／B候補 — 未採用</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Chez Kane『Reckless』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-03-27</p><p style="margin:8px 0 0">Melodic Hard Rock、arena-ready chorusesと報道。3rd studio album。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない。MELODIC HARD ROCK寄りとの境界判定が必要。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.rockumweb.com/reportes/1951/chez-kane-share-too-dangerous-and-present-reckless-album" target="_blank" rel="noopener">出典1</a> <a href="https://myglobalmind.com/2026/03/24/chez-kane-reckless-review/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Black Crowes『A Pound of Feathers』<span style="color:var(--accent);font-size:13px"> [B]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-03-13</p><p style="margin:8px 0 0">2026 rock albums一覧掲載。モダンなサザン／クラシック・ロック大物枠。</p><p style="margin:6px 0 0;color:var(--ink-2)">Southern Rock条件付き適合。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Black Label Society『Engines of Demolition』<span style="color:var(--accent);font-size:13px"> [B]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-03-27</p><p style="margin:8px 0 0">2026 rock albums一覧掲載。サザン色のあるモダン・ハードロック。</p><p style="margin:6px 0 0;color:var(--ink-2)">ヘヴィ寄りのため境界判定が必要。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://travel2concert.com/rock-metal-albums-releases/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Collective Soul『Touch and Go』<span style="color:var(--accent);font-size:13px"> [B]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-04-18</p><p style="margin:8px 0 0">13th studio album、melodic alternative rock／radio-ready chorusesと報道。Post-Grunge系大物。</p><p style="margin:6px 0 0;color:var(--ink-2)">Record Store Day先行発売、一般発売は2026-07-31。Wikipediaでは確認できない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://audioinkradio.com/2026/06/collective-souls-touch-and-go-gets-wide-release-after-record-store-day-debut/" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Pretty Reckless『Dear God』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-06-26</p><p style="margin:8px 0 0">5th studio albumとして2026 rock一覧掲載。モダン・ハードロック／アリーナ・アンセム調。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Muse『The Wow! Signal』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-06-26</p><p style="margin:8px 0 0">WikipediaでAlternative rock / Hard rock等、10th studio album。stadium-ready rockとの説明あり。</p><p style="margin:6px 0 0;color:var(--ink-2)">電子音要素があるため絶対除外との境界を要確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Wow!_Signal_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Deep Purple『Splat!』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-07-03</p><p style="margin:8px 0 0">Hard rock legendsの24th studio albumと報道。クラシック・ハードロック大物。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Rolling Stones『Foreign Tongues』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-07-10</p><p style="margin:8px 0 0">25th studio albumとして2026 rock一覧掲載。スタジアム級クラシック・ロック。</p><p style="margin:6px 0 0;color:var(--ink-2)">ブルース色の強さで境界判定が必要。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jack White『Frozen Charlotte』<span style="color:var(--accent);font-size:13px"> [B]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-07-10</p><p style="margin:8px 0 0">PopMattersでBlues rock / Garage rock revival、DiscogsでGarage Rock。クラシック・ロック・リバイバル寄り。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.popmatters.com/50-best-rock-albums-2026/4" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/37840488-Jack-White-Frozen-Charlotte?redirected=true" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Weezer『Weezer (Gold Album)』<span style="color:var(--accent);font-size:13px"> [B]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-08-21</p><p style="margin:8px 0 0">20th studio albumとして報道。アリーナ級オルタナティブ・ロック大物。</p><p style="margin:6px 0 0;color:var(--ink-2)">パワー・ポップ色との境界判定が必要。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://travel2concert.com/rock-metal-albums-releases/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Audrey Horne『Achilles』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-09-04</p><p style="margin:8px 0 0">Hard Rock、8th studio album、huge chorus／stadium向けアンセムとレビュー。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.gravenoisemedia.com/album-review-audrey-horne-achilles-napalm-records/" target="_blank" rel="noopener">出典1</a> <a href="https://rockposer.com/2026/09/10/review-audrey-horne-achilles/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Kasabian『Act III』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-09-04</p><p style="margin:8px 0 0">9th studio album、UK rock大物。スタジアム・アンセム調オルタナティブ・ロック。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない。ダンス／電子音要素との境界を要確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://travel2concert.com/rock-metal-albums-releases/" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Nothing But Thieves『Stray Dogs』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-09-25</p><p style="margin:8px 0 0">5th studio album、Alternative / Rock、アリーナ・ツアー級のモダン・ロック。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.ticketmaster.ie/artist/1939994" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/38521071-Nothing-But-Thieves-Stray-Dogs" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Tony Iommi『From the Dark』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-10-23</p><p style="margin:8px 0 0">21年ぶりソロ・スタジオ作として2026 rock一覧掲載。クラシック・ハードロック大物。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://travel2concert.com/rock-metal-albums-releases/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Queens of the Stone Age『Perfecth』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-10-30</p><p style="margin:8px 0 0">9th studio album、alternative rock outfit／hard rock heavyweightsと報道。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Perfecth" target="_blank" rel="noopener">出典1</a> <a href="https://consequence.net/2026/08/queens-of-the-stone-age-new-album-perfecth-single-insignificant-other-stream/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Editors『Surface, Echo &amp; Sound』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-10-30</p><p style="margin:8px 0 0">PopMattersでIndie rock / Post-punk revival、oversized anthems that sound as good in the arenaと評価。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.popmatters.com/50-best-rock-albums-2026/4" target="_blank" rel="noopener">出典1</a> <a href="https://travel2concert.com/rock-metal-albums-releases/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Fuel『Pendulum』<span style="color:var(--accent);font-size:13px"> [B]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-10-30</p><p style="margin:8px 0 0">7th studio albumとして2026 rock一覧掲載。Post-Grunge／モダン・ロック枠。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Asia『Indigo』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-11-06</p><p style="margin:8px 0 0">14th studio albumとして2026 rock一覧掲載。メロディック／AOR系アリーナ・ロック大物。</p><p style="margin:6px 0 0;color:var(--ink-2)">プログレ色との境界判定が必要。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="http://discogs.com/release/39094902-Asia-Indigo" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Royal Blood『Dead Company』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-11-13</p><p style="margin:8px 0 0">5th studio albumとして2026 rock一覧掲載。モダン・ハード／オルタナティブ・ロック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">U2『Carnaval de Luz』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-11-13</p><p style="margin:8px 0 0">WikipediaでRock / Pop、16th studio album。スタジアム級王道ロック大物。</p><p style="margin:6px 0 0">Wikipedia: 16th studio album、primarily rock and pop album; 公式U2.comも16th studio album・12曲。ハードロックではなくロック／ポップが支配的で、Dolly Partonとのデュエット曲もあり、対象ジャンルのS基準には届かずA判定。絶対除外要素（ラップ／ニューメタル／トランス等）はなし。</p><p style="margin:6px 0 0;color:var(--ink-2)">Songs of Experience (2017)以来9年ぶりの新作スタジオ盤。2026年はEP Days of Ash／Easter Lilyに続く3作目の新曲リリースで、EPを数えるかどうかで通算の数え方に注意（本作は16枚目と公式明記）。</p><p style="margin:6px 0 0;color:var(--ink-2)">ポップ／電子音要素との境界を要確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Carnaval_de_Luz" target="_blank" rel="noopener">出典1</a> <a href="https://www.u2.com/blogs/news/carnaval-de-luz-new-album-coming-in-november" target="_blank" rel="noopener">出典2</a> <a href="https://www.officialcharts.com/albums/u2-carnaval-de-luz/" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>境界メモ</h2>
+<p>U2『Carnaval de Luz』はスタジオ盤・2026年発売としては正規だが、Wikipedia上も rock/pop が主体でハードロック適合がS候補中最弱のためA判定。Nickelback『Everything Under the Sun』はカントリー色の指摘があるが、Apple Music等で Hard Rock 分類のためS維持。Michael Monroe『Outerstellar』は Wikipedia アルバムページでは確認できず、Loudwire 等の別ソースで確認した。</p></section>
+
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：指定年厳守・アルバム重複禁止・品質優先で5〜10枚（5枚で合格、10枚は最大）。絶対除外：ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ。発売年とジャンル適合は2ソース以上で確認し、確認できないものはその旨を明記する。</p>
+</footer>
+</div>
+</body>
+</html>
