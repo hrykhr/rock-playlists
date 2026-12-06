@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>2026 HARD ROCK 候補一覧</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style></head><body><main>
+<h1>2026 HARD ROCK 候補一覧</h1><p class="lead">候補33枚。S検証14枚でゲート停止し、Hiroの判断で推薦10枚に確定。落選4枚：Heavens Edge、Mad Max、Gary John Barden、Chez Kane。</p>
+<section class="card"><h2>Alter Bridge — Alter Bridge</h2><p>発売日：2026-01-09／収集時ランク：S／検証：未検証／未検証</p><p>Napalm describes memorable riffs, infectious vocal melodies and dueling guitar attack; listed as 8th studio album Jan 9 2026. Classic modern hard rock.</p><p><a href="https://label.napalmrecords.com/images/bands/alterbridge/ALTERBRIDGE_AlterBridge_PI_ENG.pdf" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Gluecifer — Same Drug New High</h2><p>発売日：2026-01-16／収集時ランク：S／検証：A／A</p><p>AllMusic/Qobuzは「hard rockとgarage punkのブレンド」と説明し、HMVはHard Rock分類。ただしパンク／ガレージ色が支配的で、骨太ハードロックというよりスカンジナビアン・アクションロック／パンク寄り</p><p><a href="https://en.wikipedia.org/wiki/Gluecifer" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/same-drug-new-high-mw0004632820" target="_blank" rel="noopener">出典2</a> <a href="https://napalmrecords.com/english/gluecifer-same-drug-new-high-red-lp.html" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Temple Balls — Temple Balls</h2><p>発売日：2026-02-13／収集時ランク：S／検証：S／最終選出</p><p>QobuzがHard Rock分類、Tuonela／Sleaze Roxxが「pedal-to-the-metal hard rock」「melodic hard rock」と評するフィンランド産ハードロック</p><p><a href="https://en.wikipedia.org/wiki/Temple_Balls" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/nl-nl/interpreter/temple-balls/2773936" target="_blank" rel="noopener">出典2</a> <a href="https://sleazeroxx.com/reviews/temple-balls-temple-balls/" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Michael Monroe — Outerstellar</h2><p>発売日：2026-02-20／収集時ランク：A／検証：未検証／未検証</p><p>Sleaze rock / glam metal veteran (Hanoi Rocks frontman); listed Feb 20 2026 Silver Lining. Sleaze/Glam is A-fit per criteria.</p><p><a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Black Swan — Paralyzed</h2><p>発売日：2026-02-27／収集時ランク：S／検証：S／最終選出</p><p>Blabbermouthが「all-star hard rock collective」と紹介、Sonic PerspectivesはGenre: Melodic Hard Rock、DiscogsはStyle: Hard Rock, Heavy Metal</p><p><a href="https://blabbermouth.net/news/black-swan-featuring-jeff-pilson-robin-mcauley-reb-beach-and-matt-starr-shares-paralyzed-title-track" target="_blank" rel="noopener">出典1</a> <a href="https://www.sonicperspectives.com/album-reviews/black-swam-paralyzed/" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/36692845" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>The Black Crowes — A Pound of Feathers</h2><p>発売日：2026-03-13／収集時ランク：A／検証：未検証／未検証</p><p>AllMusic/Riff: Stones/Faces-style basic hard rock predominates, blues-based rock, molten riffs; March 13 via Silver Arrow. Bluesy Hard Rock = A-fit.</p><p><a href="https://www.allmusic.com/album/a-pound-of-feathers-mw0004755665" target="_blank" rel="noopener">出典1</a> <a href="https://guitar.com/features/interviews/rich-robinson-on-why-the-black-crowes-channeled-the-spirit-of-20-year-olds-showing-the-fk-off-on-their-new-album/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>The Gems — Year Of The Snake</h2><p>発売日：2026-03-13／収集時ランク：S／検証：S／最終選出</p><p>Blabbermouthが「Swedish hard rock band」と明記し、Van Halen／Europe系の80s型ハードロック・グルーヴと紹介。Napalm発売の2枚目</p><p><a href="https://blabbermouth.net/news/the-gems-announce-second-album-year-of-the-snake" target="_blank" rel="noopener">出典1</a> <a href="https://distortedsoundmag.com/the-gems-announce-new-album-year-of-the-snake/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Tyketto — Closer To The Sun</h2><p>発売日：2026-03-20／収集時ランク：S／検証：S／最終選出</p><p>CDJapanが「American hard rock legend」と紹介、レビュー各誌がmelodic hard rockと評する。Silver Lining Music発売</p><p><a href="https://www.cdjapan.co.jp/product/KICP-4113" target="_blank" rel="noopener">出典1</a> <a href="https://www.metalmusicarchives.com/album/tyketto/closer-to-the-sun" target="_blank" rel="noopener">出典2</a> <a href="https://www.metaltalk.net/album-review-tyketto-closer-to-the-sun-a-powerful-return-after-ten-years.php" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Lou Gramm — Released</h2><p>発売日：2026-03-27／収集時ランク：A／検証：未検証／未検証</p><p>Foreigner vocalist solo, classic rock / melodic hard rock; listed Mar 27 (Wikipedia Mar 27, Loudwire Mar 27) via HNE.</p><p><a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Chez Kane — Reckless</h2><p>発売日：2026-03-27／収集時ランク：S／検証：S／S→落選</p><p>DiscogsがStyle: Hard Rock, AOR、Qobuz紹介文が80s AOR／melodic hard rock系と説明。Frontiers発売、プロデュースはCrazy LixxのDanny Rexon</p><p><a href="https://www.discogs.com/release/36894118-Chez-Kane-Reckless/image/SW1hZ2U6MTQwMjc4NzE3" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/us-en/interpreter/chez-kane/8230552" target="_blank" rel="noopener">出典2</a> <a href="https://frontiers.shop/products/chez-kane-reckless-black-vinyl" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Black Label Society — Engines Of Demolition</h2><p>発売日：2026-03-27／収集時ランク：B／検証：未検証／未検証</p><p>Veteran heavy metal / Southern metal band with hard-rock-leaning heavy riffs; listed Mar 27 2026. Heavy Metal veteran hard-rock-leaning = B-fit.</p><p><a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Hardline — Shout</h2><p>発売日：2026-04-17／収集時ランク：S／検証：S／最終選出</p><p>QobuzがGenre: Metal / Hard Rock（10曲・46:33）と分類。Wikipediaは前作までのmelodic hard rock/AORから本作はよりハードなトーンへの転換と記述</p><p><a href="https://en.wikipedia.org/wiki/Hardline_(band)" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/be-nl/album/shout-hardline/u74o5e8syzdry" target="_blank" rel="noopener">出典2</a> <a href="https://myglobalmind.com/2026/03/10/hardline-shout-review/" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Foo Fighters — Your Favorite Toy</h2><p>発売日：2026-04-24／収集時ランク：A／検証：未検証／未検証</p><p>Listed Apr 24 2026 in Wikipedia 2026 rock list and Loudwire calendar; guitar-driven hard-edged classic/alternative rock with hard rock edge = A-fit.</p><p><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Sevendust — One</h2><p>発売日：2026-05-01／収集時ランク：A／検証：未検証／未検証</p><p>Consequence: hard-rock staples Sevendust delivered topnotch album in 2026; listed May 1 2026. Note metal edge, kept as A/B borderline wide interpretation.</p><p><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Frontline — Rebirth</h2><p>発売日：2026-05-15／収集時ランク：B／検証：未検証／未検証</p><p>Frontiers: German melodic rock pioneers, European AOR since late 1980s, 14 AOR tracks with anthemic choruses; May 15 2026. AOR = B-fit.</p><p><a href="https://rockandbluesmuse.com/2026/04/02/melodic-rockers-frontline-announce-new-album-rebirth/" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Shinedown — Ei8ht</h2><p>発売日：2026-05-29／収集時ランク：S／検証：未検証／未検証</p><p>Wikipedia: Shinedown releases eighth studio album Eight May 29; Sputnik tags Shinedown hard rock, latest EI8HT 2026. Mainstream hard rock.</p><p><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Evanescence — Sanctuary</h2><p>発売日：2026-06-05／収集時ランク：A／検証：未検証／未検証</p><p>Consequence/Loudwire best hard rock 2026 lists include Evanescence Sanctuary; Wikipedia June 5 sixth studio album. Hard rock with gothic/alternative edge, wide interpretation.</p><p><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>The Pretty Reckless — Dear God</h2><p>発売日：2026-06-26／収集時ランク：S／検証：S／最終選出</p><p>Wikipediaの単独アルバムページあり。アメリカのロック／ハードロック・バンドの作品で、Billboard Mainstream Rock Airplay 1位シングル「For I Am Death」を収録</p><p><a href="https://en.wikipedia.org/wiki/Dear_God_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://loudwire.com/pretty-reckless-2026-tour-dates-new-album-dear-god/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Deep Purple — Splat!</h2><p>発売日：2026-07-03／収集時ランク：S／検証：S／最終選出</p><p>Wikipediaが「English hard rock band Deep Purpleの24枚目のスタジオ盤」と明記。Blabbermouth／earMUSICも「heaviest album in many years」のハードロック作として発表</p><p><a href="https://en.wikipedia.org/wiki/Splat!_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/deep-purple-announces-heaviest-studio-album-in-many-years-splat" target="_blank" rel="noopener">出典2</a> <a href="https://www.earmusic.com/news/splat/" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>The Rolling Stones — Foreign Tongues</h2><p>発売日：2026-07-10／収集時ランク：A／検証：未検証／未検証</p><p>Wikipedia July 10 25th studio album, No.1 UK; classic rock with hard edge = A-fit.</p><p><a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典1</a> <a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Airbourne — Airbourne</h2><p>発売日：2026-09-04／収集時ランク：S／検証：未検証／未検証</p><p>Australian hard rock band in AC/DC tradition; listed Sep 4 2026 Spinefarm in Loudwire calendar and Wikipedia list; Sputnik tags Airbourne hard rock.</p><p><a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Audrey Horne — Achilles</h2><p>発売日：2026-09-04／収集時ランク：S／検証：S／最終選出</p><p>Blabbermouthが「Norwegian hard rock unit」と明記、Napalm Records発売。11曲はhigh-energy heavy rockからmelodic／progressiveな曲までを含むと紹介</p><p><a href="https://blabbermouth.net/news/norways-audrey-horne-announces-new-album-achilles" target="_blank" rel="noopener">出典1</a> <a href="https://distortedsoundmag.com/audrey-horne-announce-new-album-achilles/" target="_blank" rel="noopener">出典2</a> <a href="https://www.allmusic.com/album/achilles-mw0004834640" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Mad Max — Stories Of Destiny</h2><p>発売日：2026-09-04／収集時ランク：S／検証：S／S→落選</p><p>Blabbermouthが「German melodic hard rock veterans」と明記、ROAR（Reigning Phoenix Music）発売。ギター主体のアンセムとタイムレスなハードロックと紹介</p><p><a href="https://blabbermouth.net/news/german-hard-rock-veterans-mad-max-announce-new-studio-album-stories-of-destiny-share-first-single-silver" target="_blank" rel="noopener">出典1</a> <a href="https://grande-rock.com/news/mad-max-to-release-new-studio-album-stories-of-destiny-on-september-4th-2026/" target="_blank" rel="noopener">出典2</a> <a href="https://www.allmusic.com/album/stories-of-destiny-mw0004848320" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Shakra — Just Live Loud!</h2><p>発売日：2026-09-04／収集時ランク：S／検証：S／最終選出</p><p>DiscogsがStyle: Hard Rock、AllMusic／Frontiers系発表がスイスのハードロック・ベテランの14枚目のスタジオ盤と明記</p><p><a href="https://www.allmusic.com/artist/shakra-mn0000636077" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/38405589-Shakra-Just-Live-Loud" target="_blank" rel="noopener">出典2</a> <a href="https://sleazeroxx.com/shakra-unleash-video-for-track-let-the-show-begin/" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Gary John Barden — Empowered Emotions</h2><p>発売日：2026-09-18／収集時ランク：S／検証：S／S→落選</p><p>Blabbermouthが「melodic hard rock」と繰り返し明記し、classic melodic hard rock／strong riffs, memorable chorusesと紹介。Frontiers発売、Michael Vossとの共作</p><p><a href="https://blabbermouth.net/news/ex-michael-schenker-group-singer-gary-john-barden-announces-new-studio-album-empowered-emotions" target="_blank" rel="noopener">出典1</a> <a href="https://www.knac.com/news/news/garyjohnbarden-newalbum-empoweredemotions/" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/gary-john-barden-empowered-emotions" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Europe — Come This Madness</h2><p>発売日：2026-09-25／収集時ランク：S／検証：未検証／未検証</p><p>Blabbermouth: Swedish hard rock veterans Europe, studio album due Sep 25 via Silver Lining, powerhouse vocals and sweeping guitar solos; Wikipedia confirms Sep 25 twelfth studio album.</p><p><a href="https://blabbermouth.net/news/europe-releases-music-video-for-come-this-madness-title-track" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Greta Van Fleet — Palace for the People</h2><p>発売日：2026-10-09／収集時ランク：A／検証：未検証／未検証</p><p>Sputnik hard rock Oct 2026 list includes Greta Van Fleet Palace for the People; Wikipedia Oct 9. Classic rock with hard edge = A-fit, Led Zeppelin-influenced riffs.</p><p><a href="https://www.sputnikmusic.com/newreleases/hard-rock/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Nickelback — Everything Under The Sun</h2><p>発売日：2026-10-30／収集時ランク：A／検証：未検証／未検証</p><p>Sputnik hard rock Oct 2026 list and Loudwire Oct 30 listing; mainstream hard rock / post-grunge.</p><p><a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典1</a> <a href="https://www.sputnikmusic.com/newreleases/hard-rock/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Asia — Indigo</h2><p>発売日：2026-11-06／収集時ランク：B／検証：未検証／未検証</p><p>Listed Nov 6 2026 Frontiers in Loudwire/Wikipedia; Asia are AOR / progressive classic rock supergroup, AOR = B-fit.</p><p><a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/2026_in_rock_music" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Heavens Edge — Philadelphia</h2><p>発売日：2026-11-13／収集時ランク：S／検証：S／S→落選</p><p>Blabbermouthが「Philadelphia hard rock legends」と明記、Rock Reportはmelodic rock分類。Frontiers発売の新スタジオ盤</p><p><a href="https://blabbermouth.net/news/heavens-edge-announces-new-album-philadelphia-shares-whats-he-got-single" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/release/philadelphia-mr0007122016" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/heavens-edge-philadelphia" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Girish and the Chronicles — Disintegrate</h2><p>発売日：2026-11-20／収集時ランク：S／検証：S／最終選出</p><p>DiscogsがStyle: Hard Rock、BraveWordsが「melodic hard rock and classic heavy metal foundations」と紹介。Frontiers発売、インドのハードロック・バンドの4枚目</p><p><a href="https://www.allmusic.com/album/release/disintegrate-mr0007122015" target="_blank" rel="noopener">出典1</a> <a href="http://discogs.com/release/39083628-Girish-And-The-Chronicles-Disintegrate" target="_blank" rel="noopener">出典2</a> <a href="https://bravewords.com/news/girish-and-the-chronicles-release-new-album-official-mindhole-video-streaming/" target="_blank" rel="noopener">出典3</a></p></section>
+<section class="card"><h2>Molly Hatchet — Lost Horizon</h2><p>発売日：2026-11-27／収集時ランク：A／検証：未検証／未検証</p><p>Sputnik hard rock Nov 2026 list includes Molly Hatchet Lost Horizon; Loudwire Nov 27 Steamhammer. Southern / bluesy hard rock = A-fit.</p><p><a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典1</a> <a href="https://www.sputnikmusic.com/newreleases/hard-rock/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Drive, She Said — Pass The Torch</h2><p>発売日：2026-12-04／収集時ランク：B／検証：未検証／未検証</p><p>Grande Rock/Frontiers: AOR veteran Mark Mangold, melodic rock with big choruses, intersection of AOR, melodic rock and classic melodic hard rock; Dec 4 2026 Frontiers. AOR = B-fit.</p><p><a href="https://grande-rock.com/news/drive-she-said-to-release-new-studio-album-pass-the-torch-on-december-4th-2026/" target="_blank" rel="noopener">出典1</a> <a href="https://loudwire.com/2026-hard-rock-metal-album-release-calendar/" target="_blank" rel="noopener">出典2</a></p></section>
+
+</main></body></html>

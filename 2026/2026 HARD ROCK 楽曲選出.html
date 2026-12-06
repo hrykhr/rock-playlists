@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>2026 HARD ROCK 楽曲選出</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style></head><body><main>
+<h1>2026 HARD ROCK 楽曲選出</h1><p class="lead">最終10枚・20曲、全曲シングル、バラード例外なし。Spotifyプレイリスト「2026年HARD ROCK」20曲・全曲アルバム収録版。</p>
+<section class="card"><h2>Temple Balls — 「Tokyo Love」</h2><p>アルバム『Temple Balls』／3:46／シングル：はい</p><p>第3シングル（公式リリックビデオ）。レビュー誌の standout 評価が集中。YouTube再生回数は未確認。</p><p><a href="https://www.youtube.com/watch?v=4-ikBZgIeYQ" target="_blank" rel="noopener">出典1</a> <a href="http://www.metalmusicarchives.com/album/temple-balls/temple-balls" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Temple Balls — 「There Will Be Blood」</h2><p>アルバム『Temple Balls』／3:41／シングル：はい</p><p>第1シングル（公式MV）。YouTube再生回数は未確認。</p><p><a href="https://www.youtube.com/watch?v=lf1Y6NkhxbY" target="_blank" rel="noopener">出典1</a> <a href="https://sleazeroxx.com/reviews/temple-balls-temple-balls/" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Black Swan — 「Paralyzed」</h2><p>アルバム『Paralyzed』／4:57／シングル：はい</p><p>タイトル曲シングル（公式MV）。KNAC／Fireworks が Top tracks に選出。YouTube再生回数は未確認。</p><p><a href="https://www.youtube.com/watch?v=hpM_iCiTIb4" target="_blank" rel="noopener">出典1</a> <a href="http://www.metalmusicarchives.com/album/black-swan/paralyzed" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Black Swan — 「If I Was King」</h2><p>アルバム『Paralyzed』／5:14／シングル：はい</p><p>シングル（公式MV）。Reb Beach 自身が看板曲と発言。YouTube再生回数は未確認。I&#x27;m Ready は本人が radio power ballad と明言したバラードのため不採用。</p><p><a href="https://www.youtube.com/watch?v=Dfc9K94mAmo" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>The Gems — 「Gravity (feat. Tommy Johansson)」</h2><p>アルバム『Year Of The Snake』／4:02／シングル：はい</p><p>シングル（バンド初のフィーチャリング曲）。YouTube公式ビデオ約204K回（公式チャンネル掲載表示由来）。Walls（1:23）は2分以下で除外、Forgive And Forget は公式解説で ballad と明記され不採用。</p><p><a href="https://www.youtube.com/watch?v=7nzGNw8t-yg" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>The Gems — 「Year Of The Snake」</h2><p>アルバム『Year Of The Snake』／3:16／シングル：はい</p><p>タイトル曲シングル。ドイツ・ロック・エアプレイ・チャート1位。YouTube公式ビデオ約107K回（同表示由来）。</p><p><a href="https://www.youtube.com/watch?v=CZzpb-MYrsg" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Tyketto — 「Higher Than High」</h2><p>アルバム『Closer To The Sun』／4:21／シングル：はい</p><p>第1弾シングル。YouTube公式ビデオ約291K〜296K回（公式プレイリスト掲載表示由来、本作最高）。The Picture は公式解説で power balladry と明記され不採用。</p><p><a href="https://www.youtube.com/watch?v=xN9V8M0GDgU" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Tyketto — 「Closer To The Sun」</h2><p>アルバム『Closer To The Sun』／5:01／シングル：はい</p><p>第3弾シングル／タイトル曲。YouTube公式ビデオ約213K〜218K回。レーベル解説に wistful の表現があるがバラードとは分類されておらず anthemic とされる（境界ケースとして明示）。</p><p><a href="https://www.youtube.com/watch?v=aJRLmQshwdQ" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Hardline — 「Rise Up」</h2><p>アルバム『Shout』／4:03／シングル：はい</p><p>ファーストシングル（公式MV）。YouTube公式表示は未確認、第三者集計 REVERB database 約222,533回（第三者の数字）。When You Came Into My Life は Scorpions のカバー＋バラード色で不採用、Glow はレビューで moving ballad と明記され不採用。</p><p><a href="https://www.youtube.com/watch?v=nhRjTU-_7ug" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/release/shout-mr0007040123" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Hardline — 「Shout」</h2><p>アルバム『Shout』／4:31／シングル：はい</p><p>タイトル曲シングル（公式MV）。YouTube再生回数は未確認。</p><p><a href="https://www.youtube.com/watch?v=8g_oD6NQmrg" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>The Pretty Reckless — 「For I Am Death」</h2><p>アルバム『Dear God』／3:40／シングル：はい</p><p>第1弾シングル。Billboard Mainstream Rock Airplay 1位（バンド4作連続1位）。公式表示は未確認、第三者集計 vidIQ 約3.31M回（第三者の数字）。Life Evermore Pt.1/2/3 は各0:43前後で2分以下のため除外。</p><p><a href="https://www.youtube.com/watch?v=GWTNGMAH500" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Dear_God_(album)" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>The Pretty Reckless — 「When I Wake Up」</h2><p>アルバム『Dear God』／3:33／シングル：はい</p><p>第2弾シングル（公式MV）。第三者集計 vidIQ 約1.08M回（第三者の数字）。</p><p><a href="https://www.youtube.com/watch?v=E7yaK9k6K48" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Deep Purple — 「Arrogant Boy」</h2><p>アルバム『Splat!』／3:18／シングル：はい</p><p>リードシングル。YouTube公式MV（earMUSIC）約2.2M回（公式チャンネル一覧表示由来、本作シングル中最大）。</p><p><a href="https://www.youtube.com/watch?v=SoSr0sStFaE" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Splat!_(album)" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Deep Purple — 「Diablo」</h2><p>アルバム『Splat!』／4:01／シングル：はい</p><p>第2弾シングル（Keith Urban ゲスト参加）。YouTube公式MV約1.4M回（第三者ミラー表示に基づく参考値）。長さは版により 3:16／4:00 と食い違うが Spotify アルバム収録版は 4:01（4:00版）。</p><p><a href="https://www.youtube.com/watch?v=Z4RpBEg5uis" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Audrey Horne — 「Insanity」</h2><p>アルバム『Achilles』／4:24／シングル：はい</p><p>第1弾シングル（公式MV）。YouTube再生回数は未確認。Prodrome（1:03）は2分以下で除外、Pretty Little Lies はレビューで ballad と明記され不採用。</p><p><a href="https://www.youtube.com/watch?v=oy5yO0Kw8gs" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Audrey Horne — 「God Damn Beautiful」</h2><p>アルバム『Achilles』／3:38／シングル：はい</p><p>第2弾シングル（公式MV）。レーベルが hit material と明記。YouTube再生回数は未確認（タイトル曲 Achilles との入れ替えは再生回数実数次第の余地あり）。</p><p><a href="https://www.youtube.com/watch?v=BdnOqjcctY0" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Shakra — 「Just Live Loud!」</h2><p>アルバム『Just Live Loud!』／3:18／シングル：はい</p><p>タイトル曲シングル（公式MV）。YouTube再生回数は未確認。Left Outside Alone は Anastacia のカバーで対象外。</p><p><a href="https://www.youtube.com/watch?v=zUtjY2O6q9w" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/38405589-Shakra-Just-Live-Loud" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Shakra — 「Let The Show Begin」</h2><p>アルバム『Just Live Loud!』／5:30／シングル：はい</p><p>発売時フォーカストラック／シングル（公式MV、アルバム冒頭曲）。YouTube再生回数は未確認。</p><p><a href="https://www.youtube.com/watch?v=TeYVewNfI9Y" target="_blank" rel="noopener">出典1</a></p></section>
+<section class="card"><h2>Girish and the Chronicles — 「Disintegrate」</h2><p>アルバム『Disintegrate』／4:37／シングル：はい</p><p>タイトル曲シングル（公式MV）。YouTube再生回数は未確認。You はアコースティック・バラードで不採用。</p><p><a href="https://www.youtube.com/watch?v=C9HJ4ZOlhBk" target="_blank" rel="noopener">出典1</a> <a href="https://open.spotify.com/album/5QJa5JXa0auSkW2xrhagmM" target="_blank" rel="noopener">出典2</a></p></section>
+<section class="card"><h2>Girish and the Chronicles — 「Mindhole」</h2><p>アルバム『Disintegrate』／3:43／シングル：はい</p><p>発売日フォーカストラック（公式MV）。YouTube再生回数は未確認。OnlyMetal.news が &#x27;80s-meets-grunge spin と評しておりグランジ要素は境界として明示（リフ主体のハードロックとして採用）。</p><p><a href="https://www.youtube.com/watch?v=NsNspfjwcZs" target="_blank" rel="noopener">出典1</a></p></section>
+
+</main></body></html>
