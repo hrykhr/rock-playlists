@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 MELODIC POWER & TRADITIONAL METAL 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">MELODIC POWER &amp; TRADITIONAL METAL</span></h1>
+  <p class="lead">候補<strong>26枚</strong>を収集し、累積リストと照合して重複を除外。S検証で<strong>15枚</strong>がS判定となり上限を超過したためゲートで停止し、Hiroの判断で推薦5枚を落として<strong>最終10枚</strong>に確定した。</p>
+</header>
+<div class="flow"><h2>選出の流れ</h2><div class="flow-steps">
+<div class="step"><div class="num">26<small>枚</small></div><div class="label">候補収集</div><div class="note">2026年発売のオリジナル・スタジオ盤</div></div>
+<div class="step"><div class="num">26<small>枚</small></div><div class="label">重複排除</div><div class="note">累積リスト照合で重複なし</div></div>
+<div class="step"><div class="num">15<small>枚</small></div><div class="label">S検証</div><div class="note">2ソース以上で検証、A降格3枚</div></div>
+<div class="step"><div class="num">5<small>枚</small></div><div class="label">ゲートで落選</div><div class="note">Hiroが推薦どおり承認</div></div>
+<div class="step final"><div class="num">10<small>枚</small></div><div class="label">最終選出</div><div class="note">各2曲・計20曲へ</div></div>
+</div></div>
+<section>
+  <div class="sec-head"><span class="sec-no">01</span><h2>候補アルバム一覧</h2><span class="count">26 ALBUMS</span></div>
+  <p class="sec-desc">適合ランクは候補段のS／A／B、検証後の最終判定はバッジで示す。発売日とジャンル適合は出典で確認した。</p>
+  <div class="table-card"><table>
+  <thead><tr><th>No.</th><th>アーティスト／アルバム</th><th>発売日</th><th>適合と根拠</th><th>出典</th></tr></thead>
+  <tbody>
+<tr><td class="no-cell" data-label="No.">01</td><td data-label="アーティスト／アルバム"><div class="artist">Kamelot</div><div class="album">Dark Asylum</div></td><td data-label="発売日"><span class="date">2026-08-28</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: fourteenth studio album by American power metal band Kamelot. Blabbermouth: international symphonic metal legends. Symphonic power metal is central to MELODIC POWER &amp; TRADITIONAL METAL.<br>2026年内、オリジナル・スタジオ盤（14th）。絶対除外要素なし。シンフォニック色は強いがパワーメタル本流。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Dark_Asylum" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/kamelot-announces-new-album-dark-asylum" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">02</td><td data-label="アーティスト／アルバム"><div class="artist">Masterplan</div><div class="album">Metalmorphosis</div></td><td data-label="発売日"><span class="date">2026-06-26</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: seventh studio album by German power metal band Masterplan. Blabbermouth: power metal veterans/legends, strong melodies.<br>当初2026-05-22予定が2026-06-26に延期された経緯をWikipediaが明記。2017年のカバー盤PumpKings以来で、オリジナルとしては2013年以来。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Metalmorphosis" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/masterplan-shares-music-video-for-the-call-from-upcoming-metalmorphosis-album" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">03</td><td data-label="アーティスト／アルバム"><div class="artist">Gloryhammer</div><div class="album">Space 1993: Wrath of Kor-Virliath</div></td><td data-label="発売日"><span class="date">2026-10-16</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>MyGlobalMind: Genre Symphonic Power Metal, British power metal band. Metal Storm: Style Power metal. 5th studio album, 11 tracks, 50:16.<br>Wikipediaでは確認できない（アルバム単独ページは検索で確認できず、別ソース2件で検証）。2025年単独シングルだったOn a Quest for Aberdeenがアルバム版で再収録。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://metalstorm.net/bands/album.php?album_id=208597" target="_blank" rel="noopener">出典1</a> <a href="https://myglobalmind.com/2026/10/12/gloryhammer-space-1993-wrath-of-kor-virliath-review/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">04</td><td data-label="アーティスト／アルバム"><div class="artist">Frozen Crown</div><div class="album">The Legend of the Six Kings</div></td><td data-label="発売日"><span class="date">2026-10-02</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: Genre Power metal, sixth studio album by Italian power metal band. Blabbermouth: pure heavy power metal, grand choruses.<br>短いアルバム：全10曲・36:06（Wikipedia）。Metal Stormのトラックリストでは5曲目Irisに[Goo Goo Dolls cover]表記あり＝カバー1曲を含む点は楽曲選出時に要注意。メロデス要素への言及もあるが支配的ではなく絶対除外には当たらない。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Legend_of_the_Six_Kings" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/italian-power-metallers-frozen-crown-delve-into-tolkiens-world-with-new-single-the-one" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">05</td><td data-label="アーティスト／アルバム"><div class="artist">Iron Savior</div><div class="album">Deathbringer</div></td><td data-label="発売日"><span class="date">2026-11-13</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: German power metal band Iron Savior. Blabbermouth: German power metal force, new studio album via Frontiers.<br>通算枚数の数え方に差異：Wikipediaはsixteenth studio album and thirteenth original album、Metal-Rulesは13th full-length of new music、KNACは18th studio albumと表記。再録盤Reforgedシリーズとカバー盤を含むかで数がずれる。内容はオリジナル新作で問題なし。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Deathbringer_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/iron-savior-announces-new-album-deathbringer-shares-first-single-back-from-the-fires-of-hell" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">06</td><td data-label="アーティスト／アルバム"><div class="artist">Crimson Glory</div><div class="album">Chasing the Hydra</div></td><td data-label="発売日"><span class="date">2026-04-17</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（候補段）</span><br>BraveWords/Grande Rock: first new studio album in 26 years, released 17 Apr 2026; band is American progressive metal institution, US power/progressive tradition<br>Progressive Metal is A-fit per criteria</div></td><td data-label="出典"><div class="sources"><a href="https://bravewords.com/news/crimson-glory-announce-april-release-of-first-new-album-in-26-years-chasing-the-hydra-title-track-lyric-video-streaming/" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/37071690-Crimson-Glory-Chasing-The-Hydra" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">07</td><td data-label="アーティスト／アルバム"><div class="artist">Tailgunner</div><div class="album">Midnight Blitz</div></td><td data-label="発売日"><span class="date">2026-02-06</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>MetalTalk: Classic Metal Revival, classic British Heavy Metal / NWOBHMの継承。Distorted Sound: twin axe attack of the 1980s, sophomore album. Traditional metal側の本命格。<br>Wikipediaでは確認できない（アルバム単独ページは検索で確認できず、別ソース2件で検証）。2nd studio album、K.K. Downingプロデュース。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://www.metaltalk.net/album-review-tailgunner-midnight-blitz-a-classic-metal-revival-with-arena-ready-power.php" target="_blank" rel="noopener">出典1</a> <a href="https://distortedsoundmag.com/album-review-midnight-blitz-tailgunner/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">08</td><td data-label="アーティスト／アルバム"><div class="artist">Xandria</div><div class="album">Eclipse</div></td><td data-label="発売日"><span class="date">2026-08-07</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（候補段）</span><br>Wikipedia: Genre Symphonic metal, ninth studio album by German symphonic metal band Xandria, released 7 Aug 2026 via Napalm; band genres also include power metal<br>Symphonic Metal is A-fit; note sources mention some modern/electronic elements to check at track stage</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Eclipse_(Xandria_album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/xandria-releases-colours-single-from-upcoming-eclipse-album" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">09</td><td data-label="アーティスト／アルバム"><div class="artist">Evergrey</div><div class="album">Architects Of A New Weave</div></td><td data-label="発売日"><span class="date">2026-06-05</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（候補段）</span><br>Heavy Music HQ: melodic progressive/power metal; fifteenth studio album released 5 June 2026 via Napalm, Metal Archives release date June 5 2026<br>Progressive Metal is A-fit. AllMusic lists title variant Architects of the New Weave</div></td><td data-label="出典"><div class="sources"><a href="https://www.allmusic.com/album/release/architects-of-the-new-weave-mr0007034374" target="_blank" rel="noopener">出典1</a> <a href="https://www.metal-archives.com/albums/Evergrey/Architects_of_a_New_Weave/1409407" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">10</td><td data-label="アーティスト／アルバム"><div class="artist">Dragonland</div><div class="album">Prophecies</div></td><td data-label="発売日"><span class="date">2026-10-23</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: Genre Power metal, seventh studio album of Swedish symphonic power metal band Dragonland. Rock Report: power metal, studio album, 12 tracks.<br>2026年内、オリジナル・スタジオ盤（7th）。創設ギタリストOlof Mörck脱退後初の作品という変動はあるがジャンル適合に影響なし。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Prophecies_(Dragonland_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/dragonland-prophecies" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">11</td><td data-label="アーティスト／アルバム"><div class="artist">Power Paladin</div><div class="album">Beyond the Reach of Enchantment</div></td><td data-label="発売日"><span class="date">2026-03-27</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Rock Report: power metal, studio album. Grande Rock: classic heavy metal spirit wrapped in epic power metal form, galloping riffs, soaring melodies.<br>Wikipediaでは確認できない（バンドページのディスコグラフィ掲載のみで、アルバム単独ページなし。別ソース2件で検証）。全8曲と曲数は少ないが各曲が長く（最長Valediction 9:36超）フルレングスとして成立。2nd album。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/power-paladin-beyond-the-reach-of-enchantment" target="_blank" rel="noopener">出典1</a> <a href="https://grande-rock.com/news/power-paladin-to-release-new-studio-album-beyond-the-reach-of-enchantment-on-march-27th-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">12</td><td data-label="アーティスト／アルバム"><div class="artist">Triosphere</div><div class="album">Oceans Above, Stars Below</div></td><td data-label="発売日"><span class="date">2026-08-28</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（候補段）</span><br>Grande Rock: Norwegian heavy metal band, new studio album 28 Aug 2026 via Frontiers; described as power/progressive metallers, Metal Temple: blend of Power and modern Heavy Metal with progressive twists</div></td><td data-label="出典"><div class="sources"><a href="https://grande-rock.com/news/triosphere-to-release-new-studio-album-oceans-above-stars-below-on-august-28th-2026/" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/release/oceans-above-stars-below-mr0007057406" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">13</td><td data-label="アーティスト／アルバム"><div class="artist">Metalite</div><div class="album">Discovery</div></td><td data-label="発売日"><span class="date">2026-09-25</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B（候補段）</span><br>Blabbermouth: Swedish melodic metal force, album set for 25 Sep 2026 via Perception/Reigning Phoenix; review calls it Melodic Power Metal sub-genre<br>Caution: sources describe futuristic electronic/synth elements - must be checked against absolute exclusion for excessive electronic/club synths at next stage. Wikipediaでは確認できない</div></td><td data-label="出典"><div class="sources"><a href="https://blabbermouth.net/news/metalite-announces-discovery-album-shares-new-single-in-case-of-emergency" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">14</td><td data-label="アーティスト／アルバム"><div class="artist">Edu Falaschi</div><div class="album">Mi&#x27;raj</div></td><td data-label="発売日"><span class="date">2026-06-12</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>MetalTerritory: Power Metal From Brazil With Progressive Bones, Angra時代の様式の三部作最終章。Qobuz/Deezer系配信情報でも2026年作として確認。プログ要素を含むメロディック・パワーメタル。<br>Wikipediaでは確認できない（アルバム単独ページなし。別ソース2件以上で検証）。発売日はブラジル盤2026-06-12が初出（国際盤・日本盤は8月）。通算の数え方に差異：YouTube表記sixth solo studio album、MetalTerritory表記third solo album（Vera Cruz三部作としては3作目）。プログレッシブ要素がやや強く、境界としてnotesに残す。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://www.allmusic.com/album/release/miraj-mr0007083682" target="_blank" rel="noopener">出典1</a> <a href="https://metalterritory.com/edu-falaschi-miraj-power-metal-from-brazil/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">15</td><td data-label="アーティスト／アルバム"><div class="artist">Dreamtale</div><div class="album">Aetherbound</div></td><td data-label="発売日"><span class="date">2026-07-31</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Wikipedia: ninth studio album by Finnish power metal band Dreamtale. Metal Storm: Finnish power metal battalion, ninth full-length.<br>2026年内、オリジナル・スタジオ盤（9th）、自主リリース。日本盤は2026-07-22先行発売だが本国発売2026-07-31で年内判定に影響なし。絶対除外要素なし。<span class="flag"><b>ゲートで落選。</b>落選（ゲート）。理由は「選出ルールと注記」参照。</span></div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Aetherbound" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/dreamtale-aetherbound" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">16</td><td data-label="アーティスト／アルバム"><div class="artist">Mystic Prophecy</div><div class="album">In Metal</div></td><td data-label="発売日"><span class="date">2026-11-27</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Wikipedia: thirteenth studio album by German power metal band Mystic Prophecy. Blabbermouth: German heavy metal torchbearers, new studio album.<br>境界メモ：バンド伝統のグルーヴ／スラッシュ寄りの重さがあり、AllMusicの批評はDevildriver-like等の表現で否定的、Metal Storm評価も6.2と本候補群では低め。ただし公称ジャンルはパワーメタルで絶対除外（ラップ／ニューメタル等）には当たらずS維持。落選候補としては最優先級（weakest_recommendation参照）。<span class="flag"><b>ゲートで落選。</b>落選（ゲート）。理由は「選出ルールと注記」参照。</span></div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/In_Metal" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/mystic-prophecy-announces-new-album-in-metal" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">17</td><td data-label="アーティスト／アルバム"><div class="artist">Yngwie Malmsteen</div><div class="album">Hell Or High Water</div></td><td data-label="発売日"><span class="date">2026-11-13</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（検証で降格）</span><br>Blabbermouth/Guitar World: 23rd solo studio album, neoclassical metal virtuoso。本人コメントでも「not metal, but whatever you wanna call it」と曖昧。パワーメタルではなくネオクラシカル・シュレッド／ヘヴィメタル寄りで、MELODIC POWERのS基準（歌唱曲中心のメロディック・パワー）からは外れる。<br>全9曲中インストゥルメンタルが多数（Am Caprice/Hell Or High Water、Antikythera、Beyond Zeta Reticuli、Prestissimo In Bm/Adagio等）で、2曲選出の歌唱曲プールが狭い。ジャンル境界ケースとしてAに降格。絶対除外要素はない。Wikipediaでは確認できない（アルバム単独ページは検索で確認できず）。</div></td><td data-label="出典"><div class="sources"><a href="https://blabbermouth.net/news/yngwie-malmsteen-announces-hell-or-high-water-album-shares-now-or-never-single" target="_blank" rel="noopener">出典1</a> <a href="https://www.guitarworld.com/artists/guitarists/yngwie-malmsteen-announces-23rd-studio-album" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">18</td><td data-label="アーティスト／アルバム"><div class="artist">Signum Regis</div><div class="album">Beyond Spacetime</div></td><td data-label="発売日"><span class="date">2026-10-09</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>公式サイト/JFH: stands for finest melodic Power Metal with both progressive and symphonic elements, eighth studio album. Metal Archivesでも2026-10-09発売を確認。<br>Wikipediaでは確認できない（アルバム単独ページなし。公式サイト＋別ソースで検証）。AllMusicの一部エディションは2026-10-23表記だが、公式発表・レーベル情報は2026-10-09で一致。複数ゲストボーカリスト（Ripper Owens、Matt Smith等）を迎えた変則編成で、バンド単独作としての統一感は楽曲段階で要確認。絶対除外要素なし。<span class="flag"><b>ゲートで落選。</b>落選（ゲート）。理由は「選出ルールと注記」参照。</span></div></td><td data-label="出典"><div class="sources"><a href="https://www.signum-regis.com/?content=releases&amp;discographyContent=4" target="_blank" rel="noopener">出典1</a> <a href="https://www.jesusfreakhideout.com/news/2026/08/14.SIGNUMREGISRevealNewSingleAndLyricVideoBackToZero.asp" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">19</td><td data-label="アーティスト／アルバム"><div class="artist">Crystal Eyes</div><div class="album">Thunder God</div></td><td data-label="発売日"><span class="date">2026-10-30</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Metal Collision: Crystal Eyes / Thunder God / Power Metal / Sweden / Full-length. Sleazerock: nine new tracks, straight-ahead heavy metal and melodic side, Swedish heavy/power metal.<br>Wikipediaでは確認できない（アルバム単独ページなし。別ソース2件以上で検証）。9th studio album、全9曲、前作から7年ぶり。QobuzでもMassacre Records 2026-10-30発売を確認。絶対除外要素なし。<span class="flag"><b>ゲートで落選。</b>落選（ゲート）。理由は「選出ルールと注記」参照。</span></div></td><td data-label="出典"><div class="sources"><a href="https://www.metal-archives.com/albums/Crystal_Eyes/Thunder_God/1465374" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/crystal-eyes-thunder-god" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">20</td><td data-label="アーティスト／アルバム"><div class="artist">Stryper</div><div class="album">Throne of Thorns</div></td><td data-label="発売日"><span class="date">2026-09-25</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B（候補段）</span><br>Discogs: Released Sep 25 2026, Style Heavy Metal; Sonic Perspectives genre Melodic Metal/Hard Rock, 18th studio album via Frontiers<br>B-fit as Heavy Metal / Melodic Hard Rock borderline per criteria</div></td><td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/38536929-Stryper-Throne-Of-Thorns" target="_blank" rel="noopener">出典1</a> <a href="https://www.sonicperspectives.com/album-reviews/stryper-throne-of-thorns/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">21</td><td data-label="アーティスト／アルバム"><div class="artist">Metal Church</div><div class="album">Dead to Rights</div></td><td data-label="発売日"><span class="date">2026-04-10</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B（候補段）</span><br>Wikipedia: fourteenth studio album by American heavy metal band Metal Church, released April 10 2026<br>B-fit as Heavy Metal (also thrash-leaning; check two-beat/lyrical tracks at next stage)</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Dead_to_Rights_(album)" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">22</td><td data-label="アーティスト／アルバム"><div class="artist">Hagane</div><div class="album">Through the Night</div></td><td data-label="発売日"><span class="date">2026-12-02</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia（バンドページ）: third studio album Through the Night, scheduled December 2026。Metal Collision: Genre Melodic Power Metal, Full-length, Japan。<br>日本盤2026-12-02発売で2026年内判定は日本初出で成立。ただし国際盤（Napalm）は2027-01-15予定のため地域で年がずれる点に注意。通算の数え方：Wikipediaは3rd studio album、CDJapan/Metal Boostは現編成では2nd full-lengthと表記。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Hagane_(band)" target="_blank" rel="noopener">出典1</a> <a href="https://www.metal-collision.com/releases/hagane-through-the-night/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">23</td><td data-label="アーティスト／アルバム"><div class="artist">Armored Saint</div><div class="album">Emotion Factory Reset</div></td><td data-label="発売日"><span class="date">2026-05-22</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B（候補段）</span><br>Wikipedia: ninth studio album by American heavy metal band Armored Saint, released May 22 2026 by Metal Blade<br>B-fit as traditional Heavy Metal</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Emotion_Factory_Reset" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">24</td><td data-label="アーティスト／アルバム"><div class="artist">Death Dealer</div><div class="album">Reign of Steel</div></td><td data-label="発売日"><span class="date">2026-01-23</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Metal Storm: US power metal group, fourth studio record. AllMusic/Metal Planet: full-length Reign Of Steel, Massacre Records, heavy metal titans。Traditional/US power metalとして適合。<br>Wikipediaでは確認できない（アルバム単独ページなし。別ソース2件以上で検証）。4th studio album。Napalm Recordsの販売ページでは一部フォーマット2026-01-30表記だが、アルバム本体の発売日は2026-01-23で複数ソース一致。絶対除外要素なし。<span class="flag"><b>ゲートで落選。</b>落選（ゲート）。理由は「選出ルールと注記」参照。</span></div></td><td data-label="出典"><div class="sources"><a href="https://www.allmusic.com/album/reign-of-steel-mw0004746356" target="_blank" rel="noopener">出典1</a> <a href="https://metalplanetmusic.com/2026/01/death-dealer-unleash-crushing-new-single-video-bloodbath-new-album-reign-of-steel-out-january-23-2026-via-massacre-records/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">25</td><td data-label="アーティスト／アルバム"><div class="artist">Angus McSix</div><div class="album">Angus McSix and the All-Seeing Astral Eye</div></td><td data-label="発売日"><span class="date">2026-03-13</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（検証で降格）</span><br>MyGlobalMind: Genre Power Metal, sophomore release。Rock Report: power metal / symphonic metal, studio album, 11 tracks。一方で収録曲Techno Men（feat. Turmion Kätilöt）やsynth flair、electronic power metalとの評もあり、電子要素の混入が目立つ。<br>発売日メモ：大半のソースは2026-03-13だがMetal-RulesレビューはReleased 11th March 2026、日本盤CDJapanは2026-03-11表記（地域差）。候補提示の2026-03-13を採用。Techno Menという曲名・ゲストとシンセ色の強さから、トランス／エレクトロニカ絶対除外には直ちに当たらないものの、ジャンル純度の境界ケースとしてAに降格。ボーカルはThomas WinklerからSamuel Nymanへ交代した2nd album。</div></td><td data-label="出典"><div class="sources"><a href="https://myglobalmind.com/2026/03/27/angus-mcsix-review-all-seeing-astral-eye/" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/angus-mcsix-angus-mcsix-and-the-all-seeing-astral-eye" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">26</td><td data-label="アーティスト／アルバム"><div class="artist">Dominum</div><div class="album">Night Is Calling</div></td><td data-label="発売日"><span class="date">2026-07-03</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（検証で降格）</span><br>Wikipedia（バンドページ）: German power metal band, third album Night Is Calling released 3 July 2026。ただしDistorted Sound/RocknLoad等複数ソースがGerman modern metal band / rising stars of modern metalと呼び、モダンメタル寄りの記述が競合する。<br>ジャンル境界ケース：パワーメタル公称だがmodern metalとしての売り出しが強く、MELODIC POWERのS基準よりMODERN METAL棚に近い可能性がありAに降格。3rd full-length、13 tracks。絶対除外要素（ラップ等）は確認されず。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Dominum_(band)" target="_blank" rel="noopener">出典1</a> <a href="https://distortedsoundmag.com/dominum-announce-new-album-night-is-calling/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <div class="sec-head"><span class="sec-no">02</span><h2>選出ルールと注記</h2></div>
+<div class="notes">
+<div class="note-card"><h3>S検証ゲート（15枚→10枚）</h3><p>S判定が15枚と上限10枚を超過したためゲートで停止し、Hiroの判断を仰いだ。落選推薦5枚（Mystic Prophecy『In Metal』＝グルーヴ／モダン寄りで批評評価も最低水準／Dreamtale『Aetherbound』＝自主リリースで実績・話題性が弱い／Signum Regis『Beyond Spacetime』＝ゲストボーカリスト多数の変則作／Crystal Eyes『Thunder God』＝全9曲で知名度と勢いで劣る／Death Dealer『Reign of Steel』＝寄せ集め的編成で独自性が弱い）を提示し、<strong>Hiroが推薦どおり10枚で確定</strong>した（2026-12-07）。次点はEdu Falaschi（プログ色）とFrozen Crown（36分・カバー曲含む）。</p></div>
+<div class="note-card"><h3>検証でAに降格した3枚</h3><p>Yngwie Malmsteen『Hell Or High Water』、Angus McSix『Angus McSix and the All-Seeing Astral Eye』、Dominum『Night Is Calling』は候補段Sから検証でA判定となり、最終選出には入らなかった。</p></div>
+<div class="note-card"><h3>Wikipediaページがないアルバム</h3><p>Gloryhammer、Tailgunner、Power Paladin、Edu Falaschi、Hagane はアルバム単独のWikipediaページが確認できず、Metal Storm／Metal Archives／Blabbermouth／Discogs等の別ソース2件以上で発売日とジャンル適合を検証した。</p></div>
+<div class="note-card"><h3>Frozen Crownのカバー曲</h3><p>『The Legend of the Six Kings』には Goo Goo Dolls のカバー「Iris」が含まれる。楽曲選出では対象外とし、オリジナルのシングル曲から選んだ。</p></div>
+</div>
+</section>
+<section><div class="sec-head"><span class="sec-no">03</span><h2>最終選出アルバムTSV</h2></div><pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:14px;font-size:12.5px;line-height:1.6;overflow-x:auto">GENRE	ARTIST	ALBUM	YEAR
+MELODIC POWER &amp; TRADITIONAL METAL	Kamelot	Dark Asylum	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Masterplan	Metalmorphosis	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Gloryhammer	Space 1993: Wrath of Kor-Virliath	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Frozen Crown	The Legend of the Six Kings	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Iron Savior	Deathbringer	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Tailgunner	Midnight Blitz	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Dragonland	Prophecies	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Power Paladin	Beyond the Reach of Enchantment	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Edu Falaschi	Mi&#x27;raj	2026
+MELODIC POWER &amp; TRADITIONAL METAL	Hagane	Through the Night	2026</pre></section>
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：指定年厳守・アルバム重複禁止・品質優先で5〜10枚（5枚で合格、10枚は最大）。絶対除外：ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ。発売年とジャンル適合は2ソース以上で確認し、確認できないものはその旨を明記する。</p>
+</footer>
+</div>
+</body>
+</html>
