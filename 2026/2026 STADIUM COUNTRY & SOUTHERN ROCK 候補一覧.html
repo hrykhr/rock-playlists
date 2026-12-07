@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 STADIUM COUNTRY & SOUTHERN ROCK 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">STADIUM COUNTRY &amp; SOUTHERN ROCK</span></h1>
+  <p class="lead">S検証で<strong>8枚</strong>がS判定となったが、女性アーティストは Ella Langley と Ashley McBryde の<strong>2枚</strong>のみで、厳格ルール（最終枚数の半数以上が女性／女性フロント）に届かずゲート停止。Hiroの判断（案A）で Brantley Gilbert と A Thousand Horses を落とし、女性A候補の Megan Moroney と Miranda Lambert を昇格させ、最終選出は<strong>8枚・女性4枚</strong>で確定した。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>候補収集 → 累積リストと照合して重複排除 → S検証8枚 → 厳格ルール（女性半数）でゲート停止 → Hiroが案A（8枚のまま2枚入れ替え）を選択 → 最終8枚確定。A候補には Megan Moroney『Cloud 9』、Miranda Lambert『Crisco』、Zach Bryan『With Heaven on Top』等があった。</p></section>
+<section><h2>最終選出</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Luke Combs『The Way I Am』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-03-20</p><p style="margin:8px 0 0">Wikipedia infobox: Genre=Country、6th studio album。DiscogsではStyle=Country Rock/Countryとされ、STADIUM COUNTRY側の中核（メインストリーム・カントリー）に合致。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">22曲・73:13と長めで短盤ではない。通算6枚目で各ソース一致。オリジナル・スタジオ盤を確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Way_I_Am_(Luke_Combs_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.sonymusic.ca/press_release/luke-combs-returns-with-highly-anticipated-new-album-the-way-i-am-on-march-20" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Ella Langley『Dandelion』<span style="color:var(--accent);font-size:13px"> [S・女性]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-04-10</p><p style="margin:8px 0 0">Wikipedia: Genre=Country、2nd studio album、Billboard 200およびTop Country Albumsで1位。Rolling Stone評はtwangy neo-trad country setと評し、スタジアム級の商業規模とカントリー適合が強い。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">曲数表記に揺れあり：複数ソースは18曲、Wikipedia本文/AllMusic評は19曲・約1時間（Length 56:43）。2026-04-24に拡張リイシューあり（採用はオリジナル盤）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Dandelion_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://musicrow.com/2026/01/ella-langley-slates-sophomore-album/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Megan Moroney『Cloud 9』<span style="color:var(--accent);font-size:13px"> [A→昇格・女性]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-02-20</p><p style="margin:8px 0 0">3rd studio album。リードシングル「6 Months Later」はRIAA Gold認定・Country Airplay Top 10（MusicRow）。メインストリーム・カントリーの本流としてA判定だったが、厳格ルール対応のためHiroの判断で昇格。</p><p style="margin:6px 0 0;color:var(--ink-2)">Spotify収録は標準15曲＋ボーナストラック1曲の構成。選出2曲はいずれも標準盤収録曲。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Cloud_9_(Megan_Moroney_album)" target="_blank" rel="noopener">出典1</a> <a href="https://musicrow.com/2026/01/megan-moroney-shares-track-list-for-new-album-cloud-9/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Ashley McBryde『Wild』<span style="color:var(--accent);font-size:13px"> [S・女性]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-05-08</p><p style="margin:8px 0 0">Wikipedia infobox: Genre=Country, country rock、5th studio album。公式サイトもfifth studio albumとして同日発売を告知。カントリー・ロック色が本ジャンルのS基準に合致。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">11曲・39:00とやや短め（30分台後半）だが短盤ではない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Wild_(Ashley_McBryde_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.ashleymcbryde.com/news/ashley-mcbrydes-fifth-studio-album-wild-out-now" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Miranda Lambert『Crisco』<span style="color:var(--accent);font-size:13px"> [A→昇格・女性]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-10</p><p style="margin:8px 0 0">リードシングル「A Song to Sing」はChris Stapletonとの初の公式コラボで、アルバム全体の方向性を決めたトーンセッター（Wikipedia）。第2シングル「Snakeskin Boots」はElla Langleyとのデュエット。A判定だったが、厳格ルール対応のためHiroの判断で昇格。</p><p style="margin:6px 0 0;color:var(--ink-2)">発売は2026年10月（MusicRow）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Crisco_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://musicrow.com/2026/06/miranda-lambert-readies-crisco-for-october/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">49 Winchester『Change of Plans』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-05-15</p><p style="margin:8px 0 0">Wikipedia: Genres=Alternative country, Americana、6th studio album。AllMusicはStyles=Americana, Alternative Country-Rock, Red Dirt、Genre=Countryとし、プロモ文ではSouthern rock grit and country soulと説明。カントリー・ロック／サザン寄りでS適合。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">10曲・38:53とやや短め。収録曲ChangesはBlack Sabbathのカバー（Ozzy追悼）のため選曲対象外とし、オリジナル曲から選出した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Change_of_Plans_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/change-of-plans-mw0004766328" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Red Clay Strays『Grateful』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-06-05</p><p style="margin:8px 0 0">Wikipedia infobox: Genres=Southern rock, Americana, country rock、3rd studio album、Dave Cobb制作。本ジャンル名そのもの（Southern rock）がジャンル欄に明記され、最も直接的なS適合。絶対除外要素なし。</p><p style="margin:6px 0 0;color:var(--ink-2)">11曲・46:19。Sony Music Canada公式リリースもthird studio album・同日発売を告知し一致。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Grateful_(The_Red_Clay_Strays_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.sonymusic.ca/press_release/the-red-clay-strays-announce-album-release-new-track" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Molly Hatchet『Lost Horizon』<span style="color:var(--accent);font-size:13px"> [S]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026</p><p style="margin:8px 0 0">Blabbermouth：16年ぶりのスタジオ盤、Steamhammer発売。サザンロックの本家による新作で本ジャンルに直接適合。収録曲と長さはApple Music／Bandcampでも確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（専用アルバムページなし）。Blabbermouth＋Apple Music＋Bandcampで検証。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/molly-hatchet-announces-first-album-in-16-years-lost-horizon" target="_blank" rel="noopener">出典1</a> <a href="https://music.apple.com/bz/album/lost-horizon/6800626896" target="_blank" rel="noopener">出典2</a> <a href="https://molly-hatchet.bandcamp.com/album/lost-horizon" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>ゲートで落選</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Brantley Gilbert『Sins of the Father』<span style="color:var(--accent);font-size:13px"> [S→落選]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026-07-24</p><p style="margin:8px 0 0">Apple Music: Country、8th studio album、gritty, sludgy country-rock songs。ただしリード曲Good DamnはApple Musicがhip-hop-inspired tuneと評し、絶対除外（ラップ／ヒップホップ）抵触リスクとしてフラグ付きの条件付きSだった。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（専用アルバムページなし、ディスコグラフィ頁のみ）。15曲・47:29。厳格ルール対応の入れ替えで、検証の弱さとフラグを理由に落選（Hiro承認）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Brantley_Gilbert_discography" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/release/sins-of-the-father-mr0007057371" target="_blank" rel="noopener">出典2</a> <a href="https://musicrow.com/2026/05/brantley-gilbert-unveils-sins-of-the-father-due-in-july/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">A Thousand Horses『White Flag Down』<span style="color:var(--accent);font-size:13px"> [S→落選]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">発売日：2026</p><p style="margin:8px 0 0">サザンロック／カントリー・ロックのバンドによる2026年作としてS判定されたが、Wikipediaに専用アルバムページがなく検証が弱く、短めの構成だった。</p><p style="margin:6px 0 0;color:var(--ink-2)">厳格ルール対応の入れ替えで落選（Hiro承認）。</p><p style="margin:8px 0 0;font-size:13px"></p></article></section>
+<section><h2>選出ルールと注記</h2>
+<h3>厳格ルール（女性アーティスト）</h3><p>STADIUM COUNTRY &amp; SOUTHERN ROCK は最終10枚中5枚、10枚未満の場合は少なくとも半数が女性／女性フロントでなければならない。今回はS8枚中女性2枚で不合格となり、Hiroの判断で男性盤2枚を落として女性A候補2枚を昇格させ、8枚・女性4枚でルールを満たした。</p>
+<h3>境界・フラグ</h3><p>Brantley Gilbert『Sins of the Father』はリード曲にヒップホップ要素の指摘があり条件付きSだった。49 Winchester『Change of Plans』の収録曲「Changes」はBlack Sabbathのカバーのため選曲対象外とした。Molly Hatchet『Lost Horizon』と Brantley Gilbert はWikipediaに専用アルバムページがなく、別ソースで検証した旨を明記している。</p>
+</section>
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：指定年厳守・アルバム重複禁止・品質優先で5〜10枚（5枚で合格、10枚は最大）。絶対除外：ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ。発売年とジャンル適合は2ソース以上で確認し、確認できないものはその旨を明記する。</p>
+</footer>
+</div>
+</body>
+</html>
