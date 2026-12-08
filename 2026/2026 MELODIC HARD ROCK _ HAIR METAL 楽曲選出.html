@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 MELODIC HARD ROCK / HAIR METAL 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">MELODIC HARD ROCK / HAIR METAL</span></h1>
+  <p class="lead">最終10枚から各2曲、計<strong>20曲</strong>を選出。<strong>全20曲が公式シングル</strong>で、バラード例外は<strong>なし</strong>（Crashdïet『Art of Chaos』のバラード「Loveblind」等は回避）。YouTube再生回数は全曲未確認。Hot Rod の2曲は選出段で長さが確認できなかった。Spotifyプレイリストは全20曲をアルバム収録版で作成済み。</p>
+</header>
+<section><h2>Crashdïet『Art of Chaos』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Satizfaction</h3><p style="margin:0;color:var(--muted);font-size:13px">Crashdïet『Art of Chaos』／ 3:13 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Deezerのシングル一覧に2026-01-23のシングルとして掲載、MetalBoostはadvance singleと明記。収録曲: Rock ReportとDiscogs/Sleaze Roxxのトラックリストで1曲目として一致。バラードではない（スリーズ・ロックのオープナーとして紹介、バラードとされるLoveblindは不採用）。YouTube再生回数（公式MV/オーディオ）は確認できないため数字は記載しない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（アルバムのWikipediaページは検索で確認できず、Rock Report/Deezer/Discogsでクロスチェック）。長さはDeezer/Metal Kingdomで3:13。2分超、バラード例外不使用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.rockreport.be/albums/crashdiet-art-of-chaos" target="_blank" rel="noopener">出典1</a> <a href="https://www.deezer.com/us/artist/75100" target="_blank" rel="noopener">出典2</a> <a href="https://sleazeroxx.com/crashdiet-unveil-track-list-for-upcoming-studio-album-art-of-chaos/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Chaos Magnetic</h3><p style="margin:0;color:var(--muted);font-size:13px">Crashdïet『Art of Chaos』／ 4:22 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Sleaze Roxxがfourth singleとして紹介、Deezerのシングル一覧に2026-04-24掲載。収録曲: Rock ReportとSleaze Roxxのトラックリストで3曲目として一致。バラードではない（catchy anthemと紹介）。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Rock Report/Deezer/Sleaze Roxxでクロスチェック）。長さはDeezerで4:22。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://sleazeroxx.com/crashdiet-unveil-new-single-chaos-magnetic/" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/crashdiet-art-of-chaos" target="_blank" rel="noopener">出典2</a> <a href="https://www.deezer.com/us/artist/75100" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>The Cruel Intentions『All Hail Hypocrisy』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Beating In My Chest</h3><p style="margin:0;color:var(--muted);font-size:13px">The Cruel Intentions『All Hail Hypocrisy』／ 2:45 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Junkyard Rock Storiesが当時唯一聴けていたシングルと明記し、ギタリスト証言でも全員一致のシングル候補。収録曲: QobuzとRock Report/Sleaze Roxxのトラックリストで1曲目として一致。バラードの記載なし（スリーズ・ロック）。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/Rock Reportでクロスチェック）。長さはQobuzで2:45、2分超。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.qobuz.com:443/fi-en/album/all-hail-hypocrisy-the-cruel-intentions/oo0v3h4pd3ku4" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/the-cruel-intentions-all-hail-hypocrisy" target="_blank" rel="noopener">出典2</a> <a href="https://junkyardrockstories.com/2026/01/sleaze-reloaded-the-cruel-intentions-drop-new-album-details/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Triple Threat</h3><p style="margin:0;color:var(--muted);font-size:13px">The Cruel Intentions『All Hail Hypocrisy』／ 3:20 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Sleaze Roxxがvideo for new singleとして紹介。収録曲: QobuzとSleaze Roxx/Rock Reportのトラックリストで4曲目として一致。バラードの記載なし。YouTube再生回数は確認できない（動画URLはSleaze Roxx記事内に埋め込みあり）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/Sleaze Roxxでクロスチェック）。長さはQobuzで3:20。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://sleazeroxx.com/the-cruel-intentions-drop-video-for-new-single-triple-threat/" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com:443/fi-en/album/all-hail-hypocrisy-the-cruel-intentions/oo0v3h4pd3ku4" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/the-cruel-intentions-all-hail-hypocrisy" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>Smoking Snakes『All Lights On』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Don't Touch</h3><p style="margin:0;color:var(--muted);font-size:13px">Smoking Snakes『All Lights On』／ 3:14 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Sleaze Roxx/Lots Of Muzikがlatest/new singleとして紹介。収録曲: バンド公式ディスコグラフィーとSleaze Roxxのトラックリストで2曲目として一致。バラードではない（パワーバラードとされるLook In Your Eyesは不採用）。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（公式サイト/Sleaze Roxx/Discogsでクロスチェック）。長さは公式ディスコグラフィーとDiscogsで3:14。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://sleazeroxx.com/smoking-snakes-unleash-visualizer-video-for-new-single-dont-touch/" target="_blank" rel="noopener">出典1</a> <a href="https://www.smokingsnakesofsweden.com/discography" target="_blank" rel="noopener">出典2</a> <a href="http://discogs.com/master/4287357-Smoking-Snakes-All-Lights-On" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Trick Or Treat</h3><p style="margin:0;color:var(--muted);font-size:13px">Smoking Snakes『All Lights On』／ 3:06 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Metal Shock Finland/Sleaze Roxx/RAMzineがnew singleとして紹介し公式動画あり。収録曲: 公式ディスコグラフィーとSleaze Roxxのトラックリストで3曲目として一致。バラードの記載なし。YouTube再生回数は確認できない（公式動画URL https://www.youtube.com/watch?v=00NsQs0wI5s は検索結果にあり、数字は確認できない）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（公式サイト/Sleaze Roxxでクロスチェック）。長さは公式ディスコグラフィー3:06、Discogsは3:08と表記差異あり。いずれも2分超。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://sleazeroxx.com/smoking-snakes-share-video-for-new-track-trick-or-treat/" target="_blank" rel="noopener">出典1</a> <a href="https://www.smokingsnakesofsweden.com/discography" target="_blank" rel="noopener">出典2</a> <a href="https://metalshockfinland.com/2026/06/13/smoking-snakes-share-video-for-new-single-trick-or-treat/" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>Kickin Valentina『Anthems From The Underground』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rock'N'Roll Casualty</h3><p style="margin:0;color:var(--muted);font-size:13px">Kickin Valentina『Anthems From The Underground』／ 4:17 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: BraveWordsがfirst single off the albumと明記し公式動画あり。収録曲: BandcampとApple Musicのトラックリストで3曲目として一致（長さも両者4:17で一致）。バラードの記載なし。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Bandcamp/Apple Musicでクロスチェック）。曲名表記はBandcampのRock'N'Roll Casualtyを採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://bravewords.com/news/kickin-valentina-new-album-anthems-for-the-underground-due-in-august/" target="_blank" rel="noopener">出典1</a> <a href="https://kickinvalentina.bandcamp.com/album/anthems-from-the-underground" target="_blank" rel="noopener">出典2</a> <a href="https://music.apple.com/gb/album/anthems-from-the-underground/6768429995" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Silver Moon</h3><p style="margin:0;color:var(--muted);font-size:13px">Kickin Valentina『Anthems From The Underground』／ 3:55 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: BraveWords/Sleaze Roxxがsingle/videoとして紹介、BraveWordsはloud speakers, late nights and raised fists向けと描写（バラードではない）。収録曲: BandcampとApple Musicで5曲目、長さ3:55で一致。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Bandcamp/Apple Music/BraveWordsでクロスチェック）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://bravewords.com/news/kickin-valentina-release-new-single-video-silver-moon/" target="_blank" rel="noopener">出典1</a> <a href="https://kickinvalentina.bandcamp.com/album/anthems-from-the-underground" target="_blank" rel="noopener">出典2</a> <a href="https://music.apple.com/gb/album/anthems-from-the-underground/6768429995" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>Chez Kane『Reckless』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Reckless</h3><p style="margin:0;color:var(--muted);font-size:13px">Chez Kane『Reckless』／ 4:41 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: 複数誌がfirst single/title trackとして紹介し公式動画あり、Deezer/Qobuzに単独シングル（2025-09-17）として掲載。収録曲: QobuzとSLR Magazine等のトラックリストで1曲目として一致。バラードの記載なし（energeticなタイトル曲と評される）。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/Discogs/各誌トラックリストでクロスチェック）。長さはQobuz/Deezer/Discogsで4:41一致。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://slrmagazine.com/2025/09/17/chez-kane-announces-new-studio-album-reckless-out-march-27-2026-via-frontiers-music-srl/" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/us-en/album/reckless-chez-kane/rzvzcv5k8fquc" target="_blank" rel="noopener">出典2</a> <a href="https://www.deezer.com/en/artist/73987452" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Love Tornado</h3><p style="margin:0;color:var(--muted);font-size:13px">Chez Kane『Reckless』／ 3:41 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: BraveWordsがthird singleと明記し公式動画あり、Deezerに単独シングル（2025-11-24）として掲載。収録曲: QobuzとBraveWords等のトラックリストで6曲目として一致。バラードの記載なし。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/BraveWordsでクロスチェック）。長さはQobuz/Deezerで3:41一致。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://bravewords.com/news/chez-kane-unleashes-new-single-love-tornado-official-video-streaming/" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/us-en/album/reckless-chez-kane/rzvzcv5k8fquc" target="_blank" rel="noopener">出典2</a> <a href="https://www.deezer.com/en/artist/73987452" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>Heavens Edge『Philadelphia』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">What's He Got</h3><p style="margin:0;color:var(--muted);font-size:13px">Heavens Edge『Philadelphia』／ 3:38 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Blabbermouthがfirst video single、Myth of Rockがlead singleと明記。収録曲: QobuzとRock Report/Blabbermouthのトラックリストで4曲目として一致。バラードの記載なし（upbeatと評される）。YouTube再生回数は確認できない。なお先行候補だったMad Max/Gary John Barden/Chez Kane落選組とは別アルバムであり本曲はHeavens Edge盤の収録曲。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/Rock Report/Blabbermouthでクロスチェック）。長さはQobuz/Deezerで3:38。冒頭The Tempest（1:05）は2分以下ルールで対象外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/heavens-edge-shares-definite-maybe-single-from-upcoming-philadelphia-album" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/gb-en/album/philadelphia-heavens-edge/h57llww86info" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/heavens-edge-philadelphia" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Definite Maybe</h3><p style="margin:0;color:var(--muted);font-size:13px">Heavens Edge『Philadelphia』／ 3:36 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Blabbermouthがnew singleとして紹介し公式動画あり、Deezerに単独シングル（2026-09-08）として掲載。収録曲: QobuzとRock Reportのトラックリストで5曲目として一致。バラードの記載なし（melodic punchと評される）。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/Blabbermouth/Rock Reportでクロスチェック）。長さはQobuz/Deezerで3:36。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/heavens-edge-shares-definite-maybe-single-from-upcoming-philadelphia-album" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/gb-en/album/philadelphia-heavens-edge/h57llww86info" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/heavens-edge-philadelphia" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>Degreed『Curtain Calls』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Broken Dreams</h3><p style="margin:0;color:var(--muted);font-size:13px">Degreed『Curtain Calls』／ 4:25 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Metal Shock Finland/Grande Rockがfirst singleと明記しリリック動画あり。内容は依存症からの再生を歌う個人的な曲でdarker/deeperと評されるがバラードとはされていない。収録曲: Qobuzと各誌トラックリストで9曲目として一致。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/Grande Rock/Discogsでクロスチェック）。長さはQobuzで4:25。バラード例外は使用していない（出典上バラード分類なし）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://grande-rock.com/news/degreed-to-release-new-studio-album-curtain-calls-on-april-10th-2026/" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/us-en/album/curtain-calls-degreed/e7mtni17fep5q" target="_blank" rel="noopener">出典2</a> <a href="http://metalshockfinland.com/2026/02/02/degreed-return-with-new-album-curtain-calls-out-april-10th-share-first-single-broken-dreams/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Believe</h3><p style="margin:0;color:var(--muted);font-size:13px">Degreed『Curtain Calls』／ 3:54 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Metal Planet Music/Metal Shock Finlandがnew single and official videoと明記、本人がstraightforward rock song with big chorusと説明（バラードではない）。収録曲: Qobuzと各誌トラックリストで3曲目として一致。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/Metal Planet Musicでクロスチェック）。長さはQobuzで3:54。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://metalplanetmusic.com/2026/03/degreed-unveil-new-video-believe-from-upcoming-album-curtain-calls-out-on-april-10th/" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/us-en/album/curtain-calls-degreed/e7mtni17fep5q" target="_blank" rel="noopener">出典2</a> <a href="http://metalshockfinland.com/2026/03/05/degreed-unveil-new-video-believe-from-upcoming-album/" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>Von Groove『Born To Rock』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Born To Rock</h3><p style="margin:0;color:var(--muted);font-size:13px">Von Groove『Born To Rock』／ 4:25 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Deezerに単独シングル（2026-02-23）として掲載され公式動画あり、BraveWords各記事がBorn To Rock videoを併記。収録曲: Rock ReportとDeezer/Grande Rockのトラックリストで1曲目（タイトル曲）として一致。バラードの記載なし。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Deezer/Rock Reportでクロスチェック）。長さはDeezerで4:25。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.deezer.com/en/artist/5623222" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/von-groove-born-to-rock" target="_blank" rel="noopener">出典2</a> <a href="https://grande-rock.com/news/von-groove-to-release-new-studio-album-born-to-rock-on-may-15th-2026/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Fearless</h3><p style="margin:0;color:var(--muted);font-size:13px">Von Groove『Born To Rock』／ 4:10 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: BraveWordsがsecond track released/new singleと明記し公式visualizerあり、Deezerにもシングル掲載。収録曲: Rock ReportとDeezerのトラックリストで2曲目として一致。バラードの記載なし。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Deezer/Rock Report/BraveWordsでクロスチェック）。長さはDeezerのアルバム表記で4:10（シングル表記4:11の表記差異あり）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://bravewords.com/news/canadian-hard-rock-trio-von-groove-release-official-visualizer-for-new-single-fearless/?noamp=mobile" target="_blank" rel="noopener">出典1</a> <a href="https://www.deezer.com/en/artist/5623222" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/von-groove-born-to-rock" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>Dalton『Rock Will Never Die』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Save A Bullet</h3><p style="margin:0;color:var(--muted);font-size:13px">Dalton『Rock Will Never Die』／ 3:21 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: BraveWords/Lots Of Muzikがfirst single and official videoと明記、レビューでもimmediate standoutと評される。収録曲: BraveWords/Rock Report等のトラックリストで4曲目として一致し、Qobuzのシングル盤にも収録。バラードの記載なし（gritty, catchyと評される）。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/BraveWords/Rock Reportでクロスチェック）。長さはQobuzのPlaying With Fireシングル盤表記で3:21。アルバム発売日は2026-12-11予定と各誌明記。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://bravewords.com/news/swedens-dalton-to-release-rock-will-never-die-album-in-december-save-a-bullet-music-video-playing-now/" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com:443/se-en/album/playing-with-fire-dalton/b1vq9lqf510ad" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/dalton-rock-will-never-die" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Playing With Fire</h3><p style="margin:0;color:var(--muted);font-size:13px">Dalton『Rock Will Never Die』／ 3:34 ／ シングル：はい</p><p style="margin:8px 0 0">シングル: MNPR Magazine/Rock and Blues Muse/Metal Shock Finlandがnew single and official videoと明記。収録曲: 各誌とRock Reportのトラックリストで2曲目として一致し、Qobuzのシングル盤1曲目。バラードの記載なし（powerful guitars, soaring melodiesと評される）。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Qobuz/MNPR/Rock Reportでクロスチェック）。長さはQobuzで3:34。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.mnprmagazine.com/releases/dalton-playing-with-fire-rock-will-never-die/" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com:443/se-en/album/playing-with-fire-dalton/b1vq9lqf510ad" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/dalton-rock-will-never-die" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>Hot Rod『Harder Faster Glitter』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Wasted</h3><p style="margin:0;color:var(--muted);font-size:13px">Hot Rod『Harder Faster Glitter』／ 確認できない ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Grande Rock/Music Matters/FrontViewがfirst single（2026-01-19、公式lyric video付き）と明記、本人談でraw, no-frills hard rock（バラードではない）。収録曲: Grande Rock/Discogs/Burning Mindsのトラックリストで2曲目として一致。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Grande Rock/Discogs/Burning Mindsでクロスチェック）。曲の長さは検索した出典（Discogs/レーベル/各誌）いずれにも表記がなく確認できないため、2分以下かどうかの最終判定はHiro側でのSpotify確認が必要。推測では埋めない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://grande-rock.com/news/hot-rod-to-release-debut-album-harder-faster-glitter-on-march-13th-2026/" target="_blank" rel="noopener">出典1</a> <a href="https://musicmattersmagazine.com/2026/01/20/hot-rod-debut-single-wasted-out-now/" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/36762256-Hot-Rod-Harder-Faster-Glitter" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Wild Wheels</h3><p style="margin:0;color:var(--muted);font-size:13px">Hot Rod『Harder Faster Glitter』／ 確認できない ／ シングル：はい</p><p style="margin:8px 0 0">シングル: Music Matters/Burning Mindsがsecond single（2026-02-10、公式lyric video付き）と明記。収録曲: Grande Rock/Discogs/Burning Mindsのトラックリストで1曲目として一致。バラードの記載なし（オープニングのシングル）。YouTube再生回数は確認できない。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaでは確認できない（Music Matters/Discogs/レーベル公式でクロスチェック）。曲の長さは出典に表記がなく確認できないため、2分以下かどうかの最終判定はHiro側でのSpotify確認が必要。推測では埋めない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://musicmattersmagazine.com/2026/02/10/hot-rod-second-single-wild-wheels-released/" target="_blank" rel="noopener">出典1</a> <a href="https://grande-rock.com/news/hot-rod-to-release-debut-album-harder-faster-glitter-on-march-13th-2026/" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/36762256-Hot-Rod-Harder-Faster-Glitter" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><div class="sec-head"><span class="sec-no">FINAL</span><h2>最終選出TSV</h2></div><pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:14px;font-size:12.5px;line-height:1.6;overflow-x:auto">GENRE	ARTIST	ALBUM	TRACK
+MELODIC HARD ROCK / HAIR METAL	Crashdïet	Art of Chaos	Satizfaction
+MELODIC HARD ROCK / HAIR METAL	Crashdïet	Art of Chaos	Chaos Magnetic
+MELODIC HARD ROCK / HAIR METAL	The Cruel Intentions	All Hail Hypocrisy	Beating In My Chest
+MELODIC HARD ROCK / HAIR METAL	The Cruel Intentions	All Hail Hypocrisy	Triple Threat
+MELODIC HARD ROCK / HAIR METAL	Smoking Snakes	All Lights On	Don't Touch
+MELODIC HARD ROCK / HAIR METAL	Smoking Snakes	All Lights On	Trick Or Treat
+MELODIC HARD ROCK / HAIR METAL	Kickin Valentina	Anthems From The Underground	Rock'N'Roll Casualty
+MELODIC HARD ROCK / HAIR METAL	Kickin Valentina	Anthems From The Underground	Silver Moon
+MELODIC HARD ROCK / HAIR METAL	Chez Kane	Reckless	Reckless
+MELODIC HARD ROCK / HAIR METAL	Chez Kane	Reckless	Love Tornado
+MELODIC HARD ROCK / HAIR METAL	Heavens Edge	Philadelphia	What's He Got
+MELODIC HARD ROCK / HAIR METAL	Heavens Edge	Philadelphia	Definite Maybe
+MELODIC HARD ROCK / HAIR METAL	Degreed	Curtain Calls	Broken Dreams
+MELODIC HARD ROCK / HAIR METAL	Degreed	Curtain Calls	Believe
+MELODIC HARD ROCK / HAIR METAL	Von Groove	Born To Rock	Born To Rock
+MELODIC HARD ROCK / HAIR METAL	Von Groove	Born To Rock	Fearless
+MELODIC HARD ROCK / HAIR METAL	Dalton	Rock Will Never Die	Save A Bullet
+MELODIC HARD ROCK / HAIR METAL	Dalton	Rock Will Never Die	Playing With Fire
+MELODIC HARD ROCK / HAIR METAL	Hot Rod	Harder Faster Glitter	Wasted
+MELODIC HARD ROCK / HAIR METAL	Hot Rod	Harder Faster Glitter	Wild Wheels</pre></section>
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：各アルバム2曲、シングル優先。2分以下の曲とバラードは原則不採用。収録曲は2サイト以上でクロスチェックし、Spotifyでは必ず選出アルバムの収録版を使用する。</p>
+</footer>
+</div>
+</body>
+</html>

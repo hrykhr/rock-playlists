@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 MELODIC HARD ROCK / HAIR METAL 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">MELODIC HARD ROCK / HAIR METAL</span></h1>
+  <p class="lead">候補<strong>24枚</strong>を収集し、累積リストと照合して重複なし。S検証で<strong>10枚</strong>がS判定（1枚はAに降格）となり上限に収まったため、ゲート停止なしで<strong>最終10枚</strong>に確定した。</p>
+</header>
+<div class="flow"><h2>選出の流れ</h2><div class="flow-steps">
+<div class="step"><div class="num">24<small>枚</small></div><div class="label">候補収集</div><div class="note">2026年発売のオリジナル・スタジオ盤</div></div>
+<div class="step"><div class="num">24<small>枚</small></div><div class="label">重複排除</div><div class="note">累積リスト照合で重複なし</div></div>
+<div class="step"><div class="num">11<small>枚</small></div><div class="label">S検証</div><div class="note">2ソース以上で検証、A降格1枚</div></div>
+<div class="step"><div class="num">10<small>枚</small></div><div class="label">S判定</div><div class="note">上限10枚にちょうど収まる</div></div>
+<div class="step final"><div class="num">10<small>枚</small></div><div class="label">最終選出</div><div class="note">各2曲・計20曲へ</div></div>
+</div></div>
+<section>
+  <div class="sec-head"><span class="sec-no">01</span><h2>候補アルバム一覧</h2><span class="count">24 ALBUMS</span></div>
+  <p class="sec-desc">適合ランクは候補段のS／A／B、検証後の最終判定はバッジで示す。発売日とジャンル適合は出典で確認した。</p>
+  <div class="table-card"><table>
+  <thead><tr><th>No.</th><th>アーティスト／アルバム</th><th>発売日</th><th>適合と根拠</th><th>出典</th></tr></thead>
+  <tbody>
+<tr><td class="no-cell" data-label="No.">01</td><td data-label="アーティスト／アルバム"><div class="artist">Crashdïet</div><div class="album">Art of Chaos</div></td><td data-label="発売日"><span class="date">2026-05-08</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipediaディスコグラフィで2026年作として掲載。Rock Report／公式がglam/sleaze rock、studio album、10 tracksと分類。Blabbermouthもsleaze rock veterans、big hooksと紹介し、MELODIC HARD ROCK / HAIR METALのS基準（スリーズ／グラム＋大コーラス）に合致。絶対除外要素なし。<br>通算枚数の数え方に差異あり：公式／Sleaze Roxxは7th studio album、previously.fmはsixthと表記。発売日・オリジナル・スタジオ盤である点は複数ソースで一致。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Crashd%C3%AFet_discography" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/crashdiet-shares-sick-enough-for-me-single-from-upcoming-art-of-chaos-album" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/crashdiet-art-of-chaos" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">02</td><td data-label="アーティスト／アルバム"><div class="artist">The Cruel Intentions</div><div class="album">All Hail Hypocrisy</div></td><td data-label="発売日"><span class="date">2026-05-29</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Metal EpidemicがGenre: Hard Rock, Sleaze Rock、FFO Mötley Crüe/Guns N' Rosesと明記。Rock Reportもglam/sleaze rock、studio album、11 tracks。スリーズ中心で本ジャンルのS基準に合致。ラップ／ニューメタル等の絶対除外要素なし（pop-punk punchの言及はあるが除外対象ではない）。<br>Wikipediaでは確認できない（バンド／アルバムページでの確認が取れず、Sleaze Roxx・Metal Epidemic・Rock Reportで検証）。3rd album、11曲33:26とやや短め。パンク寄りの荒さはあるがスリーズ／ハードロックが支配的。</div></td><td data-label="出典"><div class="sources"><a href="https://sleazeroxx.com/reviews/the-cruel-intentions-all-hail-hypocrisy/" target="_blank" rel="noopener">出典1</a> <a href="https://www.metalepidemic.com/the-cruel-intentions-all-hail-hypocrisy/" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/the-cruel-intentions-all-hail-hypocrisy" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">03</td><td data-label="アーティスト／アルバム"><div class="artist">Smoking Snakes</div><div class="album">All Lights On</div></td><td data-label="発売日"><span class="date">2026-07-10</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>公式サイトがsleaze metal/hard rock、Frontiers発2nd full-lengthと明記。Grande Rock（Frontiers発表）もSwedish sleaze metallers、80s hard rock/glam-sleaze系と紹介。Rock Reportもglam/sleaze rock、studio album。美旋律とスリーズの組み合わせでS基準に合致。絶対除外要素なし。<br>Wikipediaでは確認できない（公式サイト・Grande Rock・Rock Report・AllMusicで検証）。12 tracks 34:53と短めで、1曲目0:55と最終曲0:23はイントロ／アウトロ的短尺のため実質10曲構成。発売日2026-07-10は公式・AllMusicで一致。</div></td><td data-label="出典"><div class="sources"><a href="https://www.smokingsnakesofsweden.com/discography" target="_blank" rel="noopener">出典1</a> <a href="https://grande-rock.com/news/smoking-snakes-to-release-new-studio-album-all-lights-on-on-july-10th-2026/" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/smoking-snakes-all-lights-on" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">04</td><td data-label="アーティスト／アルバム"><div class="artist">Kickin Valentina</div><div class="album">Anthems From The Underground</div></td><td data-label="発売日"><span class="date">2026-08-28</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipediaバンドページで2026-08-28発売を明記。Rock Reportがhard rock／glam/sleaze rock、studio album、10 tracks、Metal StormもGlam metal, Hard rockと分類。本ジャンルのS基準に合致。絶対除外要素なし。<br>一部メディア見出しでAnthems For The Undergroundと表記揺れがあるが、Wikipedia・Mighty Music系発表・Bandcampの正式表記はFrom。10曲38:32。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Kickin%27_Valentina" target="_blank" rel="noopener">出典1</a> <a href="https://bravewords.com/news/kickin-valentina-new-album-anthems-for-the-underground-due-in-august/" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/kickin-valentina-anthems-from-the-underground" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">05</td><td data-label="アーティスト／アルバム"><div class="artist">Chez Kane</div><div class="album">Reckless</div></td><td data-label="発売日"><span class="date">2026-03-27</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipediaが3rd studio album（2026）と明記。DiscogsのStyle: Hard Rock, AOR、Frontiers系発表／レビューが80s-style melodic hard rock、arena-ready hooks、glam-infusedと紹介。ベンチマーク（H.E.A.T等）に通じる美旋律＋華やかなコーラス支配でS基準に合致。絶対除外要素なし。<br>10曲。Danny Rexon（Crazy Lixx）作曲／プロデュース、本作からChez本人の共作参加が増えた点をWikipedia・複数レビューが確認。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Chez_Kane" target="_blank" rel="noopener">出典1</a> <a href="https://www.cdjapan.co.jp/product/MICP-12011" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/36935670-Chez-Kane-Reckless" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">06</td><td data-label="アーティスト／アルバム"><div class="artist">Heavens Edge</div><div class="album">Philadelphia</div></td><td data-label="発売日"><span class="date">2026-11-13</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Blabbermouth（Frontiers発表）がnew studio album、2026-11-13発売を明記。Rock Reportがmelodic rock、studio album、11 tracks、AllMusicもFrontiers盤として同日付を掲載。元来ヘア／メロディック・ハードロックのバンドでS基準に合致。絶対除外要素なし。<br>Wikipediaでは確認できない（アルバム単位ではBlabbermouth・AllMusic・Rock Reportで検証）。収録曲Why Can't This Be LoveはVan Halenの同名曲と同タイトルで、カバーかどうかは楽曲選出段階で要確認（カバーなら当該曲は選出対象外扱いが安全）。</div></td><td data-label="出典"><div class="sources"><a href="https://blabbermouth.net/news/heavens-edge-announces-new-album-philadelphia-shares-whats-he-got-single" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/release/philadelphia-mr0007122016" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/heavens-edge-philadelphia" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">07</td><td data-label="アーティスト／アルバム"><div class="artist">Degreed</div><div class="album">Curtain Calls</div></td><td data-label="発売日"><span class="date">2026-04-10</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Grande Rock／Metal Shock Finland（Frontiers発表）がnew studio album、melodic hard rock landscapeの作品と明記。QobuzがGenre: Metal, Hard Rock、10 tracks、Rock Reportもmelodic rock、studio albumと分類。スウェーデン産メロディック・ハードロックの中心どころでS基準に合致。絶対除外要素なし。<br>Wikipediaでは確認できない（Frontiers系発表・Qobuz・Rock Reportで検証）。発売日に表記差異あり：Frontiers公式発表は2026-04-10、Rock Report／HMVは4月24日、日本盤CDJapanは4月22日。候補日4月10日は公式発表と一致するため採用、地域／流通で後倒しされた可能性あり。10曲38:52。</div></td><td data-label="出典"><div class="sources"><a href="https://grande-rock.com/news/degreed-to-release-new-studio-album-curtain-calls-on-april-10th-2026/" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/us-en/album/curtain-calls-degreed/e7mtni17fep5q" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/degreed-curtain-calls" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">08</td><td data-label="アーティスト／アルバム"><div class="artist">Creye</div><div class="album">IV Aftermath</div></td><td data-label="発売日"><span class="date">2026-04-24</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Frontiers発表がSwedish hard rock powerhouse／melodic hard rock scene、arena-ready chorusesと紹介。FireworksはSlick, modern AOR、Melodic Rock/AORと分類しFor Fans OfにH.E.A.Tを挙げる。QobuzもHard Rockで2026-04-24発売。<br>Wikipediaでは確認できない。現代的・ポップ寄り要素を含むためSではなくAとした。</div></td><td data-label="出典"><div class="sources"><a href="https://www.fireworks-magazine.com/album-of-the-week/iv-aftermath-" target="_blank" rel="noopener">出典1</a> <a href="https://www.qobuz.com/us-en/interpreter/creye-10003688620/3688620" target="_blank" rel="noopener">出典2</a> <a href="https://melodicrock.info/creye-iv-aftermath-2026/" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">09</td><td data-label="アーティスト／アルバム"><div class="artist">Von Groove</div><div class="album">Born To Rock</div></td><td data-label="発売日"><span class="date">2026-05-15</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Grande Rock（Frontiers発表）がnew studio album、2026-05-15発売、オリジナル・ラインナップ再結集と明記。Rock Reportがmelodic rock、studio album、11 tracks 46:44、DeezerもFrontiers盤として同日付掲載。カナダ産メロディック・ハードロックでS基準に合致。絶対除外要素なし。<br>Wikipediaでは確認できない（Grande Rock・CDJapan・Rock Report・Deezerで検証）。2001年以来のスタジオ作とされる一方、前作時期を2004年とするインタビュー媒体もあり通算の数え方に差異あり。日本盤にはボーナストラック（アコースティック版）追加あり、通常盤は11曲。</div></td><td data-label="出典"><div class="sources"><a href="https://grande-rock.com/news/von-groove-to-release-new-studio-album-born-to-rock-on-may-15th-2026/" target="_blank" rel="noopener">出典1</a> <a href="https://www.cdjapan.co.jp/product/MICP-12023" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/von-groove-born-to-rock" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">10</td><td data-label="アーティスト／アルバム"><div class="artist">Frontline</div><div class="album">Rebirth</div></td><td data-label="発売日"><span class="date">2026-05-15</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Frontiers発表がGerman melodic rock pioneers、European AOR、14 brand new AOR tracks、anthemic chorusesと明記。Get Ready To ROCKもFrontiers盤で2026-05-15発売のmelodic rockと評する。<br>Wikipediaでは確認できない。AOR色が強いためA。20年超ぶりのスタジオ盤。</div></td><td data-label="出典"><div class="sources"><a href="https://rockandbluesmuse.com/2026/04/02/melodic-rockers-frontline-announce-new-album-rebirth/" target="_blank" rel="noopener">出典1</a> <a href="https://bravewords.com/news/frontline-unveil-new-single-and-music-video-after-youre-gone-rebirth-album-due-in-may/" target="_blank" rel="noopener">出典2</a> <a href="https://getreadytorock.me.uk/blog/2026/05/album-review-frontline-rebirth/?wpmp_switcher=mobile" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">11</td><td data-label="アーティスト／アルバム"><div class="artist">Pride of Lions</div><div class="album">Unbridled</div></td><td data-label="発売日"><span class="date">2026-07-10</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Frontiers発表がlegendary AOR torchbearers、eighth studio album、melodic hooksと紹介。Get Ready To ROCKもFrontiers盤2026-07-10発売と明記。<br>Wikipediaでは確認できない。Jim Peterik系AORが核のためA。</div></td><td data-label="出典"><div class="sources"><a href="https://maximumvolumemusic.com/band-of-the-day-pride-of-lions/" target="_blank" rel="noopener">出典1</a> <a href="http://getreadytorock.me.uk/blog/2026/07/album-review-pride-of-lions-unbridled/?wpmp_switcher=mobile" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">12</td><td data-label="アーティスト／アルバム"><div class="artist">Transatlantic Radio</div><div class="album">Midnight Transmission</div></td><td data-label="発売日"><span class="date">2026-02-20</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>DiscogsがStyle: AOR, Hard Rock、Frontiers盤で2026-02-20発売と明記。Rock Reportもinternational AOR collective、classic 80s melodic rock、soaring chorusesと紹介。<br>Wikipediaでは確認できない。デビュー・スタジオ盤。AOR寄りのためA。</div></td><td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/36611980-Transatlantic-Radio-Midnight-Transmission/image/SW1hZ2U6MTM4OTk3MDE4" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/transatlantic-radio-midnight-transmission" target="_blank" rel="noopener">出典2</a> <a href="https://frontiers.shop/products/transatlantic-radio-midnight-transmission-cd" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">13</td><td data-label="アーティスト／アルバム"><div class="artist">Robin Beck</div><div class="album">Living Proof</div></td><td data-label="発売日"><span class="date">2026-05-15</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Blabbermouthがnew studio albumを2026-05-15 Frontiers発売と発表し、melodic rock／classic AOR sensibilityと紹介。Rock Reportもmelodic rock、studio album。<br>Wikipediaでは確認できない。subtle pop-rock influencesの言及があるためA（B寄り要素あり）。</div></td><td data-label="出典"><div class="sources"><a href="https://blabbermouth.net/news/robin-beck-announces-new-album-living-proof" target="_blank" rel="noopener">出典1</a> <a href="https://www.rockreport.be/albums/robin-beck-living-proof" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">14</td><td data-label="アーティスト／アルバム"><div class="artist">Drive, She Said</div><div class="album">Pass The Torch</div></td><td data-label="発売日"><span class="date">2026-12-04</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Frontiers発表がAOR veterans／melodic rockと紹介。Rock ReportがAOR、Frontiers、studio album、2026-12-04発売と分類。<br>Wikipediaでは確認できない。キーボード主体のAOR色が強いためA。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/drive-she-said-pass-the-torch" target="_blank" rel="noopener">出典1</a> <a href="https://musicexistence.com/2026/12/04/frontiers-music-readies-new-releases-from-drive-she-said-jim-peterik-world-stage-and-starbreaker/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">15</td><td data-label="アーティスト／アルバム"><div class="artist">Alfonzetti</div><div class="album">Going for the Kill</div></td><td data-label="発売日"><span class="date">2026-12-11</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Frontiers発表がdynamic melodic rock album、Foreigner／Def Leppard／Bryan Adams等の影響と紹介。Rock Reportがmelodic rock AOR、Frontiers、studio album、2026-12-11発売と分類。<br>Wikipediaでは確認できない。AOR寄りのためA。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/alfonzetti-going-for-the-kill" target="_blank" rel="noopener">出典1</a> <a href="https://musicexistence.com/2026/11/27/frontiers-music-sets-december-11-release-for-new-albums-from-alfonzetti-archon-angel-and-dalton/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">16</td><td data-label="アーティスト／アルバム"><div class="artist">Dalton</div><div class="album">Rock Will Never Die</div></td><td data-label="発売日"><span class="date">2026-12-11</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>BraveWords／Grande Rock（Frontiers発表）がSwedish melodic rock veteransの4th studio album、2026-12-11発売と明記。Rock Reportもmelodic rock、studio album、11 tracks。スカンジナビアン・メロディック・ロックの王道でS基準に合致。絶対除外要素なし。<br>Wikipediaでは確認できない（BraveWords・Grande Rock・Rock Reportで検証）。12年ぶりの復帰作。検証時点（2026-12-08）では発売直前だが、発売日・内容は複数ソースで確定済み。</div></td><td data-label="出典"><div class="sources"><a href="https://bravewords.com/news/swedens-dalton-to-release-rock-will-never-die-album-in-december-save-a-bullet-music-video-playing-now/" target="_blank" rel="noopener">出典1</a> <a href="https://grande-rock.com/news/dalton-to-release-new-studio-album-rock-will-never-die-on-december-11th-2026/" target="_blank" rel="noopener">出典2</a> <a href="https://www.rockreport.be/albums/dalton-rock-will-never-die" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">17</td><td data-label="アーティスト／アルバム"><div class="artist">Hot Rod</div><div class="album">Harder Faster Glitter</div></td><td data-label="発売日"><span class="date">2026-03-13</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>レーベルBurning Minds／Street Symphonies公式がfirst studio album、Italian glam metallers、2026-03-13発売と明記。DiscogsもStyle: Glam, Hard Rock、CD Album、2026-03-13。グラム／ヘアメタル色が支配的でS基準に合致。絶対除外要素なし（heavier metal passagesの言及はあるがニューメタル／ミクスチャーではない）。<br>Wikipediaでは確認できない（レーベル公式・Discogs・Grande Rockで検証）。2006年結成ながら本作がデビュー・スタジオ盤。11曲。小規模レーベル発で第三者レビュー蓄積はS候補中最も薄い。</div></td><td data-label="出典"><div class="sources"><a href="https://www.discogs.com/release/36762256-Hot-Rod-Harder-Faster-Glitter" target="_blank" rel="noopener">出典1</a> <a href="https://www.burningmindsgroup.com/street-symphonies/releases/238" target="_blank" rel="noopener">出典2</a> <a href="https://grande-rock.com/news/hot-rod-to-release-debut-album-harder-faster-glitter-on-march-13th-2026/" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">18</td><td data-label="アーティスト／アルバム"><div class="artist">Osukaru</div><div class="album">Tall Tales</div></td><td data-label="発売日"><span class="date">2026-08-21</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（検証で降格）</span><br>Rock Reportがmelodic rock、studio album、10 tracks 39:37、AllMusicもPride &amp; Joy盤として2026-08-21を掲載。一方で複数レビューがMelodic Heavy Metal/Hard Rock、従来作よりharder, bolder, edgier、Roninはダブルベースの最もメタリックな曲と評し、骨太なメタル色が本作では強め。美旋律はあるがHAIR METAL的な華やかさの支配度はS群より一段弱く、境界線ケースとしてA判定。絶対除外要素なし。<br>Wikipediaでは確認できない（Rock Report・AllMusic・レビュー複数で検証）。7th album（レーベル／公式系紹介）。2021年Starbound以来5年ぶり。ジャンル境界：メタル寄りに振れた分、HARD ROCK棚との境界も意識すべき1枚。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/osukaru-tall-tales" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/release/tall-tales-mr0007086049" target="_blank" rel="noopener">出典2</a> <a href="https://theheadbangingmoose.com/2026/08/18/album-review-osukaru-tall-tales-2026/" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">19</td><td data-label="アーティスト／アルバム"><div class="artist">Niva</div><div class="album">Stratospheric</div></td><td data-label="発売日"><span class="date">2026-11-13</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Rock Reportがmelodic rock、Pride &amp; Joy、studio album、2026-11-13発売と分類。DiscogsもStyle: AOR。レビューがScandinavian AOR／melodic hard rock、Treat／Europe系と評する。<br>Wikipediaでは確認できない。Discogs／Rock Reportで確認。AOR色のためA。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/niva-stratospheric" target="_blank" rel="noopener">出典1</a> <a href="http://discogs.com/release/39049244-Niva-Stratospheric" target="_blank" rel="noopener">出典2</a> <a href="https://rockposer.com/2026/11/12/album-review-niva-stratospheric/" target="_blank" rel="noopener">出典3</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">20</td><td data-label="アーティスト／アルバム"><div class="artist">Paul Laine</div><div class="album">The Long Road Back</div></td><td data-label="発売日"><span class="date">2026-09-25</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Frontiers発表／各媒体がmelodic rock、soaring hooks、arena-ready anthems、Bon Jovi期のanthemic songwritingと紹介。Rock Reportもmelodic rock／AOR系として2026-09-25発売を掲載。<br>Wikipediaでは確認できない。Danger Danger／The Defiantsのフロントマンのソロ作。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/paul-laine-the-long-road-back" target="_blank" rel="noopener">出典1</a> <a href="https://metal-temple.com/review/paul-laine-the-long-road-back/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">21</td><td data-label="アーティスト／アルバム"><div class="artist">Gary John Barden</div><div class="album">Empowered Emotions</div></td><td data-label="発売日"><span class="date">2026-09-18</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Rock Reportがmelodic rock、Frontiers、studio album、2026-09-18発売と分類し、melodic hard rock statement、strong riffs／European songwritingと紹介。<br>Wikipediaでは確認できない。骨太寄りになればHARD ROCK境界になる可能性あり（次段階で判定要）。アーティスト名は2026年HARD ROCK候補にも挙がったが選出アルバムとは別作品。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/gary-john-barden-empowered-emotions" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">22</td><td data-label="アーティスト／アルバム"><div class="artist">Michael Sweet</div><div class="album">The Master Plan</div></td><td data-label="発売日"><span class="date">2026-04-03</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>Rock Reportがmelodic rock AOR、Frontiers、studio album、2026-04-03発売と分類。ただしacoustic warmth／worship／spiritual reflectionへの移行と説明され、通常のメロディック・ハードロックからは外れる。<br>Wikipediaでは確認できない。ポップ／アコースティック寄りの条件付き適合としてB。Stryper本体作ではないソロ作。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/michael-sweet-the-master-plan" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">23</td><td data-label="アーティスト／アルバム"><div class="artist">Dead End Heroes</div><div class="album">Not Dead Yet</div></td><td data-label="発売日"><span class="date">2026-12-04</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>Rock Reportがmelodic rock hard rock、Pride &amp; Joy、studio album、2026-12-04発売と分類。Heavy Music HQはclassic hard rock／melodic metal anthems／80s keyboard driven melodic rockと評する。<br>Wikipediaでは確認できない。Whitesnake／Saxon／MSG寄りの骨太classic hard rock色が強く、美旋律支配かは境界判定要のためB。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/dead-end-heroes-not-dead-yet" target="_blank" rel="noopener">出典1</a> <a href="https://heavymusichq.com/heavy-music-hq-reviews-week-of-december-4-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">24</td><td data-label="アーティスト／アルバム"><div class="artist">Mattador</div><div class="album">III</div></td><td data-label="発売日"><span class="date">2026-06-19</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>Rock Reportがmelodic rock、Frontiers、studio album、2026-06-19発売と分類し、melodic rock／hard rock gritにsubtle prog touchesと説明。<br>Wikipediaでは確認できない。プログ寄り要素があるため条件付きBとして候補に留める。</div></td><td data-label="出典"><div class="sources"><a href="https://www.rockreport.be/albums/mattador-iii" target="_blank" rel="noopener">出典1</a></div></td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <div class="sec-head"><span class="sec-no">02</span><h2>選出ルールと注記</h2></div>
+  <div class="notes">
+
+<div class="note-card"><h3>S検証（11枚→10枚、ゲート停止なし）</h3><p>候補段のS 11枚を2ソース以上で検証し、<strong>Osukaru『Tall Tales』をAに降格</strong>（メタル寄りに振れた分が大きく、本ジャンルの芯である美旋律とコーラスの華やかさより HARD ROCK 棚との境界側と判定）。残り<strong>10枚がS判定</strong>となり、上限10枚にちょうど収まったためゲート停止なしで確定した。検証担当の最弱候補メモは Hot Rod『Harder Faster Glitter』（デビュー盤で第三者評価の蓄積がS群で最も薄い）だったが、落とす必要は生じなかった。</p></div>
+<div class="note-card"><h3>棚と境界</h3><p>MELODIC HARD ROCK / HAIR METAL は、美旋律とコーラスの華やかさが支配的なメロディック・ハードロック／ヘア・メタル／スリーズ・ロックの棚（ベンチマーク：H.E.A.T／Nestor／Eclipse／Treat／Crazy Lixx）。骨太リフやブルース／クラシック色が支配的なら HARD ROCK、パワーメタル的疾走は MELODIC POWER &amp; TRADITIONAL METAL に置く。最終10枚はスリーズ色の強い Crashdïet／The Cruel Intentions／Smoking Snakes／Kickin Valentina／Hot Rod と、メロディック色の強い Chez Kane／Degreed／Dalton、ベテラン勢の Heavens Edge／Von Groove で構成される。</p></div>
+<div class="note-card"><h3>Wikipediaページがないアルバム</h3><p>この棚はWikipediaにアルバム単独ページがない作品が多く、最終選出でも The Cruel Intentions／Smoking Snakes／Heavens Edge／Degreed／Von Groove／Dalton／Hot Rod はWikipediaでは確認できないため、Blabbermouth／AllMusic／Rock Report／レーベル公式等の別ソース2件以上で発売日とジャンル適合を検証した。</p></div>
+<div class="note-card"><h3>発売日の表記差異と発売直前の1枚</h3><p>Degreed『Curtain Calls』は Frontiers 公式発表の<strong>2026-04-10</strong>を採用（Rock Report／HMV は4月24日、日本盤 CDJapan は4月22日）。Dalton『Rock Will Never Die』は検証時点（2026-12-08）では発売直前（2026-12-11発売）だが、発売日・収録内容は複数ソースで確定済みのため選出対象とした。12年ぶりの復帰作。</p></div>
+<div class="note-card"><h3>Heavens Edge『Philadelphia』のカバー注意</h3><p>収録曲「Why Can't This Be Love」は Van Halen の同名曲と同タイトルで、検証段でカバーの可能性が指摘された。選出した2曲（What's He Got／Definite Maybe）には含まれていないため選出への影響はない。</p></div>
+<div class="note-card"><h3>候補段のAとB</h3><p>Aは Creye『IV Aftermath』、Frontline『Rebirth』、Pride of Lions『Unbridled』、Transatlantic Radio『Midnight Transmission』、Robin Beck『Living Proof』、Drive, She Said『Pass The Torch』、Alfonzetti『Going for the Kill』、Niva『Stratospheric』、Paul Laine『The Long Road Back』、Gary John Barden『Empowered Emotions』の10枚（Gary John Barden は HARD ROCK 選出でも候補に挙がり落選したアルバムと同一）。Bは Michael Sweet『The Master Plan』、Dead End Heroes『Not Dead Yet』、Mattador『III』の3枚。</p></div>
+
+  </div>
+</section>
+<section><div class="sec-head"><span class="sec-no">03</span><h2>最終選出アルバムTSV</h2></div><pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:14px;font-size:12.5px;line-height:1.6;overflow-x:auto">GENRE	ARTIST	ALBUM	YEAR
+MELODIC HARD ROCK / HAIR METAL	Crashdïet	Art of Chaos	2026
+MELODIC HARD ROCK / HAIR METAL	The Cruel Intentions	All Hail Hypocrisy	2026
+MELODIC HARD ROCK / HAIR METAL	Smoking Snakes	All Lights On	2026
+MELODIC HARD ROCK / HAIR METAL	Kickin Valentina	Anthems From The Underground	2026
+MELODIC HARD ROCK / HAIR METAL	Chez Kane	Reckless	2026
+MELODIC HARD ROCK / HAIR METAL	Heavens Edge	Philadelphia	2026
+MELODIC HARD ROCK / HAIR METAL	Degreed	Curtain Calls	2026
+MELODIC HARD ROCK / HAIR METAL	Von Groove	Born To Rock	2026
+MELODIC HARD ROCK / HAIR METAL	Dalton	Rock Will Never Die	2026
+MELODIC HARD ROCK / HAIR METAL	Hot Rod	Harder Faster Glitter	2026</pre></section>
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：指定年厳守・アルバム重複禁止・品質優先で5〜10枚（5枚で合格、10枚は最大）。絶対除外：ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ。発売年とジャンル適合は2ソース以上で確認し、確認できないものはその旨を明記する。</p>
+</footer>
+</div>
+</body>
+</html>
