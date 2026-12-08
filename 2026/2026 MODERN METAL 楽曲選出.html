@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 MODERN METAL 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">MODERN METAL</span></h1>
+  <p class="lead">最終10枚から各2曲、計<strong>20曲</strong>を選出。<strong>全20曲が公式シングル</strong>で、バラード例外は<strong>なし</strong>。バラード（Sylosis『Everywhere At Once』、Amon Amarth『Upphaf』等）、カバー（Insomnium『The Cold Song』、Motionless in White『Sunglasses at Night』）、エレクトロ色の強い曲（Ignea『Prefab』）は回避した。YouTube再生回数は全曲未確認。Spotifyプレイリストは全20曲をアルバム収録版で作成済み。</p>
+</header>
+<section><h2>Crystal Lake『The Weight of Sound』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Weight of Sound</h3><p style="margin:0;color:var(--muted);font-size:13px">Crystal Lake『The Weight of Sound』／ 4:32 ／ シングル：はい</p><p style="margin:8px 0 0">アルバム表題曲であり第3シングル（2025-10-10リリース、WikipediaのSingles表に明記）。公式MVあり。収録曲リストはWikipedia＋Spotifyアルバムページでクロスチェック済み。YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Weight_of_Sound" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Crossing Nails</h3><p style="margin:0;color:var(--muted);font-size:13px">Crystal Lake『The Weight of Sound』／ 3:41 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル（2025-08-07リリース、WikipediaのSingles表に明記）。Spotifyアルバム収録版は3:42（差1秒以内）。YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Weight_of_Sound" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>Sylosis『The New Flesh』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Erased</h3><p style="margin:0;color:var(--muted);font-size:13px">Sylosis『The New Flesh』／ 4:48 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル（公式MVあり）。バラード調の『Everywhere At Once』は不採用。長さはSpotifyアルバム収録版の表記。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaにアルバムページがないため、収録曲リストはSonic Perspectives＋Nuclear Blast公式＋Spotifyアルバムページでクロスチェック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.sonicperspectives.com/album-reviews/sylosis-the-new-flesh/" target="_blank" rel="noopener">出典1</a> <a href="https://www.nuclearblast.com/blogs/news/sylosis-release-career-defining-record-the-new-flesh-drop-video-for-spared-from-the-guillotine" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Spared From The Guillotine</h3><p style="margin:0;color:var(--muted);font-size:13px">Sylosis『The New Flesh』／ 3:56 ／ シングル：はい</p><p style="margin:8px 0 0">アルバム発売日にMV公開されたフォーカストラック／シングル（Nuclear Blast公式発表）。長さはSpotifyアルバム収録版の表記。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaにアルバムページなし（同上）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.nuclearblast.com/blogs/news/sylosis-release-career-defining-record-the-new-flesh-drop-video-for-spared-from-the-guillotine" target="_blank" rel="noopener">出典1</a> <a href="https://www.sonicperspectives.com/album-reviews/sylosis-the-new-flesh/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>At the Gates『The Ghost of a Future Dead』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Fever Mask</h3><p style="margin:0;color:var(--muted);font-size:13px">At the Gates『The Ghost of a Future Dead』／ 3:12 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル（Blabbermouth：『natural choice for both the opening track and the first single』）。故Tomas Lindbergの遺作アルバムの冒頭曲。Spotify収録版3:13（差1秒）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaにアルバムページがないため、収録曲リストはBlabbermouth＋Metal-Rules＋Spotifyアルバムページでクロスチェック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/at-the-gates-announces-the-ghost-of-a-future-dead-album-shares-the-fever-mask-single" target="_blank" rel="noopener">出典1</a> <a href="https://www.metal-rules.com/2026/04/07/at-the-gates-launch-new-single-video-for-the-dissonant-void-off-upcoming-the-ghost-of-a-future-dead-album/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Dissonant Void</h3><p style="margin:0;color:var(--muted);font-size:13px">At the Gates『The Ghost of a Future Dead』／ 2:47 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル（Blabbermouth／Metal-Rules）。バンド曰く元タイトル曲候補で『powerful, melodic and to the point』。2:47で2分超ルールを満たす。Spotify収録版2:48（差1秒）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaにアルバムページなし（同上）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/at-the-gates-shares-the-dissonant-void-single-from-upcoming-the-ghost-of-a-future-dead-album" target="_blank" rel="noopener">出典1</a> <a href="https://www.metal-rules.com/2026/04/07/at-the-gates-launch-new-single-video-for-the-dissonant-void-off-upcoming-the-ghost-of-a-future-dead-album/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>Draconian『In Somnolent Ruin』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cold Heavens</h3><p style="margin:0;color:var(--muted);font-size:13px">Draconian『In Somnolent Ruin』／ 5:13 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル＋MV（Doomed Nation／Metal Shock Finland）。バンド曰くアルバムで最もアップテンポな曲として書かれた。Spotify収録版5:14（差1秒）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録曲リストはWikipedia＋Spotifyアルバムページでクロスチェック済み。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/In_Somnolent_Ruin" target="_blank" rel="noopener">出典1</a> <a href="https://doomed-nation.com/swedish-gothic-doom-entity-draconian-announces-new-studio-album-in-somnolent-ruin-and-premieres-first-single-music-video-cold-heavens/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Misanthrope River</h3><p style="margin:0;color:var(--muted);font-size:13px">Draconian『In Somnolent Ruin』／ 6:25 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル＋MV（Sonic Perspectives／StormBlast）。Spotify収録版6:26（差1秒）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">一部のメディア見出しでは『Misantrophe River』と誤記されるが、Wikipedia／Spotifyの正式表記は『Misanthrope River』。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/In_Somnolent_Ruin" target="_blank" rel="noopener">出典1</a> <a href="https://www.sonicperspectives.com/news/draconian-shares-second-single-misantrophe-river-from-upcoming-album-in-somnolent-ruin/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>August Burns Red『Season of Surrender』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Behemoth</h3><p style="margin:0;color:var(--muted);font-size:13px">August Burns Red『Season of Surrender』／ 3:40 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル（2026-02-20、MV付き。WikipediaのSingles表＋本文に明記。Metal Injectionは『heaviest and most raw song』と紹介）。Spotify収録版3:39（差1秒）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">インタールード『Tear of the Clouds』（0:42）は2分以下ルールで対象外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Season_of_Surrender" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Sonic Salvation</h3><p style="margin:0;color:var(--muted);font-size:13px">August Burns Red『Season of Surrender』／ 4:13 ／ シングル：はい</p><p style="margin:8px 0 0">第3シングル（2026-04-27、PolarisのJamie Hails客演、MV付き。Wikipediaに明記）。Spotify収録版4:14（差1秒）。YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Season_of_Surrender" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>Motionless in White『Decades』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Playing God</h3><p style="margin:0;color:var(--muted);font-size:13px">Motionless in White『Decades』／ 3:39 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル（2026-05-06、Corey Taylor客演。Wikipediaに明記）。Spotify収録版3:40（差1秒）。エレクトロ色の強い曲やカバーの『Sunglasses at Night』は不採用。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録曲リストはWikipedia＋Spotifyアルバムページでクロスチェック済み。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Decades_(Motionless_in_White_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Afraid of the Dark</h3><p style="margin:0;color:var(--muted);font-size:13px">Motionless in White『Decades』／ 4:38 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル（2026-01-28）。バンド初のBillboard Hot Hard Rock Songs 1位獲得曲（Wikipediaに明記）で人気指標が明確。Spotify収録版4:38と完全一致。YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Decades_(Motionless_in_White_album)" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>Imminence『Axis Mundi』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Sword That Never Bends</h3><p style="margin:0;color:var(--muted);font-size:13px">Imminence『Axis Mundi』／ 3:47 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル（2026-06-11、MV付き。WikipediaのSingles表＋本文に明記）。Spotify収録版3:47と完全一致。柔らかい『Crestfallen』やシューゲイズ寄り『If Not Now, When』より重い方を優先。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録曲リストはWikipedia＋Spotifyアルバムページでクロスチェック済み。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Axis_Mundi_(Imminence_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">False Light</h3><p style="margin:0;color:var(--muted);font-size:13px">Imminence『Axis Mundi』／ 3:24 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル（2026-07-21、MV付き。Wikipediaに明記）。バンド／評論とも『onslaught of heaviness』と評される重量級の曲。Spotify収録版3:24と完全一致。YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Axis_Mundi_(Imminence_album)" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>Amon Amarth『The Allfather Awakens』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Gjallarhorn</h3><p style="margin:0;color:var(--muted);font-size:13px">Amon Amarth『The Allfather Awakens』／ 5:14 ／ シングル：はい</p><p style="margin:8px 0 0">リードシングル（アルバム冒頭曲、公式MVあり。Blabbermouth／BraveWordsが『Gjallarhorn Single / Video Out Now』と明記）。長さはSpotifyアルバム収録版の表記。アコースティック曲『Upphaf』はバラード扱いで不採用。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaにアルバムページがないため、収録曲リストはBlabbermouth＋BraveWords＋Bandcamp＋Spotifyアルバムページでクロスチェック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://blabbermouth.net/news/amon-amarth-announces-new-album-the-allfather-awakens-shares-gjallarhorn-single" target="_blank" rel="noopener">出典1</a> <a href="https://bravewords.com/news/amon-amarth-to-release-the-allfather-awakens-album-in-october-gjallarhorn-single-video-out-now/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">We Rule the Waves</h3><p style="margin:0;color:var(--muted);font-size:13px">Amon Amarth『The Allfather Awakens』／ 3:51 ／ シングル：はい</p><p style="margin:8px 0 0">シングル（公式MVあり。Metal Blade公式が公式MV4本の1つとして列挙）。長さはBandcamp表記3:51（Spotify収録版3:52、差1秒）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaにアルバムページなし（同上）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.metalblade.com/us/news/amon-amarth-release-new-album-the-allfather-awakens-today/" target="_blank" rel="noopener">出典1</a> <a href="https://amonamarth.bandcamp.com/album/the-allfather-awakens" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>Insomnium『Netherworlds』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Shadowlife</h3><p style="margin:0;color:var(--muted);font-size:13px">Insomnium『Netherworlds』／ 4:41 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル（2026-06-17、MV付き。WikipediaのSingles表＋本文に明記）。Spotify収録版4:42（差1秒）。冒頭『The Cold Song』はPurcellのカバーのため選曲対象から除外。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">収録曲リストはWikipedia＋Spotifyアルバムページでクロスチェック済み。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Netherworlds" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Gleam in the Black</h3><p style="margin:0;color:var(--muted);font-size:13px">Insomnium『Netherworlds』／ 4:29 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル（2026-07-24、アルバム発表と同時公開、MV付き。Wikipediaに明記）。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">長さに食い違いあり：Wikipedia表記4:29に対しSpotifyアルバム収録版は4:33（差4秒）。プレイリストにはSpotifyのアルバム収録版そのものを使用しており、代用版ではない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Netherworlds" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>Ignea『Monumental』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Dreams of Lands Unseen</h3><p style="margin:0;color:var(--muted);font-size:13px">Ignea『Monumental』／ 5:47 ／ シングル：はい</p><p style="margin:8px 0 0">第1シングル＋公式MV（Terra Relicta／Metal Shock Finlandが『first single』と明記）。長さはSpotifyアルバム収録版の表記。COMBICHRIST客演の『Prefab』はエレクトロ色のため回避。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaにアルバムページがないため、収録曲リストはDistorted Sound＋Discogs＋Spotifyアルバムページでクロスチェック。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://distortedsoundmag.com/ignea-announce-new-album-monumental/" target="_blank" rel="noopener">出典1</a> <a href="https://metalshockfinland.com/2026/06/25/ignea-release-first-single-video-dreams-of-lands-unseen-from-upcoming-album/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Harmony Manufactured</h3><p style="margin:0;color:var(--muted);font-size:13px">Ignea『Monumental』／ 4:09 ／ シングル：はい</p><p style="margin:8px 0 0">第2シングル（HIRAESのBritta Görtz客演、公式ビデオあり。Hold Tightが『second single』『fast and heavy』と明記）。長さはSpotifyアルバム収録版の表記。YouTube再生回数は未確認。</p><p style="margin:6px 0 0;color:var(--ink-2)">Wikipediaにアルバムページなし（同上）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.holdtight.co/news/2026/10/21/ignea-release-haunting-second-single-featuring-britta-grtz-of-hiraes" target="_blank" rel="noopener">出典1</a> <a href="https://distortedsoundmag.com/ignea-announce-new-album-monumental/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><div class="sec-head"><span class="sec-no">FINAL</span><h2>最終選出TSV</h2></div><pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:14px;font-size:12.5px;line-height:1.6;overflow-x:auto">GENRE	ARTIST	ALBUM	TRACK
+MODERN METAL	Crystal Lake	The Weight of Sound	The Weight of Sound
+MODERN METAL	Crystal Lake	The Weight of Sound	Crossing Nails
+MODERN METAL	Sylosis	The New Flesh	Erased
+MODERN METAL	Sylosis	The New Flesh	Spared From The Guillotine
+MODERN METAL	At the Gates	The Ghost of a Future Dead	The Fever Mask
+MODERN METAL	At the Gates	The Ghost of a Future Dead	The Dissonant Void
+MODERN METAL	Draconian	In Somnolent Ruin	Cold Heavens
+MODERN METAL	Draconian	In Somnolent Ruin	Misanthrope River
+MODERN METAL	August Burns Red	Season of Surrender	Behemoth
+MODERN METAL	August Burns Red	Season of Surrender	Sonic Salvation
+MODERN METAL	Motionless in White	Decades	Playing God
+MODERN METAL	Motionless in White	Decades	Afraid of the Dark
+MODERN METAL	Imminence	Axis Mundi	The Sword That Never Bends
+MODERN METAL	Imminence	Axis Mundi	False Light
+MODERN METAL	Amon Amarth	The Allfather Awakens	Gjallarhorn
+MODERN METAL	Amon Amarth	The Allfather Awakens	We Rule the Waves
+MODERN METAL	Insomnium	Netherworlds	Shadowlife
+MODERN METAL	Insomnium	Netherworlds	Gleam in the Black
+MODERN METAL	Ignea	Monumental	Dreams of Lands Unseen
+MODERN METAL	Ignea	Monumental	Harmony Manufactured</pre></section>
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：各アルバム2曲、シングル優先。2分以下の曲とバラードは原則不採用。収録曲は2サイト以上でクロスチェックし、Spotifyでは必ず選出アルバムの収録版を使用する。</p>
+</footer>
+</div>
+</body>
+</html>

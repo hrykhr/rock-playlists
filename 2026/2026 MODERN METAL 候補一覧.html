@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 MODERN METAL 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">MODERN METAL</span></h1>
+  <p class="lead">候補<strong>25枚</strong>を収集し、累積リストと照合して重複なし。S検証で<strong>20枚</strong>がS判定となり上限を超過したためゲートで停止し、Hiroの判断で推薦10枚に落として<strong>最終10枚</strong>に確定した。</p>
+</header>
+<div class="flow"><h2>選出の流れ</h2><div class="flow-steps">
+<div class="step"><div class="num">25<small>枚</small></div><div class="label">候補収集</div><div class="note">2026年発売のオリジナル・スタジオ盤</div></div>
+<div class="step"><div class="num">25<small>枚</small></div><div class="label">重複排除</div><div class="note">累積リスト照合で重複なし</div></div>
+<div class="step"><div class="num">20<small>枚</small></div><div class="label">S検証</div><div class="note">2ソース以上で検証、A降格1枚</div></div>
+<div class="step"><div class="num">10<small>枚</small></div><div class="label">ゲートで落選</div><div class="note">Hiroが推薦どおり承認</div></div>
+<div class="step final"><div class="num">10<small>枚</small></div><div class="label">最終選出</div><div class="note">各2曲・計20曲へ</div></div>
+</div></div>
+<section>
+  <div class="sec-head"><span class="sec-no">01</span><h2>候補アルバム一覧</h2><span class="count">25 ALBUMS</span></div>
+  <p class="sec-desc">適合ランクは候補段のS／A／B、検証後の最終判定はバッジで示す。発売日とジャンル適合は出典で確認した。</p>
+  <div class="table-card"><table>
+  <thead><tr><th>No.</th><th>アーティスト／アルバム</th><th>発売日</th><th>適合と根拠</th><th>出典</th></tr></thead>
+  <tbody>
+<tr><td class="no-cell" data-label="No.">01</td><td data-label="アーティスト／アルバム"><div class="artist">Crystal Lake</div><div class="album">The Weight of Sound</div></td><td data-label="発売日"><span class="date">2026-01-23</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: Japanese metalcore bandの6th studio album。MetalcoreはMODERN METALの中心ジャンル。<br>通算枚数に食い違い: Wikipediaは6th、Century Media系記事/Spill等は7thと表記。ラップ等の絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Weight_of_Sound" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/36862684-Crystal-Lake-The-Weight-Of-Sound" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">02</td><td data-label="アーティスト／アルバム"><div class="artist">Sylosis</div><div class="album">The New Flesh</div></td><td data-label="発売日"><span class="date">2026-02-20</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Sonic Perspectives: Genre Melodic Death/Thrash Metal、Nuclear Blast公式: 7th full-length。メロデスはMODERN METAL対象。<br>Wikipediaでは確認できない（検索でWikipediaのアルバムページは確認できず、レーベル公式＋レビュー誌で確認）。11曲。</div></td><td data-label="出典"><div class="sources"><a href="https://www.sonicperspectives.com/album-reviews/sylosis-the-new-flesh/" target="_blank" rel="noopener">出典1</a> <a href="https://www.nuclearblast.com/blogs/news/sylosis-release-career-defining-record-the-new-flesh-drop-video-for-spared-from-the-guillotine" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">03</td><td data-label="アーティスト／アルバム"><div class="artist">At the Gates</div><div class="album">The Ghost of a Future Dead</div></td><td data-label="発売日"><span class="date">2026-04-24</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Blabbermouth: Swedish melodic death metal pioneers、8th studio album。Metal Music ArchivesもMelodic Death Metal、2026年作と記載。<br>Wikipediaでは確認できない（Blabbermouth＋AFM/Knotfestで確認）。12曲42:30。故Tomas Lindbergの遺作だがオリジナル・スタジオ盤。</div></td><td data-label="出典"><div class="sources"><a href="https://blabbermouth.net/news/at-the-gates-announces-the-ghost-of-a-future-dead-album-shares-the-fever-mask-single" target="_blank" rel="noopener">出典1</a> <a href="https://www.afm-records.com/blogs/news/at-the-gates-final-album-with-tomas-lindberg-due-in-april" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">04</td><td data-label="アーティスト／アルバム"><div class="artist">Atreyu</div><div class="album">The End Is Not the End</div></td><td data-label="発売日"><span class="date">2026-04-24</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Wikipedia: Genres Metalcore, alternative metal、10th studio album、45:06。Spinefarm公式も10th studio albumと明記。<br>絶対除外要素なし。13曲。<span class="flag"><b>ゲートで落選。</b>オルタナティブ・メタル色が強く、棚の芯から外れる。</span></div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_End_Is_Not_the_End_(Atreyu_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.spinefarmrecords.com/621/news/atreyu-announces-new-album-the-end-is-not-the-end-set-for-release-on-april-24" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">05</td><td data-label="アーティスト／アルバム"><div class="artist">Draconian</div><div class="album">In Somnolent Ruin</div></td><td data-label="発売日"><span class="date">2026-05-08</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: Genres Gothic metal, doom metal、8th studio album、57:54。ゴシックはMODERN METALの対象範囲（ゴシック／シンフォニック一括）。BlabbermouthもSwedish gothic doom metallers。<br>ドゥーム寄りが強いがゴシック・メタルとしてMODERN METAL範囲内。9曲と曲数は少なめだが57:54で長さは十分。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/In_Somnolent_Ruin" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/swedish-gothic-doom-metal-band-draconian-announces-eighth-studio-album-in-somnolent-ruin" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">06</td><td data-label="アーティスト／アルバム"><div class="artist">Periphery</div><div class="album">A Pale White Dot</div></td><td data-label="発売日"><span class="date">2026-05-15</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Wikipedia: eighth studio album, released May 15 2026, Genre Djent; band described as progressive metal / djent / progressive metalcore<br>DjentはA適合。プログレ色も強いため境界明記。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/A_Pale_White_Dot" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">07</td><td data-label="アーティスト／アルバム"><div class="artist">Evanescence</div><div class="album">Sanctuary</div></td><td data-label="発売日"><span class="date">2026-06-05</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Wikipedia English gives Gothic rock/hard rock, Simple Wikipedia and Discogs list Alternative metal, gothic metal, symphonic metal; sixth studio album released June 5 2026 through BMG<br>ゴシック／オルタナティブ・メタルとしてA。ニューメタル表記もあるため後段で電子／ラップ色の精査が必要。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Sanctuary_(Evanescence_album)" target="_blank" rel="noopener">出典1</a> <a href="https://simple.wikipedia.org/wiki/Sanctuary_(album)" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">08</td><td data-label="アーティスト／アルバム"><div class="artist">August Burns Red</div><div class="album">Season of Surrender</div></td><td data-label="発売日"><span class="date">2026-06-05</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: American metalcore bandの11th studio album。Bandcamp/Fearlessも同日リリースを確認。メタルコアはMODERN METAL中心。<br>通算表記に揺れ: Wikipedia/Metal Injectionは11th、Bandcamp/Appleは10thと表記（クリスマス盤の数え方の差とみられる）。11曲44分台。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Season_of_Surrender" target="_blank" rel="noopener">出典1</a> <a href="https://augustburnsred.bandcamp.com/album/season-of-surrender" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">09</td><td data-label="アーティスト／アルバム"><div class="artist">Fires in the Distance</div><div class="album">Circadian Promise</div></td><td data-label="発売日"><span class="date">2026-06-12</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Distorted Sound: Connecticut-based melodic and melancholic death metal band、3rd full-length。Metal Epidemic: Genre Melodic Death Doom, Melodic Death Metal。メロデスとしてMODERN METAL適合。<br>Wikipediaでは確認できない（Distorted Sound＋Grande Rock等で確認）。全6曲のみだが各曲長く計約49分。2曲選出は可能だが曲数少なさは弱点。<span class="flag"><b>ゲートで落選。</b>全6曲のみで選曲の幅が最も狭く、ドゥーム寄り。</span></div></td><td data-label="出典"><div class="sources"><a href="https://distortedsoundmag.com/fires-in-the-distance-announce-new-album-circadian-promise/" target="_blank" rel="noopener">出典1</a> <a href="https://grande-rock.com/news/fires-in-the-distance-to-release-new-studio-album-circadian-promise-on-june-12th-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">10</td><td data-label="アーティスト／アルバム"><div class="artist">Amberian Dawn</div><div class="album">Temptation's Gates</div></td><td data-label="発売日"><span class="date">2026-06-26</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Wikipedia: Finnish symphonic metal bandのstudio album、36:54。シンフォニックはMODERN METAL対象範囲。BlabbermouthもFinnish symphonic metal bandと明記。<br>短め: 10曲36:54。通算枚数に食い違い: Wikipediaは11th、Blabbermouth/Distorted Soundは9th（ABBAカバー盤等の数え方の差）。パワーメタル寄りの要素もありMELODIC POWERとの境界に注意。<span class="flag"><b>ゲートで落選。</b>36:54と短く、パワーメタル寄りで MELODIC POWER &amp; TRADITIONAL METAL との境界が曖昧。</span></div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Temptation's_Gates" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/amberian-dawn-introduces-new-singer-nicole-willerton-shares-details-of-temptations-gates-album" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">11</td><td data-label="アーティスト／アルバム"><div class="artist">Motionless in White</div><div class="album">Decades</div></td><td data-label="発売日"><span class="date">2026-07-17</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: American metalcore bandの7th studio album。AllMusicも2026-07-17リリースを確認。メタルコアはMODERN METAL中心。<br>要注記: 今作はindustrial/electronic要素をより前面に出したとされるが、トランス／エレクトロニカ盤ではなくメタルコア盤であり絶対除外には当たらない。選曲時はエレクトロ色の強い曲を避けること。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Decades_(Motionless_in_White_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/release/decades-mr0007053203" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">12</td><td data-label="アーティスト／アルバム"><div class="artist">Imminence</div><div class="album">Axis Mundi</div></td><td data-label="発売日"><span class="date">2026-10-02</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: Swedish metalcore bandの6th studio album、criticsによりmetalcore/melodic metalcore/symphonic metalcoreと記述。MODERN METAL中心ジャンル。<br>11曲。シューゲイズ等の言及もあるが主体はシンフォニック・メタルコアで絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Axis_Mundi_(Imminence_album)" target="_blank" rel="noopener">出典1</a> <a href="https://tuonelamagazine.com/review-imminence-axis-mundi/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">13</td><td data-label="アーティスト／アルバム"><div class="artist">Amon Amarth</div><div class="album">The Allfather Awakens</div></td><td data-label="発売日"><span class="date">2026-10-02</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Blabbermouth: Swedish death metallers、10-song、13th album。Metal Blade公式もSwedish melodic death metallers、13th studio albumと明記。メロデスはMODERN METAL対象。<br>Wikipediaでは確認できない（Blabbermouth＋Metal Blade公式で確認）。10曲。タイトル曲表記はThe Allfather Awakes（曲名）とアルバム名Awakensで異なる点に注意。</div></td><td data-label="出典"><div class="sources"><a href="https://blabbermouth.net/news/amon-amarth-announces-new-album-the-allfather-awakens-shares-gjallarhorn-single" target="_blank" rel="noopener">出典1</a> <a href="https://www.metalblade.com/us/news/amon-amarth-release-new-album-the-allfather-awakens-today/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">14</td><td data-label="アーティスト／アルバム"><div class="artist">Miss May I</div><div class="album">No Place for Me</div></td><td data-label="発売日"><span class="date">2026-10-02</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Wikipedia: Genre Metalcore、8th studio album。BlabbermouthもOhio metalcore bandの8th studio albumと明記。<br>短め: 10曲33:12と本リスト中最短級。長さの弱さはあるがジャンル適合は明確。<span class="flag"><b>ゲートで落選。</b>33:12と最短級で、メタルコア枠の大物に譲った。</span></div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/No_Place_for_Me_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/miss-may-i-announces-new-album-no-place-for-me-shares-sanctuary-single" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">15</td><td data-label="アーティスト／アルバム"><div class="artist">Brymir</div><div class="album">What We Leave Behind</div></td><td data-label="発売日"><span class="date">2026-10-02</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Wikipedia: Genres Melodic death metal, symphonic death metal、5th album、45:26。Distorted SoundもHelsinki-based melodic death metal band。メロデス＋シンフォニックでMODERN METAL適合。<br>最終曲How Much Is The FishはScooterのカバー（ボーナス的扱い）—その曲は選曲対象から除外すべきだが、アルバム自体はオリジナル・スタジオ盤。<span class="flag"><b>ゲートで落選。</b>メロデス／シンフォニック枠が競合し、Insomnium 等に譲った。</span></div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/What_We_Leave_Behind_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://distortedsoundmag.com/brymir-announce-new-album-what-we-leave-behind/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">16</td><td data-label="アーティスト／アルバム"><div class="artist">Wage War</div><div class="album">Landfall</div></td><td data-label="発売日"><span class="date">2026-10-09</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Wikipedia: Genre Metalcore、6th studio album、42:53。Distorted SoundもFlorida metalcore outfit、6th full-lengthと明記。<br>要注記: Apple Music紹介でKorn/Cannibal CorpseからEDM/popまでの影響を統合とあり、また同年EP It Calls Me by Nameと並行制作で2曲がEPと重複するとのレビューあり。ラップ主体ではなく絶対除外には当たらないが、選曲時はEDM/pop色の強い曲とEP重複曲に注意。<span class="flag"><b>ゲートで落選。</b>メタルコアの大物枠（August Burns Red／Motionless in White）に譲った。</span></div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Landfall_(Wage_War_album)" target="_blank" rel="noopener">出典1</a> <a href="https://distortedsoundmag.com/wage-war-announce-new-album-landfall/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">17</td><td data-label="アーティスト／アルバム"><div class="artist">Insomnium</div><div class="album">Netherworlds</div></td><td data-label="発売日"><span class="date">2026-10-16</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia: Genre Melodic death metal、10th studio album、53:37。Metal InsiderもFinnish melodic death metal outfitの10th studio albumと明記。<br>冒頭The Cold SongはHenry Purcellのカバー／再解釈でバンド初のカバー—その曲は選曲対象から除外すべき。標準盤10曲＋デラックスにボーナス3曲。MetalTalkのみ発売日を23 Octと誤記しているがWikipedia/AllMusic/公式発表は16 Octで一致。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Netherworlds" target="_blank" rel="noopener">出典1</a> <a href="https://metalinsider.net/new-music/album-review-insomnium-netherworlds" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">18</td><td data-label="アーティスト／アルバム"><div class="artist">Ignea</div><div class="album">Monumental</div></td><td data-label="発売日"><span class="date">2026-10-23</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Distorted Sound/BraveWords/BlabbermouthいずれもUkrainian modern metal four-pieceと明記しstudio albumと記載。MODERN METALの看板ジャンルそのもの。9曲。<br>Wikipediaでは確認できない（Napalm系発表を伝えるBlabbermouth＋Distorted Soundで確認）。要注記: PrefabにCOMBICHRIST（インダストリアル/EBM系）が客演—その曲はエレクトロ色のため選曲時に注意。他曲に絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://distortedsoundmag.com/ignea-announce-new-album-monumental/" target="_blank" rel="noopener">出典1</a> <a href="https://blabbermouth.net/news/ukrainian-modern-metal-upstarts-ignea-share-video-for-dream-of-lands-unseen-single-from-upcoming-monumental-album" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">19</td><td data-label="アーティスト／アルバム"><div class="artist">Darkest Hour</div><div class="album">Suffer Divine</div></td><td data-label="発売日"><span class="date">2026-10-30</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Distorted Sound: melodic death metal and metalcore veterans、11th studio album、11 tracks。Metal Insiderもmelodic death metal influencesを強調。メロデス＋メタルコアでMODERN METAL適合。<br>Wikipediaでは確認できない（Distorted Sound＋Metal Insiderで確認）。11曲約42分。<span class="flag"><b>ゲートで落選。</b>メロデス枠の大物（At the Gates／Amon Amarth／Insomnium）に譲った。</span></div></td><td data-label="出典"><div class="sources"><a href="https://distortedsoundmag.com/darkest-hour-announce-new-album-suffer-divine/" target="_blank" rel="noopener">出典1</a> <a href="https://metalinsider.net/interviews/interview-darkest-hours-mike-schleibaum-on-suffer-divine" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">20</td><td data-label="アーティスト／アルバム"><div class="artist">Carmeria</div><div class="album">Ex Cathedra</div></td><td data-label="発売日"><span class="date">2026-10-30</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A（検証で降格）</span><br>各ソースともsymphonic metal/gothic rock/melodic rock bandと記述し、今作はmelodic rock influenceを強めたと明記。シンフォニック／ゴシック要素はあるが主体がメロディック・ロック寄りに寄っており、MODERN METALのS基準（モダンメタルの重さ・中心性）には届かない。<br>Wikipediaでは確認できない（Metal-Rules＋公式PR系で確認）。3rd studio album、自主リリース、10曲38:36。知名度も低くMODERN METALの『間口は広く有名どころ中心』の観点でも弱い。SからAへ降格が妥当。</div></td><td data-label="出典"><div class="sources"><a href="https://www.metal-rules.com/2026/12/01/carmeria-ex-cathedra/" target="_blank" rel="noopener">出典1</a> <a href="https://www.stormblastmag.com/post/carmeria-unveil-unto-the-dawn-ahead-of-new-album-ex-cathedra" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">21</td><td data-label="アーティスト／アルバム"><div class="artist">Hatebreed</div><div class="album">Fatal Paradox</div></td><td data-label="発売日"><span class="date">2026-11-06</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Wikipedia: Genres Metalcore, hardcore punk、9th studio album、35:10。Brooklyn Veganも9th albumと明記。メタルコアはMODERN METAL対象。<br>短め: 11曲35:10。最終曲Poison PlanetはCorrosion of Conformityのカバー—その曲は選曲対象から除外すべき。ハードコア色が強い点は境界注記。<span class="flag"><b>ゲートで落選。</b>ハードコア寄りで、メタルコア枠は Crystal Lake 等に譲った。</span></div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Fatal_Paradox" target="_blank" rel="noopener">出典1</a> <a href="https://www.brooklynvegan.com/hatebreed-announce-first-lp-in-6-years-fatal-paradox-new-single-exclusive-vinyl/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">22</td><td data-label="アーティスト／アルバム"><div class="artist">Trivium</div><div class="album">Crown in the Grave</div></td><td data-label="発売日"><span class="date">2026-11-20</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>Wikipedia: eleventh studio album by American heavy metal band Trivium, released November 20 2026 through Roadrunner Records; band is long established in metalcore / melodic metalcore<br>メタルコア出身だが近年はヘヴィ／スラッシュ寄り。Aとして境界明記。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Crown_in_the_Grave" target="_blank" rel="noopener">出典1</a> <a href="https://distortedsoundmag.com/trivium-announce-new-album-crown-in-the-grave/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">23</td><td data-label="アーティスト／アルバム"><div class="artist">Hanabie.</div><div class="album">UMAMI</div></td><td data-label="発売日"><span class="date">2026-12-02</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>Wikipedia: third studio album by Japanese metalcore band Hanabie., Genres Metalcore, electronicore, released December 2 2026 by Epic Records Japan<br>条件付きB。electronicore／J-POP要素が強く、絶対除外（過度な電子音）に触れないか後段で厳密精査が必要。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Umami_(Hanabie._album)" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">24</td><td data-label="アーティスト／アルバム"><div class="artist">Catalyst Crime</div><div class="album">Acquired Immunity</div></td><td data-label="発売日"><span class="date">2026-12-04</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Metal Storm: 2026 Studio Symphonic metal。Heavy Music HQ: Symphonic metal bandのsecond album。シンフォニックはMODERN METAL対象範囲。<br>Wikipediaでは確認できない（Metal Storm＋Heavy Music HQ/Metal Insiderで確認）。11曲、Massacre Records、デビューから5年ぶりの2nd。<span class="flag"><b>ゲートで落選。</b>シンフォニック枠が Draconian／Ignea 等と競合し、知名度で劣る。</span></div></td><td data-label="出典"><div class="sources"><a href="https://metalstorm.net/events/new_releases.php?st_id=1" target="_blank" rel="noopener">出典1</a> <a href="https://heavymusichq.com/heavy-music-hq-reviews-week-of-december-4-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">25</td><td data-label="アーティスト／アルバム"><div class="artist">Eleine</div><div class="album">The Water Taste of Blood</div></td><td data-label="発売日"><span class="date">2026-12-04</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-down">S → 落選</span><br>Metal Storm: 2026 Studio Symphonic metal、12 tracks 59 minutes。Heavy Music HQ: Swedish band Eleineのfifth album。シンフォニックはMODERN METAL対象範囲。<br>Wikipediaでは確認できない（Metal Storm＋Heavy Music HQで確認）。12曲59分と充実。レーベル表記はAlgoth Records／Independentで揺れあり。<span class="flag"><b>ゲートで落選。</b>シンフォニック枠が競合し、知名度で劣る。</span></div></td><td data-label="出典"><div class="sources"><a href="https://metalstorm.net/events/new_releases.php?st_id=1" target="_blank" rel="noopener">出典1</a> <a href="https://heavymusichq.com/heavy-music-hq-reviews-week-of-december-4-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <div class="sec-head"><span class="sec-no">02</span><h2>選出ルールと注記</h2></div>
+  <div class="notes">
+
+<div class="note-card"><h3>S検証ゲート（20枚→10枚）</h3><p>S検証で<strong>20枚</strong>がS判定となり上限10枚を大幅に超過したため、ゲートで停止した。検証担当の落選推薦（Fires in the Distance／Amberian Dawn／Miss May I／Catalyst Crime／Eleine）と、分野バランスと大物優先による追加の落選（Atreyu／Wage War／Darkest Hour／Hatebreed／Brymir）を合わせた<strong>推薦10枚を Hiro が承認</strong>し、最終選出が確定した。落選10枚の個別理由は候補一覧の各行に記載した。</p></div>
+<div class="note-card"><h3>MODERN METALの棚と境界</h3><p>MODERN METALはメタルコア／メロディック・デスメタル／ゴシック・メタル／シンフォニック・メタルを一括りにした自由競争の棚で、各分野の大物を中心に選ぶ。王道のクラシックメタル／パワーメタル（クラシック寄りのシンフォニックを含む）は MELODIC POWER &amp; TRADITIONAL METAL 側に残す。ラップ色の強いメタルコアはミクスチャーとして絶対除外。最終10枚の内訳は、メタルコア3枚（Crystal Lake／August Burns Red／Motionless in White）、メロデス4枚（Sylosis／At the Gates／Amon Amarth／Insomnium）、ゴシック1枚（Draconian）、シンフォニック寄り2枚（Imminence／Ignea）。</p></div>
+<div class="note-card"><h3>検証でAに降格した1枚</h3><p>Carmeria『Ex Cathedra』はメロディック・ロック寄りで自主盤のためS基準未達と判定し、Aに降格した。候補段のAは Periphery『A Pale White Dot』、Evanescence『Sanctuary』、Trivium『Crown in the Grave』の3枚、Bは Hanabie.『UMAMI』。</p></div>
+<div class="note-card"><h3>Wikipediaページがないアルバム</h3><p>最終選出のうち Sylosis『The New Flesh』、At the Gates『The Ghost of a Future Dead』、Amon Amarth『The Allfather Awakens』、Ignea『Monumental』はWikipediaにアルバム単独ページがないため、レーベル公式／Blabbermouth／Distorted Sound／Discogs等の別ソース2件以上で発売日とジャンル適合を検証した。</p></div>
+<div class="note-card"><h3>At the Gates『The Ghost of a Future Dead』</h3><p>故 Tomas Lindberg の遺作となる8thスタジオ・アルバム。オリジナル・スタジオ盤として通常どおり選出対象とした。</p></div>
+
+  </div>
+</section>
+<section><div class="sec-head"><span class="sec-no">03</span><h2>最終選出アルバムTSV</h2></div><pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:14px;font-size:12.5px;line-height:1.6;overflow-x:auto">GENRE	ARTIST	ALBUM	YEAR
+MODERN METAL	Crystal Lake	The Weight of Sound	2026
+MODERN METAL	Sylosis	The New Flesh	2026
+MODERN METAL	At the Gates	The Ghost of a Future Dead	2026
+MODERN METAL	Draconian	In Somnolent Ruin	2026
+MODERN METAL	August Burns Red	Season of Surrender	2026
+MODERN METAL	Motionless in White	Decades	2026
+MODERN METAL	Imminence	Axis Mundi	2026
+MODERN METAL	Amon Amarth	The Allfather Awakens	2026
+MODERN METAL	Insomnium	Netherworlds	2026
+MODERN METAL	Ignea	Monumental	2026</pre></section>
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：指定年厳守・アルバム重複禁止・品質優先で5〜10枚（5枚で合格、10枚は最大）。絶対除外：ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ。発売年とジャンル適合は2ソース以上で確認し、確認できないものはその旨を明記する。</p>
+</footer>
+</div>
+</body>
+</html>
