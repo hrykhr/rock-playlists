@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 YEARLY MASTERPIECES & HITS 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">YEARLY MASTERPIECES &amp; HITS</span></h1>
+  <p class="lead">候補<strong>24枚</strong>を収集し、重複で1枚を除外。S検証で<strong>4枚</strong>がS判定（1枚は絶対除外で不適合）となり、20枚の規定には届かずゲート停止。Hiro の決定により<strong>S 4枚のまま最終選出</strong>とした。</p>
+</header>
+<div class="flow"><h2>選出の流れ</h2><div class="flow-steps">
+<div class="step"><div class="num">24<small>枚</small></div><div class="label">候補収集</div><div class="note">2026年の象徴的アルバム</div></div>
+<div class="step"><div class="num">23<small>枚</small></div><div class="label">重複排除</div><div class="note">ジャンル3採用済みの1枚を除外</div></div>
+<div class="step"><div class="num">5<small>枚</small></div><div class="label">S検証</div><div class="note">2ソース以上で検証、不適合1枚</div></div>
+<div class="step"><div class="num">4<small>枚</small></div><div class="label">S判定</div><div class="note">20枚規定に届かずゲート停止</div></div>
+<div class="step final"><div class="num">4<small>枚</small></div><div class="label">最終選出</div><div class="note">Hiro の決定で S 4枚、各1曲・計4曲へ</div></div>
+</div></div>
+<section>
+  <div class="sec-head"><span class="sec-no">01</span><h2>候補アルバム一覧</h2><span class="count">24 ALBUMS</span></div>
+  <p class="sec-desc">適合ランクは候補段のS／A／B、検証後の最終判定はバッジで示す。発売日と適合根拠は出典で確認した。</p>
+  <div class="table-card"><table>
+  <thead><tr><th>No.</th><th>アーティスト／アルバム</th><th>発売日</th><th>適合と根拠</th><th>出典</th></tr></thead>
+  <tbody>
+<tr><td class="no-cell" data-label="No.">01</td><td data-label="アーティスト／アルバム"><div class="artist">Harry Styles</div><div class="album">Kiss All the Time. Disco, Occasionally.</div></td><td data-label="発売日"><span class="date">2026-03-06</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia infobox: Genres = Synth-pop, dance-pop, pop rock. 4th studio album, released 6 March 2026 by Erskine/Columbia, 12 tracks, 42:33. Billboard 200 No.1 debut with 430,000 units, No.1 in UK/Australia/Germany/France/Canada — a defining 2026 pop hit album for YEARLY.<br>オリジナル・スタジオ盤（通算4作目）を確認。dance-popにelectronic musicの影響やindie electronic/alternative dance要素の言及はあるが、トランス／エレクトロニカ作品ではなく絶対除外には該当しない。ラップ／ヒップホップ要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Kiss_All_the_Time._Disco,_Occasionally" target="_blank" rel="noopener">出典1</a> <a href="https://www.nme.com/news/music/harry-styles-announces-new-album-kiss-all-the-time-disco-occasionally-3923500" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">02</td><td data-label="アーティスト／アルバム"><div class="artist">Olivia Rodrigo</div><div class="album">You Seem Pretty Sad for a Girl So in Love</div></td><td data-label="発売日"><span class="date">2026-06-12</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia infobox: Genres = Pop, indie, dream pop, new wave, pop rock, synth-pop. 3rd studio album, released 12 June 2026 by Geffen, 13 tracks, 51:02. No.1 in 20+ countries incl. US, Grammy Album of the Year / Best Pop Vocal Album nominations — 2026を象徴するポップ作としてS適合。<br>オリジナル・スタジオ盤（通算3作目）を確認。前作扱いのLive from Glastonbury (2025)はライブ盤で、本作が正規3作目。絶対除外要素（ラップ／ヒップホップ、ニューメタル、トランス等）なし。Robert Smithゲスト参加はオリジナル曲での初コラボ。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/You_Seem_Pretty_Sad_for_a_Girl_So_in_Love" target="_blank" rel="noopener">出典1</a> <a href="https://stereogum.com/2494515/olivia-rodrigo-announces-new-album-you-seem-pretty-sad-for-a-girl-so-in-love/news" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">03</td><td data-label="アーティスト／アルバム"><div class="artist">BTS</div><div class="album">Arirang</div></td><td data-label="発売日"><span class="date">2026-03-20</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">不適合（絶対除外）</span><br>Wikipedia infobox: Genres = Hip-hop, pop. 本文: 'primarily a hip-hop and pop record', first half 'heavily influenced by trap and hip-hop', 'Fya' is pop rap, '2.0' is rap-heavy. Studio album released 20 March 2026 by BigHit, 14 tracks, 41:13, Billboard 200 No.1 in 25+ countries with huge sales, but primary genre is hip-hop.<br>【絶対除外フラグ】Wikipediaがジャンル筆頭にHip-hopを掲げ、前半がtrap/hip-hop中心のため、厳格ルールではラップ／ヒップホップ絶対除外に抵触しSにはできない。商業的には2026最大級のヒット作のため、採用するなら2023年・2025年のStray Kids等のようにHiroのその年限りの例外判断が別途必要。通算枚数の数え方に差異あり: Wikipedia=韓国語盤6作目／通算10作目、Billboard Philippines=6th studio album、一部媒体=5th studio LPと表記が割れる。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Arirang_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://billboardphilippines.com/music/news/bts-unveil-track-list-cover-for-new-album-arirang/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">04</td><td data-label="アーティスト／アルバム"><div class="artist">Bruno Mars</div><div class="album">The Romantic</div></td><td data-label="発売日"><span class="date">2026-02-27</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia infobox: Genres = Retro-soul, Latin pop, R&amp;B, disco, funk. 4th solo studio album (5th overall), released 27 Feb 2026 by Atlantic, Billboard 200 No.1 debut 186,000 units, lead single 'I Just Might' Hot 100 No.1, Grammy Album of the Year / Best Pop Vocal Album nominations — 2026のヒット作としてS適合。Atlantic公式リリースも同日・4th solo albumを確認。<br>【短いアルバム注意】9曲・31:30でMars史上最短。10年ぶりのソロ作という話題性とヒットはS級だが、収録量は本バッチ中最少。通算表記: Wikipedia英語版=4th solo/5th overall、Simple English版は3rd soloと誤記気味の表記あり。絶対除外要素なし（'Cha Cha Cha'のJuvenile曲interpolationはラップ歌唱ではなく除外対象としない）。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Romantic_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://press.atlanticrecords.com/sites/g/files/g2000014001/files/2026-03/Bruno%20Mars%20-%20The%20Romantic%20Album%20-%202.27.26.pdf" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">05</td><td data-label="アーティスト／アルバム"><div class="artist">Noah Kahan</div><div class="album">The Great Divide</div></td><td data-label="発売日"><span class="date">2026-04-24</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-s">S・最終選出</span><br>Wikipedia infobox: Genres = Folk, pop rock, Americana, roots music, country. 4th studio album, released 24 April 2026 by Mercury, 17 tracks, 77:20. Debuted No.1 in US and UK, US first week described as best first-week sales for a rock album in over a decade (389,000 units per secondary coverage) — 2026を象徴する大ヒット作としてS適合。<br>オリジナル・スタジオ盤（通算4作目）を確認。発売翌日に拡張版The Great Divide: The Last of the Bugs（+4曲）が追加配信されているが、選出対象は標準版17曲で問題なし。絶対除外要素なし。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Great_Divide_(Noah_Kahan_album)" target="_blank" rel="noopener">出典1</a> <a href="https://rockcellarmagazine.com/noah-kahan-the-great-divide-new-album-listen-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">06</td><td data-label="アーティスト／アルバム"><div class="artist">Ella Langley</div><div class="album">Dandelion</div></td><td data-label="発売日"><span class="date">2026-04-10</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">重複除外</span><br>2nd studio album. Billboard 200 No.1 (169,000 units, 2 weeks plus a return week), largest streaming debut for an album of new country material by a female country artist; RIAA 2x Platinum; Billboard 2026 year-end Billboard 200 No.5 - the No.2 best-selling album in the US in 2026 by Luminate mid-year figures (1.638 million) behind only Morgan Wallen's 2025 album. Country, no exclusion genre.<br>既出アルバム累積リスト（完全版）1H4UCr6rYjeikpurSCd7m55hdEWzfEGGMR8LJA4ZAetY に既出：2026年 STADIUM COUNTRY &amp; SOUTHERN ROCK で既採用（Ella Langley - Dandelion, 2026）。他ジャンル既採用のためYEARLYでは重複採用不可。</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Dandelion_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.whiskeyriff.com/2026/07/17/morgan-wallen-ella-langley-officially-own-the-two-best-selling-albums-of-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">07</td><td data-label="アーティスト／アルバム"><div class="artist">Phoebe Bridgers</div><div class="album">Lost Weekend</div></td><td data-label="発売日"><span class="date">2026-08-14</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>3rd studio album, first solo album in 6 years. NPR Music's No.1 album of 2026, Rolling Stone No.3, Consequence No.1; No.3 in the cross-list year-end consensus (multiple lists). US chart peak No.2 per discography. Indie rock / singer-songwriter, no exclusion genre.<br>Sales are smaller than the S group; its case rests on year-end-list dominance and symbolic status in 2026.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Lost_Weekend_(Phoebe_Bridgers_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.ksmu.org/2026-12-07/npr-musics-26-best-albums-of-2026?_amp=true" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">08</td><td data-label="アーティスト／アルバム"><div class="artist">Tinashe</div><div class="album">Popstar</div></td><td data-label="発売日"><span class="date">2026-09-25</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>8th studio album. No.1 in the cross-list year-end consensus (26 of 40 lists, 21.12 pts) - Pitchfork No.1, Stereogum No.1, Crack No.1, Rolling Stone No.2, Billboard No.1. First Top 10 album of her career (Billboard 200 No.6, 35,500 units). Pop/R&amp;B, no exclusion genre.<br>Commercial units are modest; case is overwhelming critical / cultural consensus for 2026. Bonus edition remixes are not the standard album.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Popstar_(Tinashe_album)" target="_blank" rel="noopener">出典1</a> <a href="https://bsideguys.com/releases/year-end-lists/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">09</td><td data-label="アーティスト／アルバム"><div class="artist">Zach Bryan</div><div class="album">With Heaven on Top</div></td><td data-label="発売日"><span class="date">2026-01-09</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>6th studio album, 25 tracks. Billboard 200 No.1 debut with 134,000 units, RIAA Gold / MC Platinum; 18 songs debuted on the Hot 100 in its week. Country / Americana, no exclusion genre.<br>DUPLICATE CHECK REQUIRED: Bryan is a natural genre 3 STADIUM COUNTRY candidate - verify against the cumulative list / genre-3 final selection before final selection.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/With_Heaven_on_Top" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/List_of_Billboard_200_number-one_albums_of_2026" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">10</td><td data-label="アーティスト／アルバム"><div class="artist">Paul McCartney</div><div class="album">The Boys of Dungeon Lane</div></td><td data-label="発売日"><span class="date">2026-05-29</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>20th solo studio album (18th solo album of new material per Beatles Bible), first new solo album in over 5 years. Top 5 debuts in more than a dozen countries including his 24th UK No.1 album across solo/Wings/Beatles; Rolling Stone 2026 year-end top 20 and 4.5/5 review calling it a late-career masterpiece. Rock/pop, no exclusion genre.<br>Produced by Andrew Watt. Special Edition (Oct 2026) is a reissue, not the candidate version.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Boys_of_Dungeon_Lane" target="_blank" rel="noopener">出典1</a> <a href="https://www.beatlesbible.com/people/paul-mccartney/albums/the-boys-of-dungeon-lane/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">11</td><td data-label="アーティスト／アルバム"><div class="artist">RAYE</div><div class="album">This Music May Contain Hope</div></td><td data-label="発売日"><span class="date">2026-03-27</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>2nd studio album. First UK Albums Chart No.1; UK No.4 best-selling vinyl album of 2026 so far per Official Charts; hit single 'WHERE IS MY HUSBAND!'; reported Mercury Prize-winning in the Hello Rayo source; universal critical acclaim. Pop/R&amp;B/soul-jazz blend.<br>Wikipedia summary notes the album incorporates many styles including hip-hop and dubstep among others - later stages must check the chosen track and overall weight; the album core is pop/R&amp;B/soul, not a rap or electronica album.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/This_Music_May_Contain_Hope" target="_blank" rel="noopener">出典1</a> <a href="https://www.officialcharts.com/chart-news/official-best-selling-vinyl-albums-singles-of-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">12</td><td data-label="アーティスト／アルバム"><div class="artist">Gracie Abrams</div><div class="album">Daughter from Hell</div></td><td data-label="発売日"><span class="date">2026-07-17</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>3rd studio album. Billboard 200 No.1 (124,000 units, chart dated Aug 1 2026) - her first No.1 album. Singer-songwriter pop/folk-pop with Aaron Dessner, no exclusion genre.<br>Deluxe edition Nov 20 2026 is not the candidate version.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Daughter_from_Hell" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/List_of_Billboard_200_number-one_albums_of_2026" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">13</td><td data-label="アーティスト／アルバム"><div class="artist">Fontaines D.C.</div><div class="album">Dopamine Chamber</div></td><td data-label="発売日"><span class="date">2026-10-16</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>5th studio album by the Irish rock band. Topped the charts in Ireland, the UK, Australia and the Netherlands, US Billboard 200 top 20, BPI Gold (70,105 UK units as of Oct 2026); KXT staff picks noted it had not left their turntable. Post-punk / rock, no exclusion genre.<br>Sources note greater use of synthesisers/samples than earlier records - check it stays on the rock side, not electronica, at track stage.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Dopamine_Chamber" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Fontaines_D.C._discography" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">14</td><td data-label="アーティスト／アルバム"><div class="artist">Ariana Grande</div><div class="album">Petal</div></td><td data-label="発売日"><span class="date">2026-07-31</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-a">A</span><br>8th studio album. Billboard 200 No.1 debut with 295,000 units (chart dated Aug 15 2026); topped charts in 20 countries including US and UK; Grammy nominations for Best Pop Vocal Album. Pop/R&amp;B.<br>Stylized 'petal' in all lowercase. Wikipedia describes it as electro-infused / synthesizer-based pop-R&amp;B - later stages should confirm the chosen track is not club-electronica-led.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Petal_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/List_of_Billboard_200_number-one_albums_of_2026" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">15</td><td data-label="アーティスト／アルバム"><div class="artist">Gorillaz</div><div class="album">The Mountain</div></td><td data-label="発売日"><span class="date">2026-02-27</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>9th studio album. UK Albums Chart No.1, US Billboard 200 No.7; UK No.8 best-selling vinyl album of 2026 so far per Official Charts; widely acclaimed as their strongest in years. Alternative / pop with Indian classical instrumentation.<br>Guest list includes rap artists (e.g. Black Thought, Trueno) on individual tracks - the album is not rap-led, but the 1 chosen track must avoid a rap-guest track. Title also written in Devanagari.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/The_Mountain_(Gorillaz_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.officialcharts.com/chart-news/official-best-selling-vinyl-albums-singles-of-2026/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">16</td><td data-label="アーティスト／アルバム"><div class="artist">Kacey Musgraves</div><div class="album">Middle of Nowhere</div></td><td data-label="発売日"><span class="date">2026-05-01</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>7th studio album (6th per label announcements). US Billboard 200 No.3, US Country No.2, UK Country No.1, 64,500 US sales reported; KXT staff picks called it her strongest record in years and a fierce reclaiming of her Texas sound. Country/Americana, no exclusion genre.<br>Features Willie Nelson, Miranda Lambert, Billy Strings. DUPLICATE CHECK: country shelf overlap with genre 3 must be verified against the cumulative list.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Middle_of_Nowhere_(Kacey_Musgraves_album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Kacey_Musgraves_discography" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">17</td><td data-label="アーティスト／アルバム"><div class="artist">Beck</div><div class="album">Ride Lonesome</div></td><td data-label="発売日"><span class="date">2026-09-18</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>15th studio album, first new material in 7 years. Mojo's No.1 album of 2026 in the B-Side year-end compilation, Rolling Stone No.17, Uncut No.13; Metacritic 83 (universal acclaim); Rolling Stone called it a sad, beautiful new high. Folk/country/alt-rock, no exclusion genre.<br>Wikipediaでは確認できない - no Wikipedia album page was returned in search; release date and year-end positions verified via B-Side Guys / Metacritic / Rolling Stone reporting instead. Sales scale is smaller than the S/A pop group.</div></td><td data-label="出典"><div class="sources"><a href="https://bsideguys.com/releases/beck-ride-lonesome/" target="_blank" rel="noopener">出典1</a> <a href="https://www.metacritic.com/music/ride-lonesome/beck/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">18</td><td data-label="アーティスト／アルバム"><div class="artist">Robyn</div><div class="album">Sexistential</div></td><td data-label="発売日"><span class="date">2026-03-27</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>9th studio album, first album in 8 years since Honey (2018). Rolling Stone 2026 year-end top 20; widely covered comeback by a generational pop icon. Pop/dance-pop.<br>Dance-pop leaning - later stages should confirm the chosen track is pop-led rather than club/electronica-led under the absolute exclusion wording.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Sexistential" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">19</td><td data-label="アーティスト／アルバム"><div class="artist">Miley Cyrus</div><div class="album">Bass Persuades</div></td><td data-label="発売日"><span class="date">2026-09-18</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>10th studio album, first promoted under the mononym Miley. Billboard 200 No.1 (chart dated Oct 3 2026, 61,000 units) - her first No.1 in more than a decade. Pop, described as dance-oriented in one source.<br>Unit count is low for a No.1 week; case rests on the comeback / name-change cultural moment. Check dance orientation at track stage.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Bass_Persuades" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/List_of_Billboard_200_number-one_albums_of_2026" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">20</td><td data-label="アーティスト／アルバム"><div class="artist">Billy Strings</div><div class="album">So Much for Goodbyes</div></td><td data-label="発売日"><span class="date">2026-08-28</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>5th studio album, bluegrass/Americana, produced with T Bone Burnett. Billboard 200 peak No.13; Rolling Stone 2026 year-end top 20. No exclusion genre.<br>Sales/chart scale is smaller; included as the leading bluegrass/Americana statement of 2026 for genre breadth in the YEARLY frame.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/So_Much_for_Goodbyes" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">21</td><td data-label="アーティスト／アルバム"><div class="artist">Death Cab for Cutie</div><div class="album">I Built You a Tower</div></td><td data-label="発売日"><span class="date">2026-06-05</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>11th studio album, first on an independent label (ANTI-) after 20 years on Atlantic. KXT staff picks called it one of their favourite front-to-back listens of 2026; B-Side Breakdown 81 from critics. Indie rock, no exclusion genre.<br>Weakest sales evidence in this list; included as a conditional candidate on critical / symbolic grounds only.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/I_Built_You_a_Tower" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">22</td><td data-label="アーティスト／アルバム"><div class="artist">Madonna</div><div class="album">Confessions II</div></td><td data-label="発売日"><span class="date">2026-07-03</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>15th studio album, first since 2019, sequel to Confessions on a Dance Floor (2005). Billboard 200 No.1 (134,000 units, her 10th No.1); Reuters reported critics calling it her best record in two decades; Rolling Stone 2026 year-end top 10; Grammy nominee for Best Dance/Electronic Album.<br>HIGH EXCLUSION RISK: dance-pop / electronic - Discogs genre is Electronic, Pop and it is Grammy-classed as Dance/Electronic. Included only as a conditional B so the parent/Hiro can judge it against the absolute trance/electronica exclusion; do not treat as cleared.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Confessions_II" target="_blank" rel="noopener">出典1</a> <a href="https://www.grammy.com/news/2027-grammys-nominations-best-dance-electronic-album-nominees/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">23</td><td data-label="アーティスト／アルバム"><div class="artist">Charli XCX</div><div class="album">Music, Fashion, Film</div></td><td data-label="発売日"><span class="date">2026-07-24</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>8th studio album, follow-up to the Brat phenomenon. UK No.1, US Billboard 200 No.3 debut; Rolling Stone 2026 year-end top 20; widespread critical acclaim. Pop with distorted guitars / raw sound per sources.<br>EXCLUSION CHECK REQUIRED: Charli XCX is associated with hyperpop/electronic production (A. G. Cook) - sources for this album stress distorted guitars and a raw, unfiltered sound, but the electronica exclusion must be judged at album/track level by the parent/Hiro.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/Music,_Fashion,_Film" target="_blank" rel="noopener">出典1</a></div></td></tr>
+<tr><td class="no-cell" data-label="No.">24</td><td data-label="アーティスト／アルバム"><div class="artist">Karol G</div><div class="album">No Me Arrepiento de Sentir Tanto</div></td><td data-label="発売日"><span class="date">2026-08-07</span></td><td data-label="適合と根拠"><div class="basis"><span class="badge badge-b">B</span><br>6th studio album by the Colombian global star. Rolling Stone 2026 year-end top 10; 14 tracks moving between Latin music, pop and contemporary R&amp;B per reviews; collaborations with Bruno Mars and others. Latin pop.<br>EXCLUSION CHECK REQUIRED: Karol G is a reggaeton icon and the album features Drake - reggaeton itself is not in the absolute-exclusion list, but any rap-led track must be avoided and the album-level genre call is for the parent/Hiro. Title translates as 'I Don't Regret Feeling So Much'.</div></td><td data-label="出典"><div class="sources"><a href="https://en.wikipedia.org/wiki/No_Me_Arrepiento_de_Sentir_Tanto" target="_blank" rel="noopener">出典1</a> <a href="https://www.universalmusic.ca/2026/08/07/karol-g-embraces-the-power-of-feeling-everything-on-her-newalbum-no-me-arrepiento-de-sentir-tanto/" target="_blank" rel="noopener">出典2</a></div></td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <div class="sec-head"><span class="sec-no">02</span><h2>選出ルールと注記</h2></div>
+  <div class="notes">
+
+<div class="note-card"><h3>ゲート停止と Hiro の決定（S 4枚で確定）</h3><p>YEARLY の規定は20枚だが、S検証を通過したのは<strong>4枚</strong>のみで、A 8枚・B 10枚を全部足しても規定数には届かない薄い年だった。ゲートで停止し、Hiro が<strong>「S 4枚で行こう」</strong>と決定。A／B の昇格による水増しは行わない。20枚規定に対する<strong>今回限りの例外</strong>として記録する（2025年 AAA の「S4枚のまま確定」と同じ、質を優先する判断）。</p></div>
+<div class="note-card"><h3>BTS『Arirang』の不適合</h3><p>商業規模では候補中最強格だが、ヒップホップ要素により<strong>絶対除外</strong>に抵触し、検証段で不適合となった。作品の弱さではなくルール抵触が理由である。YEARLY でも絶対除外は全面適用される（2026-11-14 の再定義で確認済み）。</p></div>
+<div class="note-card"><h3>重複除外</h3><p>Ella Langley『Dandelion』は候補段では S だったが、2026年ジャンル3「STADIUM COUNTRY &amp; SOUTHERN ROCK」で採用済みのため、他ジャンルとの重複として除外した。</p></div>
+<div class="note-card"><h3>Bruno Mars『The Romantic』の最弱メモ</h3><p>検証担当は本作を S 群の最弱とメモした（9曲・31:30で最短、Billboard 200 初週186,000 units は S 群最少、Metacritic 66）。ただし今回は S 枠を削る局面にはならず、10年ぶりのソロ作という話題性とリードシングルの全米1位をもって S 4枚の一角として確定した。</p></div>
+<div class="note-card"><h3>昇格しなかった A／B</h3><p>A は Phoebe Bridgers『Lost Weekend』、Tinashe『Popstar』、Zach Bryan『With Heaven on Top』、Paul McCartney『The Boys of Dungeon Lane』、RAYE『This Music May Contain Hope』、Gracie Abrams『Daughter from Hell』、Fontaines D.C.『Dopamine Chamber』、Ariana Grande『Petal』の8枚。B は Gorillaz『The Mountain』、Kacey Musgraves『Middle of Nowhere』、Beck『Ride Lonesome』、Robyn『Sexistential』、Miley Cyrus『Bass Persuades』、Billy Strings『So Much for Goodbyes』、Death Cab for Cutie『I Built You a Tower』、Madonna『Confessions II』、Charli XCX『Music, Fashion, Film』、Karol G『No Me Arrepiento de Sentir Tanto』の10枚。いずれも Hiro の決定により昇格自体を行わなかった。</p></div>
+<div class="note-card"><h3>YEARLY の定義</h3><p>その年に実際に売れた、あるいは世界的に大きな話題になった「その年の象徴」の20枚を、年末チャート・売上／ストリーミング実績・世界的ヒットシングル・主要メディアの年末リストを根拠に出典URL付きで選ぶ特別枠。ジャンル配分はなく、ポップの上限もない。絶対除外（ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ）と他ジャンルとの重複除外は全面適用。</p></div>
+
+  </div>
+</section>
+<section><div class="sec-head"><span class="sec-no">03</span><h2>最終選出アルバムTSV</h2></div><pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:14px;font-size:12.5px;line-height:1.6;overflow-x:auto">GENRE	ARTIST	ALBUM	YEAR
+YEARLY MASTERPIECES &amp; HITS	Harry Styles	Kiss All the Time. Disco, Occasionally.	2026
+YEARLY MASTERPIECES &amp; HITS	Olivia Rodrigo	You Seem Pretty Sad for a Girl So in Love	2026
+YEARLY MASTERPIECES &amp; HITS	Bruno Mars	The Romantic	2026
+YEARLY MASTERPIECES &amp; HITS	Noah Kahan	The Great Divide	2026</pre></section>
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：その年に売れた／話題になった象徴的アルバムを出典URL付きで選ぶ。絶対除外：ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ。他ジャンルで採用済みのアルバムは重複として除外する。今回は S 4枚で確定（Hiro の決定、今回限りの例外）。</p>
+</footer>
+</div>
+</body>
+</html>

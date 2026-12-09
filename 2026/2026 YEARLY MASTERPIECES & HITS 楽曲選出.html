@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>2026 YEARLY MASTERPIECES & HITS 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">2026</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">YEARLY MASTERPIECES &amp; HITS</span></h1>
+  <p class="lead">最終4枚から各1曲、計<strong>4曲</strong>を選出。<strong>全4曲が公式シングル</strong>（いずれもリードシングル）で、バラード例外は<strong>なし</strong>。YouTube再生回数は各曲の欄に記載（Kworb 等の第三者集計を含む）。Spotifyプレイリストは全4曲をアルバム収録版で作成済み。</p>
+</header>
+<section><h2>Harry Styles『Kiss All the Time. Disco, Occasionally.』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Aperture</h3><p style="margin:0;color:var(--muted);font-size:13px">Harry Styles『Kiss All the Time. Disco, Occasionally.』／ 5:11 ／ シングル：はい</p><p style="margin:8px 0 0">リードシングル（2026-01-23発売）。Billboard Hot 100で1位（Stylesにとって3曲目の全米1位）。ダンスポップのアップテンポ曲でバラードではない。収録確認: Wikipediaトラックリスト（1曲目、5:11）とDiscogs（A1）の2サイトでクロスチェック。YouTube再生回数: 公式MV約32,670,974回（Kworb集計）。Spotifyアルバム版の実測311,733ms（5:11）と一致。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Kiss_All_the_Time._Disco,_Occasionally" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/36693364-Harry-Styles-Kiss-All-The-Time-Disco-Occasionally" target="_blank" rel="noopener">出典2</a> <a href="https://www.youtube.com/watch?v=7sxVHYZ_PnA" target="_blank" rel="noopener">出典3</a> <a href="https://kworb.net/youtube/video/7sxVHYZ_PnA.html" target="_blank" rel="noopener">出典4</a></p></article></section>
+<section><h2>Olivia Rodrigo『You Seem Pretty Sad for a Girl So in Love』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Drop Dead</h3><p style="margin:0;color:var(--muted);font-size:13px">Olivia Rodrigo『You Seem Pretty Sad for a Girl So in Love』／ 3:44 ／ シングル：はい</p><p style="margin:8px 0 0">リードシングル（2026-04-17発売）。Billboard Hot 100で1位、5か国で1位（Rodrigoにとって4曲目の全米1位）。パワーポップ／ロック色のアップテンポ曲でバラードではない。収録確認: Wikipedia（アルバム1曲目・シングル一覧）とDiscogs（1曲目、3:44）の2サイトでクロスチェック。YouTube再生回数: 公式MV約82,820,955回（Kworb集計）。Spotifyアルバム版の実測224,998ms（≒3:45、丸め差1秒以内）。Spotify上の曲名表記は小文字「drop dead」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/You_Seem_Pretty_Sad_for_a_Girl_So_in_Love" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/4253262-Olivia-Rodrigo-You-Seem-Pretty-Sad-For-A-Girl-So-In-Love" target="_blank" rel="noopener">出典2</a> <a href="https://www.youtube.com/watch?v=78wrful9cVU" target="_blank" rel="noopener">出典3</a> <a href="https://kworb.net/youtube/video/78wrful9cVU.html" target="_blank" rel="noopener">出典4</a></p></article></section>
+<section><h2>Bruno Mars『The Romantic』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">I Just Might</h3><p style="margin:0;color:var(--muted);font-size:13px">Bruno Mars『The Romantic』／ 3:32 ／ シングル：はい</p><p style="margin:8px 0 0">リードシングル（2026-01-09発売）。Billboard Hot 100で初登場1位（Marsにとって初のNo.1デビュー、通算10曲目の1位）で、本作最大のヒット。ダンスフロア向けのアップテンポ曲でバラードではない。収録確認: Wikipedia（アルバム3曲目・シングル一覧）とAtlantic Records公式リリース（トラックリスト）の2サイトでクロスチェック。YouTube再生回数: 公式MV約190,567,771回（Kworb集計）。Spotifyアルバム版の実測212,973ms（≒3:33、1秒差）。第2シングル「Risk It All」はボレロ・バラードのため原則不採用とし、Hot 100最高位も4位のため本曲を採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Romantic_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://press.atlanticrecords.com/sites/g/files/g2000014001/files/2026-03/Bruno%20Mars%20-%20The%20Romantic%20Album%20-%202.27.26.pdf" target="_blank" rel="noopener">出典2</a> <a href="https://www.youtube.com/watch?v=mrV8kK5t0V8" target="_blank" rel="noopener">出典3</a> <a href="https://kworb.net/youtube/video/mrV8kK5t0V8.html" target="_blank" rel="noopener">出典4</a></p></article></section>
+<section><h2>Noah Kahan『The Great Divide』</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Great Divide</h3><p style="margin:0;color:var(--muted);font-size:13px">Noah Kahan『The Great Divide』／ 5:17 ／ シングル：はい</p><p style="margin:8px 0 0">リードシングル兼タイトル曲（2026-01-30発売）。Billboard Hot 100最高6位（本作のシングル中で最高位）、22週チャートイン、アイルランド1位。収録確認: Wikipedia（標準版6曲目、5:17）とDiscogsの2サイトでクロスチェック。YouTube再生回数: 公式MV約5.6M回（Top1Trend／YouTube Data API集計）。Spotifyアルバム版の実測317,961ms（≒5:18、1秒差）。静かな導入からフルバンドのクレッシェンドに達するアンセムで、バラードとは判定しなかった（境界線の判定を明示）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Great_Divide_(Noah_Kahan_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/4204443-Noah-Kahan-The-Great-Divide" target="_blank" rel="noopener">出典2</a> <a href="https://www.youtube.com/watch?v=SKs80r2Lp34" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><div class="sec-head"><span class="sec-no">FINAL</span><h2>最終選出TSV</h2></div><pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:14px;font-size:12.5px;line-height:1.6;overflow-x:auto">GENRE	ARTIST	ALBUM	TRACK
+YEARLY MASTERPIECES &amp; HITS	Harry Styles	Kiss All the Time. Disco, Occasionally.	Aperture
+YEARLY MASTERPIECES &amp; HITS	Olivia Rodrigo	You Seem Pretty Sad for a Girl So in Love	Drop Dead
+YEARLY MASTERPIECES &amp; HITS	Bruno Mars	The Romantic	I Just Might
+YEARLY MASTERPIECES &amp; HITS	Noah Kahan	The Great Divide	The Great Divide</pre></section>
+<footer style="margin-top:48px;color:var(--muted);font-size:13px">
+  <p>選出基準：各アルバム1曲、その年を象徴する最大のヒットシングルを選ぶ。2分以下の曲とバラードは原則不採用。収録曲は2サイト以上でクロスチェックし、Spotifyでは必ず選出アルバムの収録版を使用する。</p>
+</footer>
+</div>
+</body>
+</html>
