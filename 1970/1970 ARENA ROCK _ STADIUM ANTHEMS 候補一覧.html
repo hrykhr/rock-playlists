@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 ARENA ROCK / STADIUM ANTHEMS 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">ARENA ROCK / STADIUM ANTHEMS</span></h1>
+  <p class="lead">S候補29曲分で上限超過のゲート停止を経て、Hiroの判断で推薦案<strong>アルバム9枚＋曲のみ例外2曲＝20曲</strong>で確定。バラードは1曲（5%）で2割上限内。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>1970年選出の第3弾（マニュアル順2番）。アルバム単位の棚で、その年に売れた／歴史的に貴重なアルバムから各2曲、シングルヒットがアルバム未収録／アルバム不振の場合は曲のみ例外を最大3曲まで（アルバム枚数に数えない）。合計14〜20曲、同一アーティスト複数可、2分以下除外。人気指標は当時のチャート実績を第一証拠とする。</p>
+<p>バラード規定は2026-12-12に改訂された。70・80年代はバラード除外に無理があるため、アルバム棚はバラード可（ただし同一アルバム2曲ともバラードにはしない）、全体で2割を超えない選曲とする。今回は「Closer to Home (I'm Your Captain)」1曲のみで<strong>1/20曲＝5%</strong>、上限内だった。</p>
+<p>S検証の結果はアルバム13枚＋曲のみ例外3曲＝29曲分で上限20曲を超過し、ゲート停止。Hiroの判断で推薦案（アルバム9枚＋例外2曲＝<strong>20曲</strong>）で確定した。Grand Funk Railroad『Closer to Home』はHARD ROCK棚からの移管、James Gang『James Gang Rides Again』はHARD ROCK棚S落選からの救済である。</p></section>
+<section><h2>最終選出 — S確定（アルバム9枚＋曲のみ例外2曲）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Grand Funk Railroad『Closer to Home』(1970-06-15)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米6位・2×プラチナ、「I&#x27;m Your Captain」米22位</p><p style="margin:8px 0 0">HARD ROCK棚からARENA棚へ移管された1枚。スタジアム人気と合唱性でARENA本籍と判定した。選出曲は「Sin&#x27;s a Good Man&#x27;s Brother」「Closer to Home (I&#x27;m Your Captain)」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Closer_to_Home" target="_blank" rel="noopener">出典1</a> <a href="https://www.udiscovermusic.com/stories/grand-funk-closer-to-home-album/" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/master/93895-Grand-Funk-Railroad-Closer-To-Home" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Guess Who『American Woman』(1970)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米9位・Gold、表題曲／「No Sugar Tonight」米1位、「No Time」米5位</p><p style="margin:8px 0 0">スタジアム・リフの中核。発売月は1月／3月で出典が割れるが1970年であることは共通。選出曲は「American Woman」「No Time」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/American_Woman_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/119408-The-Guess-Who-American-Woman" target="_blank" rel="noopener">出典2</a> <a href="https://en.wikipedia.org/wiki/The_Guess_Who_discography" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Three Dog Night『Naturally』(1970-11-18)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米14位・Gold、「Joy to the World」米1位（1971年）、「Liar」米7位</p><p style="margin:8px 0 0">70年代最大級の合唱アンセム「Joy to the World」を含む。選出曲は「Joy to the World」「Liar」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Three_Dog_Night_discography" target="_blank" rel="noopener">出典1</a> <a href="https://elpee.jp/album/Naturally/Three%20Dog%20Night/" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/master/113345-Three-Dog-Night-Naturally" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Chicago『Chicago』通称II (1970-01-26)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米4位・英6位、「25 or 6 to 4」米4位、「Make Me Smile」米9位</p><p style="margin:8px 0 0">ジャズロック境界だが、ヒット曲のスタジアム性で採用。「Make Me Smile」は組曲からの切り出しでアルバム収録版を採用した。「Colour My World」はバラードのため不採用。選出曲は「25 or 6 to 4」「Make Me Smile」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Chicago_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/12299055-Chicago-Chicago-II" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Doors『Morrison Hotel』(1970-02-09)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米4位・プラチナ、シングルは米50位止まり</p><p style="margin:8px 0 0">ブルース回帰盤でHARD／ROOTY境界。「Roadhouse Blues」の定番度で救済した。選出曲は「Roadhouse Blues」「Peace Frog」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://americansongwriter.com/on-this-day-in-1970-the-doors-released-an-iconic-album-on-the-heels-of-several-career-threatening-legal-controversies/" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/3066359-The-Doors-Morrison-Hotel" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Gang『James Gang Rides Again』(1970年7月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米20位・Gold、「Funk #49」米59位</p><p style="margin:8px 0 0">HARD ROCK棚でS落選した1枚をARENA棚で救済。B面フォーク寄りの二面性はあるが、「Funk #49」の合唱性が本棚向き。選出曲は「Funk #49」「Woman」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/James_Gang_Rides_Again" target="_blank" rel="noopener">出典1</a> <a href="https://jazzrocksoul.com/artists/james-gang/" target="_blank" rel="noopener">出典2</a> <a href="https://www.udiscovermusic.com/stories/james-gang-james-gang-rides-again-album/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Santana『Abraxas』(1970-09-23)<span style="color:var(--accent);font-size:13px"> [S・最終選出（境界判定）]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米1位6週、「Black Magic Woman」米4位、「Oye Como Va」米13位</p><p style="margin:8px 0 0">ラテンロック支配的で境界事例。HARD ROCK棚では対象外としたが、他棚に本籍がなく、合唱・律動のスケールはARENA級のためHiroの確定で本棚に置いた。選出曲は「Black Magic Woman / Gypsy Queen」「Oye Como Va」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Abraxas_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.grammy.com/news/santana-abraxas-record/" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/6534046-Santana-Abraxas" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rare Earth『Ecology』(1970年6月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米15位・Gold、「(I Know) I&#x27;m Losing You」米7位、「Born to Wander」米17位</p><p style="margin:8px 0 0">ソウル×ロックの合唱性。選出曲は「Born to Wander」「(I Know) I&#x27;m Losing You」（長尺）。</p><p style="margin:6px 0 0;color:var(--ink-2)">Spotifyには『Ecology』単体アルバムが無く、ボックスセット『Fill Your Head: The Studio Albums 1969-1974』内にアルバム版録音が曲順そのままで収録されている。Hiroがアプリでボックスの存在を確認し、容器違いのアルバム版録音で進めることを確定した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ecology_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.psychedelicbabymag.com/2015/03/the-rare-earth-legacy.html" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Frijid Pink『Frijid Pink』(1970-01-25)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米11位、「House of the Rising Sun」米7位・英4位・独1位</p><p style="margin:8px 0 0">デトロイトの重いブギー。カバー依存が弱みだが実績で採用。選出曲は「House of the Rising Sun」「Cryin&#x27; Shame」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Frijid_Pink_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://elpee.jp/album/Frijid%20Pink/Frijid%20Pink/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Who「The Seeker」(single, 1970-03-20)<span style="color:var(--accent);font-size:13px"> [曲のみ例外・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：英19位・米44位、アルバム未収録の単独シングル</p><p style="margin:8px 0 0">例外条件（シングルヒットがアルバム未収録）に完全適合。ベンチマーク本人だが1970年スタジオ盤はない。シングル版（Original Single A-Side Mix）を採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Seeker_(The_Who_song)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Maximum_As_%26_Bs" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Blues Image「Ride Captain Ride」(single, 1970年春)<span style="color:var(--accent);font-size:13px"> [曲のみ例外・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米4位・Gold、アルバム『Open』は米147位と不振</p><p style="margin:8px 0 0">シングルヒット／アルバム不振の典型例。真の7インチ短縮版（約3:06）はSpotifyに無く、3:45のSingle/LP Versionで進めることをHiroが確定した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ride_Captain_Ride" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Open_(Blues_Image_album)" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>S判定 — 上限超過のため未採用（差し替え候補）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Guess Who『Share the Land』(1970-10-05)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米14位・Gold、「Share the Land」米10位／「Hand Me Down World」米17位</p><p style="margin:8px 0 0">同年2枚目でポップ寄りのため見送り。Guess Whoを2枚入れるなら昇格候補だった。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Share_the_Land" target="_blank" rel="noopener">出典1</a> <a href="https://ultimateclassicrock.com/guess-who-share-the-land/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Three Dog Night『It Ain&#x27;t Easy』(1970-03-31)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米8位・Gold、「Mama Told Me (Not to Come)」米1位／「Out in the Country」米15位</p><p style="margin:8px 0 0">同年2枚目のため『Naturally』を優先して見送り。「Out in the Country」はバラード。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/It_Ain%27t_Easy_(Three_Dog_Night_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/310861-Three-Dog-Night-It-Aint-Easy" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Sugarloaf『Sugarloaf』(1970年5月)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米24位、「Green-Eyed Lady」米3位</p><p style="margin:8px 0 0">1曲の知名度は高いが2曲目（「The Train Kept A-Rollin&#x27;」等）が弱く見送り。Santanaを外す場合の昇格筆頭だった。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Sugarloaf_(band)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/6719098-Sugarloaf-Sugarloaf" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Blood, Sweat &amp; Tears『3』(1970年6月)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米1位2週・Gold、「Hi-De-Ho」米14位／「Lucretia MacEvil」米29位</p><p style="margin:8px 0 0">商業実績は最強級だがジャズロック／カバー中心で、Chicagoとホーン系が重なるため見送り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Blood,_Sweat_&amp;_Tears_3" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Blood,_Sweat_%26_Tears_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Ides of March「Vehicle」(single)<span style="color:var(--accent);font-size:13px"> [例外候補・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米2位・Gold</p><p style="margin:8px 0 0">アルバムが米55位で「不振」と言い切れず例外適合が弱い。ホーン系の重複もあり見送り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Vehicle_(song)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/The_Ides_of_March_(band)" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>A候補 — 未採用</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Steppenwolf『Steppenwolf 7』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米19位・Gold、シングル米54位／60位</p><p style="margin:8px 0 0">アンセム不在でA止まり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Steppenwolf_7" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Humble Pie『Humble Pie』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：チャートインなし</p><p style="margin:8px 0 0">ベンチマーク本人だが1970年は過渡期でA止まり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Humble_Pie_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Alice Cooper『Easy Action』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：チャートインなし</p><p style="margin:8px 0 0">ベンチマーク本人だがサイケ／実験期で落選寄りA。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Easy_Action" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Canned Heat『Future Blues』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米59位、「Let&#x27;s Work Together」米26位・英2位</p><p style="margin:8px 0 0">ブルース支配的でA。曲のみ例外向きだった。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Future_Blues_(Canned_Heat_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Johnny Winter『Johnny Winter And』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米154位</p><p style="margin:8px 0 0">「Rock and Roll, Hoochie Koo」の曲力はS級だがアルバム実績が弱くA。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Johnny_Winter_And" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Status Quo『Ma Kelly&#x27;s Greasy Spoon』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：英チャートインなし、「In My Chair」はBRITISH棚で使用済み</p><p style="margin:8px 0 0">「Down the Dustpipe」（英12位）は長さ2:00表記で2分以下除外に抵触し見送り。A止まり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ma_Kelly%27s_Greasy_Spoon" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Savoy Brown『Looking In』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米39位・英50位</p><p style="margin:8px 0 0">英国ブルースロックでA止まり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Looking_In" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Bloodrock『Bloodrock 2』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米21位・Gold、「D.O.A.」米36位</p><p style="margin:8px 0 0">合唱性がなく落選寄りA。HARD ROCK棚落選を覆す材料なし。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Bloodrock_2" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>境界メモ</h2>
+<p>Santana『Abraxas』はラテンロック支配的で境界事例。HARD ROCK棚では対象外としたが、他棚に本籍がなく、合唱・律動のスケールはARENA級のため本棚に置いた。CCR『Cosmo's Factory』（米1位9週）『Pendulum』（米5位）はAMERICAN ROOTY ROCK本籍（『Cosmo's Factory』はARENA繰り上げも可能な境界）。CSNY『Déjà Vu』、Elton John『Tumbleweed Connection』、Neil Young『After the Gold Rush』はWEST COAST AOR &amp; SINGER-SONGWRITER、The Band『Stage Fright』とAllman Brothers『Idlewild South』はAMERICAN ROOTY、Jethro Tull『Benefit』とTraffic『John Barleycorn Must Die』はPROGRESSIVE ROCKへ振り分けた。</p>
+<p>Stooges『Fun House』とMC5『Back in the USA』はガレージ／プロトパンクでARENA不可（入れるならYEARS歴史枠）。Grand Funk『Live Album』、The Who『Live at Leeds』、The Rolling Stones『Get Yer Ya-Ya's Out!』はLIVE棚。Badfinger『No Dice』はBRITISH棚でA判定済み、「No Matter What」使用済みのため再選出不可。Rare Earth『Ecology』はSpotifyに単体アルバムが無く、ボックスセット『Fill Your Head: The Studio Albums 1969-1974』収録のアルバム版録音（容器違い）をHiro確認のうえ採用した。</p></section>
+
+</div>
+</body>
+</html>

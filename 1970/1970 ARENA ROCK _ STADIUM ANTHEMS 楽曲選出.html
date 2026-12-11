@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 ARENA ROCK / STADIUM ANTHEMS 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">ARENA ROCK / STADIUM ANTHEMS</span></h1>
+  <p class="lead">最終<strong>アルバム9枚＋曲のみ例外2曲＝20曲</strong>（バラード1曲＝5%）。チャート実績を第一証拠とし、YouTube再生回数は確認できたもののみ記載。</p>
+</header>
+
+<section><h2>選出曲一覧（20曲）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Grand Funk Railroad — 「Sin&#x27;s a Good Man&#x27;s Brother」<span style="color:var(--accent);font-size:13px"> [4:48]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Closer to Home』</p><p style="margin:8px 0 0">アルバム収録版（Remastered 2002）を採用。アルバムは米6位・2×プラチナ。HARD ROCK棚からARENA棚へ移管された1枚。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Closer_to_Home" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/93895-Grand-Funk-Railroad-Closer-To-Home" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Grand Funk Railroad — 「Closer to Home (I&#x27;m Your Captain)」<span style="color:var(--accent);font-size:13px"> [9:59]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Closer to Home』</p><p style="margin:8px 0 0">シングルカットされ米22位。バラード寄りのアンセムで、この棚唯一のバラード枠（1/20曲＝5%、2割上限内）。アルバム収録版（Remastered）を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Closer_to_Home" target="_blank" rel="noopener">出典1</a> <a href="https://www.udiscovermusic.com/stories/grand-funk-closer-to-home-album/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Guess Who — 「American Woman」<span style="color:var(--accent);font-size:13px"> [5:09]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『American Woman』</p><p style="margin:8px 0 0">表題曲、米1位。スタジアム・リフの中核。2024 Remaster版を採用。YouTube公式再生回数は約670万回（公式チャンネル検索表示の概数）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/American_Woman_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/The_Guess_Who_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Guess Who — 「No Time」<span style="color:var(--accent);font-size:13px"> [3:49]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『American Woman』</p><p style="margin:8px 0 0">米5位のヒットシングル。2024 Remaster版を採用。YouTube公式再生回数は約58万回（公式チャンネル検索表示の概数）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/American_Woman_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/119408-The-Guess-Who-American-Woman" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Three Dog Night — 「Joy to the World」<span style="color:var(--accent);font-size:13px"> [3:41]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Naturally』</p><p style="margin:8px 0 0">米1位（1971年）。70年代最大級の合唱アンセム。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Three_Dog_Night_discography" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/113345-Three-Dog-Night-Naturally" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Three Dog Night — 「Liar」<span style="color:var(--accent);font-size:13px"> [3:56]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Naturally』</p><p style="margin:8px 0 0">米7位。アルバム収録版を採用（原盤表記と数秒差あり）。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://elpee.jp/album/Naturally/Three%20Dog%20Night/" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/113345-Three-Dog-Night-Naturally" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Chicago — 「25 or 6 to 4」<span style="color:var(--accent);font-size:13px"> [4:50]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Chicago』</p><p style="margin:8px 0 0">米4位。ジャズロック境界だがスタジアム性で採用。アルバム収録版（2002 Remaster）を採用し、シングル版とは区別した。YouTube公式再生回数は約1,200万回（公式チャンネル検索表示の概数）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Chicago_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/12299055-Chicago-Chicago-II" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Chicago — 「Make Me Smile」<span style="color:var(--accent);font-size:13px"> [3:16]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Chicago』</p><p style="margin:8px 0 0">米9位。組曲「Ballet for a Girl in Buchannon」からの切り出しで、アルバム収録版（2002 Remaster）を採用。「Colour My World」はバラードのため不採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Chicago_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/12299055-Chicago-Chicago-II" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Doors — 「Roadhouse Blues」<span style="color:var(--accent);font-size:13px"> [4:04]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Morrison Hotel』</p><p style="margin:8px 0 0">ブルース回帰盤の代表曲。シングル実績はないが定番度で選出。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://americansongwriter.com/on-this-day-in-1970-the-doors-released-an-iconic-album-on-the-heels-of-several-career-threatening-legal-controversies/" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/3066359-The-Doors-Morrison-Hotel" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Doors — 「Peace Frog」<span style="color:var(--accent);font-size:13px"> [2:50]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Morrison Hotel』</p><p style="margin:8px 0 0">同アルバムから2曲目。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.discogs.com/release/3066359-The-Doors-Morrison-Hotel" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Gang — 「Funk #49」<span style="color:var(--accent);font-size:13px"> [4:06]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『James Gang Rides Again』</p><p style="margin:8px 0 0">米59位。HARD ROCK棚S落選からの救済で、合唱性がARENA向き。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/James_Gang_Rides_Again" target="_blank" rel="noopener">出典1</a> <a href="https://www.udiscovermusic.com/stories/james-gang-james-gang-rides-again-album/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Gang — 「Woman」<span style="color:var(--accent);font-size:13px"> [4:38]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『James Gang Rides Again』</p><p style="margin:8px 0 0">同アルバムから2曲目。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://jazzrocksoul.com/artists/james-gang/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/James_Gang_Rides_Again" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Santana — 「Black Magic Woman / Gypsy Queen」<span style="color:var(--accent);font-size:13px"> [5:20]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Abraxas』</p><p style="margin:8px 0 0">米4位。ラテンロック支配的で境界事例だが、他棚に本籍がなくスケールで本棚に置いた。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Abraxas_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.grammy.com/news/santana-abraxas-record/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Santana — 「Oye Como Va」<span style="color:var(--accent);font-size:13px"> [4:20]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Abraxas』</p><p style="margin:8px 0 0">米13位。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Abraxas_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/6534046-Santana-Abraxas" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rare Earth — 「Born to Wander」<span style="color:var(--accent);font-size:13px"> [3:20]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Ecology』</p><p style="margin:8px 0 0">米17位。Spotifyには『Ecology』単体が無く、ボックス『Fill Your Head』収録のアルバム版録音を採用（Hiro確認済み）。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ecology_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.psychedelicbabymag.com/2015/03/the-rare-earth-legacy.html" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rare Earth — 「(I Know) I&#x27;m Losing You」<span style="color:var(--accent);font-size:13px"> [10:56]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Ecology』</p><p style="margin:8px 0 0">シングル版は米7位。選出は長尺のアルバム版録音で、ボックス『Fill Your Head』収録版を採用（シングル短縮版とは別物）。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ecology_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.psychedelicbabymag.com/2015/03/the-rare-earth-legacy.html" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Frijid Pink — 「House of the Rising Sun」<span style="color:var(--accent);font-size:13px"> [4:44]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Frijid Pink』</p><p style="margin:8px 0 0">米7位・英4位・独1位のカバーヒット。アルバム収録版（Remastered）を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Frijid_Pink_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://elpee.jp/album/Frijid%20Pink/Frijid%20Pink/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Frijid Pink — 「Cryin&#x27; Shame」<span style="color:var(--accent);font-size:13px"> [3:31]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Frijid Pink』</p><p style="margin:8px 0 0">同アルバムから2曲目。アルバム収録版（Remastered）を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Frijid_Pink_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://elpee.jp/album/Frijid%20Pink/Frijid%20Pink/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Who — 「The Seeker」<span style="color:var(--accent);font-size:13px"> [3:12]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">曲のみ例外（シングル）</p><p style="margin:8px 0 0">曲のみ例外。英19位・米44位、アルバム未収録の単独シングルで例外条件に完全適合。Original Single A-Side Mixを採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Seeker_(The_Who_song)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Maximum_As_%26_Bs" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Blues Image — 「Ride Captain Ride」<span style="color:var(--accent);font-size:13px"> [3:46]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">曲のみ例外（シングル）</p><p style="margin:8px 0 0">曲のみ例外。米4位・Gold、アルバム『Open』は米147位と不振。真の7インチ短縮版（約3:06）はSpotifyに無く、Single/LP Version（3:45表記、実長3:46）で進めることをHiroが確定した。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ride_Captain_Ride" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Open_(Blues_Image_album)" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>選出ルールと注記</h2>
+<h3>アルバム単位ルール（1970年代）</h3>
+<p>その年に売れた／歴史的に貴重なアルバムから各2曲、シングルヒットがアルバム未収録／アルバム不振の場合は曲のみ例外を最大3曲まで。今回はアルバム9枚＋例外2曲＝20曲。Spotifyではアルバム曲は選出アルバムの収録版、例外曲はシングル版を正解とした。Rare Earth『Ecology』のみ単体アルバムがSpotifyに無く、ボックスセット『Fill Your Head: The Studio Albums 1969-1974』収録のアルバム版録音（容器違い）をHiro確認のうえ採用した。</p>
+<h3>バラード改訂（2026-12-12）</h3>
+<p>70・80年代はバラード除外に無理があるため、アルバム棚はバラード可（同一アルバム2曲ともバラードにはしない）、全体で2割を超えない選曲とする。今回は「Closer to Home (I'm Your Captain)」1曲のみで1/20曲＝5%、上限内。Chicago「Colour My World」はバラードのため不採用とした。</p>
+<h3>人気指標について</h3>
+<p>当時のチャート順位を第一証拠とし、YouTube公式動画の公開再生回数は確認できた3曲のみ概数を記載、他は未確認と明記して数字を推測で埋めていない。曲長はSpotify収録版の実長で、原盤／シングル版と数秒差のある曲がある。</p></section>
+<section><h2>最終TSV</h2><pre>GENRE	ARTIST	ALBUM	TRACK
+ARENA ROCK / STADIUM ANTHEMS	Grand Funk Railroad	Closer to Home	Sin&#x27;s a Good Man&#x27;s Brother
+ARENA ROCK / STADIUM ANTHEMS	Grand Funk Railroad	Closer to Home	Closer to Home (I&#x27;m Your Captain)
+ARENA ROCK / STADIUM ANTHEMS	The Guess Who	American Woman	American Woman
+ARENA ROCK / STADIUM ANTHEMS	The Guess Who	American Woman	No Time
+ARENA ROCK / STADIUM ANTHEMS	Three Dog Night	Naturally	Joy to the World
+ARENA ROCK / STADIUM ANTHEMS	Three Dog Night	Naturally	Liar
+ARENA ROCK / STADIUM ANTHEMS	Chicago	Chicago	25 or 6 to 4
+ARENA ROCK / STADIUM ANTHEMS	Chicago	Chicago	Make Me Smile
+ARENA ROCK / STADIUM ANTHEMS	The Doors	Morrison Hotel	Roadhouse Blues
+ARENA ROCK / STADIUM ANTHEMS	The Doors	Morrison Hotel	Peace Frog
+ARENA ROCK / STADIUM ANTHEMS	James Gang	James Gang Rides Again	Funk #49
+ARENA ROCK / STADIUM ANTHEMS	James Gang	James Gang Rides Again	Woman
+ARENA ROCK / STADIUM ANTHEMS	Santana	Abraxas	Black Magic Woman / Gypsy Queen
+ARENA ROCK / STADIUM ANTHEMS	Santana	Abraxas	Oye Como Va
+ARENA ROCK / STADIUM ANTHEMS	Rare Earth	Ecology	Born to Wander
+ARENA ROCK / STADIUM ANTHEMS	Rare Earth	Ecology	(I Know) I&#x27;m Losing You
+ARENA ROCK / STADIUM ANTHEMS	Frijid Pink	Frijid Pink	House of the Rising Sun
+ARENA ROCK / STADIUM ANTHEMS	Frijid Pink	Frijid Pink	Cryin&#x27; Shame
+ARENA ROCK / STADIUM ANTHEMS	The Who	The Seeker (single)	The Seeker
+ARENA ROCK / STADIUM ANTHEMS	Blues Image	Ride Captain Ride (single)	Ride Captain Ride</pre></section>
+
+</div>
+</body>
+</html>
