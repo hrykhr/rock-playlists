@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 HARD ROCK / BLUES ROCK 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">HARD ROCK / BLUES ROCK</span></h1>
+  <p class="lead">最終<strong>アルバム9枚・20曲</strong>（曲のみ例外2曲を含む）。バラード原則除外、境界判定3曲は理由を明記。</p>
+</header>
+
+<section><h2>選出曲一覧（20曲）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Led Zeppelin — 「Immigrant Song」<span style="color:var(--accent);font-size:13px"> [2:26]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Led Zeppelin III』</p><p style="margin:8px 0 0">冒頭の代表曲、後世の定番度は本作随一。YouTube公式オーディオの再生回数は未確認（第三者集計Kworbで29,629,482回、第三者の数字）。収録確認：Simple Wikipedia／Discogs。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=P3Y8OWkiUts" target="_blank" rel="noopener">出典1</a> <a href="https://simple.wikipedia.org/wiki/Led_Zeppelin_III" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/master/4199-Led-Zeppelin-Led-Zeppelin-III" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Led Zeppelin — 「Since I&#x27;ve Been Loving You」<span style="color:var(--accent);font-size:13px"> [7:25]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Led Zeppelin III』</p><p style="margin:8px 0 0">スロー・ブルースの代表作。バラード判定：非バラード（境界例）。12小節ブルース形式で後半はギターソロと絶叫へ盛り上がる熱演型であり、静かに歌い上げるバラードとは性格が異なる。YouTube公式オーディオの再生回数は未確認（第三者集計Kworbで8,578,488回、第三者の数字）。「Tangerine」「That&#x27;s the Way」はバラード／フォーク寄りで原則除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=vcIem-L398w" target="_blank" rel="noopener">出典1</a> <a href="https://simple.wikipedia.org/wiki/Led_Zeppelin_III" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/master/4199-Led-Zeppelin-Led-Zeppelin-III" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Deep Purple — 「Speed King」<span style="color:var(--accent);font-size:13px"> [5:54]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Deep Purple in Rock』</p><p style="margin:8px 0 0">Mk II体制の幕開けを告げる疾走ハードロック、本作の顔。米国盤はイントロ約1分半カット版があるため、Spotifyではイントロ付きアルバム版（5:55）を確認して採用。YouTube再生回数は未確認。収録確認：Codexery／Discogs。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=J5BSkvnIbHw" target="_blank" rel="noopener">出典1</a> <a href="https://codexery.com/harvest-records-albums/e/harvest-records-albums/deep-purple-in-rock/" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/4432434-Deep-Purple-Deep-Purple-In-Rock" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Deep Purple — 「Child in Time」<span style="color:var(--accent);font-size:13px"> [10:20]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Deep Purple in Rock』</p><p style="margin:8px 0 0">本作最大の代表曲。バラード判定：非バラード（境界例）。静かな導入部は「溜め」で、中盤以降は絶叫と高速インストゥルメンタル・バトルへ転じる大作ハードロック。公式ライヴ映像（1970）の再生回数は第三者集計Kworbで214,523,089回（第三者の数字）、スタジオ版単体の数字は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://codexery.com/harvest-records-albums/e/harvest-records-albums/deep-purple-in-rock/" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/4432434-Deep-Purple-Deep-Purple-In-Rock" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Black Sabbath — 「Black Sabbath」<span style="color:var(--accent);font-size:13px"> [6:20]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Black Sabbath』</p><p style="margin:8px 0 0">タイトル曲、ヘヴィメタル誕生を象徴。スローだがドゥームな重圧型でバラードではない。YouTube公式Topicの再生回数は未確認。収録確認：Codexery／Discogs（英国オリジナル盤で判定）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=bkD_0G8zQGI" target="_blank" rel="noopener">出典1</a> <a href="https://codexery.com/sanctuary-records-albums/e/sanctuary-records-albums/black-sabbath-album/" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/4014443-Black-Sabbath-Black-Sabbath" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Black Sabbath — 「N.I.B.」<span style="color:var(--accent);font-size:13px"> [6:08]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Black Sabbath』</p><p style="margin:8px 0 0">ベースイントロで知られるファンの大定番。公式チャンネル掲載で3.3M回表示を確認（古いクロール時点の概数、正確な現在値は未確認）。「The Wizard」は次点、「Sleeping Village」はバラード寄りで除外方向。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://codexery.com/sanctuary-records-albums/e/sanctuary-records-albums/black-sabbath-album/" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/4014443-Black-Sabbath-Black-Sabbath" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Black Sabbath — 「Paranoid」<span style="color:var(--accent);font-size:13px"> [2:48]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Paranoid』</p><p style="margin:8px 0 0">タイトル曲、UK4位のバンド唯一のUK Top20ヒット。YouTube公式動画は約400M views（概数）。第三者集計では407,276,909回（2026-11-08更新、第三者の数字）。収録確認：Simple Wikipedia／Discogs。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=0qanF-91aJo" target="_blank" rel="noopener">出典1</a> <a href="https://simple.wikipedia.org/wiki/Paranoid_(album)" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/376679-Black-Sabbath-Paranoid" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Black Sabbath — 「Iron Man」<span style="color:var(--accent);font-size:13px"> [5:56]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Paranoid』</p><p style="margin:8px 0 0">「War Pigs」との比較で人気証拠により選出。第三者集計Kworb（Spotify累計、2026/12/09更新、第三者の数字）でIron Man 784,330,242回＞War Pigs 546,205,795回。YouTube公式再生回数は未確認。「Planet Caravan」はバラード的楽曲のため原則除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://simple.wikipedia.org/wiki/Paranoid_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/376679-Black-Sabbath-Paranoid" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Uriah Heep — 「Gypsy」<span style="color:var(--accent);font-size:13px"> [6:37]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『...Very &#x27;Eavy ...Very &#x27;Umble』</p><p style="margin:8px 0 0">デビューシングル／冒頭曲。AllMusicが本作の「finest achievement」と評するライヴ定番。英国オリジナル盤で判定（米国盤のみの「Bird of Prey」は対象外）。YouTube公式オーディオの再生回数は未確認。収録確認：Wikipedia／Heepfiles。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=tCxwx0J-_14" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/...Very_%27Eavy_...Very_%27Umble" target="_blank" rel="noopener">出典2</a> <a href="https://heepfiles.net/search2/vevu.htm" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Uriah Heep — 「Dreammare」<span style="color:var(--accent);font-size:13px"> [4:39]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『...Very &#x27;Eavy ...Very &#x27;Umble』</p><p style="margin:8px 0 0">「Walking in Your Shadow」との比較で選出。AllMusicが「Gypsy」と並んで特筆し、第三者集計Kworb（Spotify、2026/08/30更新、第三者の数字）でもDreammare 491,856回＞Walking in Your Shadow 407,621回。YouTube公式再生回数は未確認。「Come Away Melinda」はカバーだがバラードのため原則除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/...Very_%27Eavy_...Very_%27Umble" target="_blank" rel="noopener">出典1</a> <a href="https://heepfiles.net/search2/vevu.htm" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Free — 「All Right Now」<span style="color:var(--accent);font-size:13px"> [5:32]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Fire and Water』</p><p style="margin:8px 0 0">UK2位／US4位のシグネチャー・ヒット。アルバム版5:32を採用（シングル版は約4:14）。YouTube公式ライヴ動画は約18M〜19M views（概数）。収録確認：Wikipedia／Discogs。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/embed/vqdCZ0yHNa4" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Fire_and_Water_(Free_album)" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/3983791-Free-Fire-And-Water" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Free — 「Fire and Water」<span style="color:var(--accent);font-size:13px"> [3:57]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Fire and Water』</p><p style="margin:8px 0 0">「Mr. Big」との比較で選出。タイトル曲であり、第三者集計Kworb（Spotify累計、2026/11/21更新、第三者の数字）でFire And Water 12,470,152回＞Mr. Big 8,117,494回。YouTube公式再生回数は未確認。「Don&#x27;t Say You Love Me」「Heavy Load」はバラード寄りで原則除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Fire_and_Water_(Free_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/3983791-Free-Fire-And-Water" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Ten Years After — 「Love Like a Man」<span style="color:var(--accent);font-size:13px"> [7:29]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Cricklewood Green』</p><p style="margin:8px 0 0">唯一のUKヒット・シングル（UK10位）。AllMusicが「50,000 Miles」と並ぶジャム系クラシックと評する。YouTube公式オーディオの再生回数は未確認。収録確認：Wikipedia／Discogs。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=1zKYxThBi5Y" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Cricklewood_Green" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/1082774-Ten-Years-After-Cricklewood-Green" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Ten Years After — 「50,000 Miles Beneath My Brain」<span style="color:var(--accent);font-size:13px"> [7:37]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Cricklewood Green』</p><p style="margin:8px 0 0">「Working on the Road」との比較で選出。AllMusicの評価とファン／評論の定番度が上回る。長尺ジャムでバラードには当たらない。YouTube公式オーディオの再生回数は未確認。「Circles」「As the Sun Still Burns Away」はバラード寄り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=FJh6VlwT5vE" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Cricklewood_Green" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/release/1082774-Ten-Years-After-Cricklewood-Green" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Mountain — 「Mississippi Queen」<span style="color:var(--accent);font-size:13px"> [2:31]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Climbing!』</p><p style="margin:8px 0 0">バンド最大の代表曲、Billboard Hot 100最高21位。YouTube公式MVの再生回数は未確認。収録確認：Wikipedia／Apple Music。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=qEnF6EB-yMs" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Climbing!" target="_blank" rel="noopener">出典2</a> <a href="https://music.apple.com/us/album/climbing/157308020" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Mountain — 「Never in My Life」<span style="color:var(--accent);font-size:13px"> [3:52]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Climbing!』</p><p style="margin:8px 0 0">「Mississippi Queen」と並ぶFMラジオ定番として挙げられるアルバム第2の代表曲。YouTube公式音源は特定できず再生回数未確認。「Theme for an Imaginary Western」はゆったりした叙情的な曲調でバラード原則除外に抵触すると判定し除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Climbing!" target="_blank" rel="noopener">出典1</a> <a href="https://music.apple.com/us/album/climbing/157308020" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Derek and the Dominos — 「Layla」<span style="color:var(--accent);font-size:13px"> [7:10]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Layla and Other Assorted Love Songs』</p><p style="margin:8px 0 0">バラード判定：非バラードとして選出（境界例）。前半はClapton／Allmanのギターリフと切迫したヴォーカルによるハードなブルースロックで曲の顔はこの前半部。後半のピアノ・コーダはバラード的だが、曲全体は対照的な二部構成でありバラード曲とは判定しない。YouTube再生回数は未確認。収録確認：Wikipedia／Discogs。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/embed/TngViNw2pOo" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Layla_and_Other_Assorted_Love_Songs" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/master/76678-Derek-And-The-Dominos-Layla-And-Other-Assorted-Love-Songs" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Derek and the Dominos — 「Why Does Love Got to Be So Sad?」<span style="color:var(--accent);font-size:13px"> [4:50]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Layla and Other Assorted Love Songs』</p><p style="margin:8px 0 0">「Anyday」との比較で選出。疾走感のあるアップテンポ曲で、バラード比率の高い本作の中で最も明確にロック側へ振れる定番曲。YouTube公式オーディオの再生回数は未確認。「Bell Bottom Blues」は当時の評でもballadと呼ばれておりバラードとして除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=wFeYVTPv0t8" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Layla_and_Other_Assorted_Love_Songs" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/master/76678-Derek-And-The-Dominos-Layla-And-Other-Assorted-Love-Songs" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Deep Purple — 「Black Night」<span style="color:var(--accent);font-size:13px"> [3:28]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Black Night (single)』</p><p style="margin:8px 0 0">曲のみ例外。1970年6月5日シングル、UK2位（NME／Melody Makerでは1位）。『Deep Purple in Rock』原盤未収録のため例外条件に完全一致。SpotifyではOriginal Single Versionを採用。YouTube公式オーディオの再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Black_Night" target="_blank" rel="noopener">出典1</a> <a href="https://www.officialcharts.com/songs/deep-purple-black-night-0/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Fleetwood Mac — 「The Green Manalishi (With the Two Prong Crown)」<span style="color:var(--accent);font-size:13px"> [4:36]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『The Green Manalishi (single)』</p><p style="margin:8px 0 0">曲のみ例外。1970年5月15日UKシングル、UK10位。当時アルバム未収録、Peter Green在籍時最後のスタジオ録音。YouTube公式オーディオの再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.youtube.com/watch?v=EKRfCkx8KCM" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/The_Green_Manalishi_(With_the_Two_Prong_Crown)" target="_blank" rel="noopener">出典2</a> <a href="https://www.officialcharts.com/songs/fleetwood-mac-the-green-manalishi-with-the-two-prong-crown/" target="_blank" rel="noopener">出典3</a></p></article></section>
+<section><h2>選出ルールと注記</h2>
+<h3>新ルール（1970年代）</h3>
+<p>アルバム単位選出（各2曲）＋曲のみ例外最大3曲、合計14〜20曲。今回はアルバム9枚×2曲＋例外2曲＝20曲。楽曲選出に当時のシングル発売の有無は用いず、後世の定番度で選んだ。アルバム収録曲としてのカバー曲は選出可。Spotifyでは選出アルバムの収録版を使用し、例外2曲はシングル版が正解。</p>
+<h3>バラード境界判定</h3>
+<p>「Since I've Been Loving You」（スロー・ブルースの熱演型）、「Child in Time」（静かな導入部は「溜め」）、「Layla」（前半のハードなブルースロックが曲の顔）は非バラードと判定して選出。一方「Bell Bottom Blues」「Theme for an Imaginary Western」「Planet Caravan」等はバラードとして除外した。</p>
+<h3>人気指標について</h3>
+<p>YouTube公式動画の公開再生回数を優先し、確認できなかったものは「未確認」と明記した。Kworb等の数字は第三者集計であり、公式の数字ではない。曲長は原盤表記と配信／リマスター表記で数秒差のある曲がある。</p></section>
+<section><h2>最終TSV</h2><pre>GENRE	ARTIST	ALBUM	TRACK
+HARD ROCK / BLUES ROCK	Led Zeppelin	Led Zeppelin III	Immigrant Song
+HARD ROCK / BLUES ROCK	Led Zeppelin	Led Zeppelin III	Since I&#x27;ve Been Loving You
+HARD ROCK / BLUES ROCK	Deep Purple	Deep Purple in Rock	Speed King
+HARD ROCK / BLUES ROCK	Deep Purple	Deep Purple in Rock	Child in Time
+HARD ROCK / BLUES ROCK	Black Sabbath	Black Sabbath	Black Sabbath
+HARD ROCK / BLUES ROCK	Black Sabbath	Black Sabbath	N.I.B.
+HARD ROCK / BLUES ROCK	Black Sabbath	Paranoid	Paranoid
+HARD ROCK / BLUES ROCK	Black Sabbath	Paranoid	Iron Man
+HARD ROCK / BLUES ROCK	Uriah Heep	...Very &#x27;Eavy ...Very &#x27;Umble	Gypsy
+HARD ROCK / BLUES ROCK	Uriah Heep	...Very &#x27;Eavy ...Very &#x27;Umble	Dreammare
+HARD ROCK / BLUES ROCK	Free	Fire and Water	All Right Now
+HARD ROCK / BLUES ROCK	Free	Fire and Water	Fire and Water
+HARD ROCK / BLUES ROCK	Ten Years After	Cricklewood Green	Love Like a Man
+HARD ROCK / BLUES ROCK	Ten Years After	Cricklewood Green	50,000 Miles Beneath My Brain
+HARD ROCK / BLUES ROCK	Mountain	Climbing!	Mississippi Queen
+HARD ROCK / BLUES ROCK	Mountain	Climbing!	Never in My Life
+HARD ROCK / BLUES ROCK	Derek and the Dominos	Layla and Other Assorted Love Songs	Layla
+HARD ROCK / BLUES ROCK	Derek and the Dominos	Layla and Other Assorted Love Songs	Why Does Love Got to Be So Sad?
+HARD ROCK / BLUES ROCK	Deep Purple	Black Night (single)	Black Night
+HARD ROCK / BLUES ROCK	Fleetwood Mac	The Green Manalishi (single)	The Green Manalishi (With the Two Prong Crown)</pre></section>
+
+</div>
+</body>
+</html>
