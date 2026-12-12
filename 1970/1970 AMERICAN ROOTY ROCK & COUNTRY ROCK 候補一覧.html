@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 AMERICAN ROOTY ROCK &amp; COUNTRY ROCK 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">AMERICAN ROOTY ROCK &amp; COUNTRY ROCK</span></h1>
+  <p class="lead">S候補34曲分で上限超過のゲート停止を経て、Hiroの判断で推薦案<strong>アルバム7枚＋シングル6曲＝20曲</strong>で確定。バラードは3曲（15%）で2割上限内。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>1970年選出の第4弾（マニュアル順4番）。この棚はシングル中心で、売れた／歴史的に貴重なアルバムからは2曲、シングルは1曲。合計14〜20曲、同一アーティスト複数可、2分以下除外。人気指標は当時のチャート実績を第一証拠とする。</p>
+<p>バラード規定は2026-12-12に改訂された。シングル中心棚はチャート実績があればバラード可、カントリーはバラード可。ただし全体で2割を超えない選曲とする。今回は「Mr. Bojangles」「Sunday Morning Coming Down」「Joanne」の3曲で<strong>3/20曲＝15%</strong>、上限内だった。</p>
+<p>S検証の結果はアルバム13枚（各2曲＝26曲）＋シングル8曲＝34曲分で上限20曲を大きく超過し、ゲート停止。Hiroの判断で推薦案（アルバム7枚×2曲＋シングル6曲＝<strong>20曲</strong>）で確定した。</p></section>
+<section><h2>最終選出 — S確定（アルバム7枚＋シングル6曲）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Creedence Clearwater Revival『Cosmo&#x27;s Factory』(1970年7月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 1位9週、収録シングル6曲すべてトップ5</p><p style="margin:8px 0 0">CCRの本籍はこの棚（ARENA棚では境界ケースとして保留されていた）。「Travelin&#x27; Band」「Lookin&#x27; Out My Back Door」はともにHot 100 2位。「Up Around the Bend」（4位）「Who&#x27;ll Stop the Rain」（2位）も同格で入替候補だった。選出曲はこの2曲。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Cosmo%27s_Factory" target="_blank" rel="noopener">出典1</a> <a href="https://mediakits.concord.com/p/cosmos-factory-50th-anniversary/cosmos-factory-press-release.html" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Band『Stage Fright』(1970年8月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 5位</p><p style="margin:8px 0 0">ルーツロックの中核。選出曲は「The Shape I&#x27;m In」「Stage Fright」。SpotifyではExpanded Edition収録のRemastered 2000版を採用した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Stage_Fright_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Allman Brothers Band『Idlewild South』(1970年9月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 38位、「Revival」Hot 100 92位</p><p style="margin:8px 0 0">サザンロックのベンチマーク。選出曲は「Midnight Rider」「Revival」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://allmanbrothersband.com/discography/idlewild-south/" target="_blank" rel="noopener">出典1</a> <a href="https://www.classicrockhistory.com/complete-list-of-allman-brothers-band-albums-and-songs/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Grateful Dead『Workingman&#x27;s Dead』(1970年6月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 27位、「Uncle John&#x27;s Band」Hot 100 69位</p><p style="margin:8px 0 0">カントリー／フォークへの転換点となった1枚。選出曲は「Uncle John&#x27;s Band」「Casey Jones」（2013 Remaster版）。</p><p style="margin:8px 0 0;font-size:13px"><a href="http://en.wikipedia.org/wiki/Workingman%27s_Dead" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Grateful Dead『American Beauty』(1970年11月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 30位、「Truckin&#x27;」Hot 100 64位（1971年）</p><p style="margin:8px 0 0">同年2枚目も歴史的転換点のため、同一アーティスト複数可のルールで両方採用した。選出曲は「Truckin&#x27;」「Friend of the Devil」（2013 Remaster版）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/American_Beauty_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Leon Russell『Leon Russell』(1970年3月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 60位</p><p style="margin:8px 0 0">ベンチマーク本人。「A Song for You」はバラードでSSW寄りのため避け、選出曲は「Delta Lady」「Dixie Lullaby」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Leon_Russell_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Delaney &amp; Bonnie『To Bonnie from Delaney』(1970年9月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 58位、「Soul Shake」Hot 100 43位</p><p style="margin:8px 0 0">選出曲は「Soul Shake」「Living on the Open Road」。SpotifyではMono版容器の収録版を採用した。ライヴ盤『On Tour with Eric Clapton』はLIVE棚候補として温存。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/To_Bonnie_from_Delaney" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/On_Tour_with_Eric_Clapton" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Nitty Gritty Dirt Band「Mr. Bojangles」(single, 1970年9月)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出（バラード）]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 9位（ピーク1971年2月）</p><p style="margin:8px 0 0">物語バラード。チャート実績があるためバラード可。アルバム『Uncle Charlie &amp; His Dog Teddy』収録のオリジナル録音（Remastered）を採用した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Mr._Bojangles_(song)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Uncle_Charlie_%26_His_Dog_Teddy" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jerry Reed「Amos Moses」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 8位、Country 16位</p><p style="margin:8px 0 0">スワンプ／カントリーロックの代表的ヒット。オリジナル録音を採用した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Amos_Moses" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Lynn Anderson「Rose Garden」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Country 1位5週、Hot 100 3位</p><p style="margin:8px 0 0">カントリー本流からのクロスオーバー大ヒット。Spotifyのシングル容器は再録音版のため、オリジナル録音（アルバム『Rose Garden』収録版）を採用した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Rose_Garden_(song)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Johnny Cash「Sunday Morning Coming Down」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出（バラード）]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Country 1位、Hot 100 46位</p><p style="margin:8px 0 0">Kris Kristofferson作。ヒット版はライヴ録音由来で、アルバム『The Johnny Cash Show』収録の1970年7月Ryman Auditoriumライヴ版を採用した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Sunday_Mornin%27_Comin%27_Down" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Michael Nesmith「Joanne」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出（バラード寄り）]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 21位</p><p style="margin:8px 0 0">アルバム『Magnetic South』はS級だが2曲でなくシングル1曲に圧縮した。The First National Band名義のオリジナル録音を採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Joanne_(Michael_Nesmith_song)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Magnetic_South_(album)" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Kenny Rogers &amp; The First Edition「Something&#x27;s Burning」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 11位、UK 8位</p><p style="margin:8px 0 0">オリジナル録音（アルバム『Something&#x27;s Burning』収録版）を採用した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Something%27s_Burning_(song)" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>S判定 — 上限超過のため未採用（差し替え候補）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Creedence Clearwater Revival『Pendulum』(1970年12月)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 5位、「Have You Ever Seen the Rain」／「Hey Tonight」Hot 100 8位</p><p style="margin:8px 0 0">同年CCR2枚目。『Cosmo&#x27;s Factory』を優先した。Deadは2枚・CCRは1枚という非対称は判断点で、Hiroの確定で推薦案のままとなった。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Pendulum_(Creedence_Clearwater_Revival_album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Have_You_Ever_Seen_the_Rain%3F" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Kris Kristofferson『Kristofferson』(1970年)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：当時は商業的失敗、代表曲はCash／Sammi Smith版でヒット</p><p style="margin:8px 0 0">歴史的価値はS級だが、代表曲が選出曲と重複するため作家版よりヒット版を優先した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Kristofferson_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Sammi Smith「Help Me Make It Through the Night」(single)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Country 1位、Hot 100 8位</p><p style="margin:8px 0 0">バラード枠とカントリー本流枠の両方を消費するため、Rose Garden／Cashを優先して見送り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Help_Me_Make_It_Through_the_Night" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Dolly Parton「Mule Skinner Blues」(single)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Country 3位</p><p style="margin:8px 0 0">ルーツ回帰で貴重だがカントリー本流枠の上限で次点。第一入替候補だった。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Mule_Skinner_Blues" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elvis Presley「Kentucky Rain」(single)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 16位</p><p style="margin:8px 0 0">YEARS &amp; HITSでも使えるため温存判断とした。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Kentucky_Rain" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Tony Joe White『Tony Joe』(1970年)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 63位、米国チャートは未確認</p><p style="margin:8px 0 0">スワンプ適合は最上位だが1970年当時の商業実績が薄く見送り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Tony_Joe" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Linda Ronstadt『Silk Purse』／「Long, Long Time」<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：「Long, Long Time」Hot 100 25位</p><p style="margin:8px 0 0">純カントリー／SSW寄り＋バラードのため見送り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Long_Long_Time" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Sir Douglas Quintet『Together After Five』(1970年)<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：チャート実績は未確認</p><p style="margin:8px 0 0">Tex-Mex適合はS級だがチャート裏付けが薄く見送り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/List_of_country_rock_albums" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>A候補・除外 — 未採用</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Byrds『(Untitled)』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 40位、UK 11位</p><p style="margin:8px 0 0">Live＋Studio2枚組でJam色が強くA止まり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/(Untitled)_(The_Byrds_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Flying Burrito Brothers『Burrito Deluxe』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：チャート入りなし</p><p style="margin:8px 0 0">Country Rock純度はS級、Gram Parsons最後、「Wild Horses」初出だが実績でA。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Burrito_Deluxe" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Poco『Poco』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 58位</p><p style="margin:8px 0 0">大ヒットなしでA止まり。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Poco_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Eric Clapton『Eric Clapton』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 13位、「After Midnight」18位</p><p style="margin:8px 0 0">Delaney &amp; Bonnie一派が母体だがHARD ROCK棚境界。Claptonは既にLaylaで選出済み。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Eric_Clapton_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Canned Heat『Future Blues』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 59位、「Let&#x27;s Work Together」Hot 100 26位・UK 2位</p><p style="margin:8px 0 0">ブルース棚寄りでA。ARENA調査でも候補だった。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Future_Blues_(Canned_Heat_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Loretta Lynn「Coal Miner&#x27;s Daughter」(single)<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Country 1位</p><p style="margin:8px 0 0">歴史的重要性は最高級だが純ナッシュビルのため、カントリー本流枠を広げる場合の第一候補としてA。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Coal_Miner%27s_Daughter_(song)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Charley Pride「Is Anybody Goin&#x27; to San Antone」／Conway Twitty「Hello Darlin&#x27;」／Glen Campbell「It&#x27;s Only Make Believe」<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：いずれもCountry 1位級／Hot 100 10位</p><p style="margin:8px 0 0">カントリー本流／countrypolitanの補欠。Hello Darlin&#x27;とIt&#x27;s Only Make Believeはバラード。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/List_of_country_rock_albums" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Ringo Starr『Beaucoups of Blues』<span style="color:var(--accent);font-size:13px"> [A・対象外]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 65位、Country Albums 35位</p><p style="margin:8px 0 0">純カントリー盤だが、ソロBeatlesはSSW／YEARSで拾う方針のためこの棚には入れない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Beaucoups_of_Blues" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Merle Haggard「The Fightin&#x27; Side of Me」(single)<span style="color:var(--accent);font-size:13px"> [除外]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Country 1位</p><p style="margin:8px 0 0">ベトナム期の保守的愛国・反反戦メッセージが強く、Hiroの好み（政治的メッセージの強い曲は好まない）と衝突するため原則除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Fightin%27_Side_of_Me" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>境界メモ</h2>
+<p>CSNY『Déjà Vu』（Billboard 200 1位）はマニュアルではこの棚のベンチマークだが、WEST COAST AOR &amp; SINGER-SONGWRITER棚（5番）に回す判断とした。「Ohio」は政治的メッセージが強く、Hiroの好みからも慎重に扱う。Bob Dylan『New Morning』、Van Morrison『Moondance』、Neil Young『After the Gold Rush』、Elton John『Tumbleweed Connection』、ソロBeatles（Ringo Starrの純カントリー盤『Beaucoups of Blues』含む）もSSW／YEARS側に回した。</p>
+<p>カントリー本流は「Rose Garden」とJohnny Cashの2曲に絞り、棚がカントリー・チャート集にならないようにした（「Joanne」「Amos Moses」はCountry Rock側）。YEARS &amp; HITSとの取り合いでは、Rose Garden、Amos Moses、Mr. Bojangles、Something's Burningをこの棚で確保し（YEARSでは使用不可）、Kentucky Rain、Everything Is Beautiful、It's Only Make Believe、The Wonder of YouはYEARS側へ温存した。Norman Greenbaum「Spirit in the Sky」は1969年12月初発売で年外。</p></section>
+
+</div>
+</body>
+</html>
