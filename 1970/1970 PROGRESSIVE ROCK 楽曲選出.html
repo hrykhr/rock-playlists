@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 PROGRESSIVE ROCK 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">PROGRESSIVE ROCK</span></h1>
+  <p class="lead">最終<strong>アルバム10枚×2曲＝20曲</strong>（バラード4曲＝20%）。有名どころ優先、20分超の曲は入れていない。チャート実績を第一証拠とし、YouTube再生回数は全曲未確認と明記。</p>
+</header>
+<section><h2>選出曲一覧（20曲）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Pink Floyd — 「Summer '68」<span style="color:var(--accent);font-size:13px"> [5:28]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Atom Heart Mother』</p><p style="margin:8px 0 0">アルバムはUK 1位・US 55位。タイトル組曲23:44は20分超のため外し、この曲を選んだ。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Atom_Heart_Mother" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Pink Floyd — 「Fat Old Sun」<span style="color:var(--accent);font-size:13px"> [5:23]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Atom Heart Mother』</p><p style="margin:8px 0 0">バラード寄り判定。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Atom_Heart_Mother" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Genesis — 「Stagnation」<span style="color:var(--accent);font-size:13px"> [8:50]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Trespass』</p><p style="margin:8px 0 0">当時チャート入りなし、歴史的重要性で選出。2007 Stereo Mix収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Trespass_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Genesis — 「The Knife」<span style="color:var(--accent);font-size:13px"> [8:55]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Trespass』</p><p style="margin:8px 0 0">革命風刺の政治色はHiro判断で無視して採用。2007 Stereo Mix収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Trespass_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">King Crimson — 「Pictures of a City」<span style="color:var(--accent);font-size:13px"> [8:01]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『In the Wake of Poseidon』</p><p style="margin:8px 0 0">アルバムはUK 4位・US 31位。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/In_the_Wake_of_Poseidon" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">King Crimson — 「Cat Food」<span style="color:var(--accent);font-size:13px"> [4:53]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『In the Wake of Poseidon』</p><p style="margin:8px 0 0">シングル曲。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/In_the_Wake_of_Poseidon" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Yes — 「Then」<span style="color:var(--accent);font-size:13px"> [5:49]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Time and a Word』</p><p style="margin:8px 0 0">アルバムはUK 45位。有名どころ優先で採用。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Time_and_a_Word" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Yes — 「Astral Traveller」<span style="color:var(--accent);font-size:13px"> [5:56]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Time and a Word』</p><p style="margin:8px 0 0">アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Time_and_a_Word" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jethro Tull — 「To Cry You a Song」<span style="color:var(--accent);font-size:13px"> [6:13]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Benefit』</p><p style="margin:8px 0 0">アルバムはUK 3位・US 11位。2001 Remaster収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Benefit_%28album%29" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jethro Tull — 「Inside」<span style="color:var(--accent);font-size:13px"> [3:49]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Benefit』</p><p style="margin:8px 0 0">シングル曲。2001 Remaster収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Benefit_%28album%29" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Emerson, Lake &amp; Palmer — 「Knife-Edge」<span style="color:var(--accent);font-size:13px"> [5:05]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Emerson, Lake &amp; Palmer』</p><p style="margin:8px 0 0">アルバムはUK 4位・US 18位。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Emerson,_Lake_%26_Palmer_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Emerson, Lake &amp; Palmer — 「Lucky Man」<span style="color:var(--accent);font-size:13px"> [4:37]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Emerson, Lake &amp; Palmer』</p><p style="margin:8px 0 0">US 48位。バラード。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Emerson,_Lake_%26_Palmer_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Moody Blues — 「Question」<span style="color:var(--accent);font-size:13px"> [5:44]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『A Question of Balance』</p><p style="margin:8px 0 0">UK 2位・US 21位。反戦色はHiro判断で無視して採用。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/A_Question_of_Balance" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Moody Blues — 「Melancholy Man」<span style="color:var(--accent);font-size:13px"> [5:45]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『A Question of Balance』</p><p style="margin:8px 0 0">仏1位。バラード。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/A_Question_of_Balance" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Traffic — 「Glad」<span style="color:var(--accent);font-size:13px"> [6:59]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『John Barleycorn Must Die』</p><p style="margin:8px 0 0">アルバムはUK 11位・US 5位。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/John_Barleycorn_Must_Die" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Traffic — 「John Barleycorn」<span style="color:var(--accent);font-size:13px"> [6:23]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『John Barleycorn Must Die』</p><p style="margin:8px 0 0">伝承バラッド。バラード判定。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/John_Barleycorn_Must_Die" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Curved Air — 「It Happened Today」<span style="color:var(--accent);font-size:13px"> [4:59]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Air Conditioning』</p><p style="margin:8px 0 0">アルバムはUK 8位、1970年11月発売確定。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Air_Conditioning_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Curved Air — 「Vivaldi」<span style="color:var(--accent);font-size:13px"> [7:30]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Air Conditioning』</p><p style="margin:8px 0 0">インストゥルメンタル。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Air_Conditioning_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Family — 「A Song for Me」<span style="color:var(--accent);font-size:13px"> [9:19]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『A Song for Me』</p><p style="margin:8px 0 0">タイトル曲。アルバムはUK 4位。静かな導入から盛り上がる構成として非バラード判定。2022 Remaster収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/A_Song_for_Me" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Family — 「Drowned in Wine」<span style="color:var(--accent);font-size:13px"> [4:09]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『A Song for Me』</p><p style="margin:8px 0 0">非バラードの2曲目として選曲（バラード上限4曲を守るため）。2022 Remaster収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/A_Song_for_Me" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>選出ルールと注記</h2>
+<h3>アルバム単位ルール（1970年代）と有名どころ優先の方針</h3>
+<p>各アルバムから2曲、合計14〜20曲。曲のみ例外（最大3曲）は今回は使っていない。S級約15枚のゲートを経て、Hiroの方針「70年代のプログレは未開の地で有名なバンドの有名な曲しか知らない。政治色は無視してよい。20分以上は流石に長い。有名どころを押さえる感じでいい」により、CaravanとVan der Graaf Generatorを外してYesとFamilyを入れた。Pink Floydのタイトル組曲（23:44）、Soft Machine『Third』（2曲で約38分）、King Crimson『Lizard』のタイトル組曲（23:25）は20分超のため入れていない。Spotifyでは全曲、選出アルバムの収録版（リマスター／ステレオミックス収録版を含む）を採用した。</p>
+<h3>バラード規定</h3>
+<p>アルバム棚はバラード可、ただし同一アルバム2曲ともバラードにはせず、全体で2割を超えない選曲。今回は「Fat Old Sun」（寄り）「Lucky Man」「Melancholy Man」「John Barleycorn」の4曲で<strong>4/20曲＝20%</strong>。Family「A Song for Me」は非バラード判定、2曲目「Drowned in Wine」も非バラードで上限内に収めた。</p>
+<h3>人気指標について</h3>
+<p>当時のチャート順位を第一証拠とし、YouTube公式動画の公開再生回数は全曲未確認と明記して数字を推測で埋めていない。曲長はSpotify収録版の実長で、原盤と数秒差のある曲がある。</p></section>
+<section><h2>最終TSV</h2><pre>GENRE	ARTIST	ALBUM	TRACK
+PROGRESSIVE ROCK	Pink Floyd	Atom Heart Mother	Summer &#x27;68
+PROGRESSIVE ROCK	Pink Floyd	Atom Heart Mother	Fat Old Sun
+PROGRESSIVE ROCK	Genesis	Trespass	Stagnation
+PROGRESSIVE ROCK	Genesis	Trespass	The Knife
+PROGRESSIVE ROCK	King Crimson	In the Wake of Poseidon	Pictures of a City
+PROGRESSIVE ROCK	King Crimson	In the Wake of Poseidon	Cat Food
+PROGRESSIVE ROCK	Yes	Time and a Word	Then
+PROGRESSIVE ROCK	Yes	Time and a Word	Astral Traveller
+PROGRESSIVE ROCK	Jethro Tull	Benefit	To Cry You a Song
+PROGRESSIVE ROCK	Jethro Tull	Benefit	Inside
+PROGRESSIVE ROCK	Emerson, Lake &amp; Palmer	Emerson, Lake &amp; Palmer	Knife-Edge
+PROGRESSIVE ROCK	Emerson, Lake &amp; Palmer	Emerson, Lake &amp; Palmer	Lucky Man
+PROGRESSIVE ROCK	Moody Blues	A Question of Balance	Question
+PROGRESSIVE ROCK	Moody Blues	A Question of Balance	Melancholy Man
+PROGRESSIVE ROCK	Traffic	John Barleycorn Must Die	Glad
+PROGRESSIVE ROCK	Traffic	John Barleycorn Must Die	John Barleycorn
+PROGRESSIVE ROCK	Curved Air	Air Conditioning	It Happened Today
+PROGRESSIVE ROCK	Curved Air	Air Conditioning	Vivaldi
+PROGRESSIVE ROCK	Family	A Song for Me	A Song for Me
+PROGRESSIVE ROCK	Family	A Song for Me	Drowned in Wine</pre></section>
+<footer>出典は各アルバム2ソース以上（候補一覧ページ参照）。YouTube再生回数は全曲未確認。</footer>
+</div>
+</body>
+</html>

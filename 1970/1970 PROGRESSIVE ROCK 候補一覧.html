@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 PROGRESSIVE ROCK 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">PROGRESSIVE ROCK</span></h1>
+  <p class="lead">S級約15枚の上限超過ゲートを経て、Hiroの方針「有名どころを押さえる・20分超は入れない・政治色は無視してよい」で組み直し、<strong>アルバム10枚×2曲＝20曲</strong>で確定。バラードは4曲（20%）。</p>
+</header>
+<section><h2>選出の流れ — 概要</h2>
+<p>1970年選出の第6弾（マニュアル順6番）。この棚はアルバム単位で各アルバム2曲、曲のみ例外は最大3曲まで可能だが今回は使っていない。合計14〜20曲、同一アルバム2曲ともバラードにはしない、バラードは全体の2割以下、2分以下除外。人気指標は当時のチャート実績を第一証拠とし、YouTube公式再生回数は全曲未確認と明記する。</p>
+<p>候補プール約35枚、S級だけで約15枚（30曲分）で上限20曲を大幅超過しゲート停止。推薦案20曲を提示したところ、Hiroから「70年代のプログレは未開の地。有名なバンドの有名な曲しか知らない。政治色のくだりは無視してもいい。20分以上は流石に長い。このジャンルは有名どころを押さえる感じでいい」との方針があり、知名度が少し落ちるCaravanとVan der Graaf Generatorを外してYesとFamilyを入れた20曲で確定した。</p>
+<p>バラードは「Fat Old Sun」（寄り）「Lucky Man」「Melancholy Man」「John Barleycorn」の4曲で<strong>4/20曲＝20%</strong>。Family「A Song for Me」は静かな導入からロックへ盛り上がる構成として非バラード判定、2曲目「Drowned in Wine」も非バラード。既出5ジャンル101曲と曲重複はない。</p></section>
+<section><h2>最終選出 — S確定（アルバム10枚・20曲）</h2>
+<article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Pink Floyd『Atom Heart Mother』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 1位・US 55位</p><p style="margin:8px 0 0">英国プログレの中心。タイトル組曲（23:44）は20分超のため入れず、「Summer '68」「Fat Old Sun」を選曲。Fat Old Sunはバラード寄り判定。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Atom_Heart_Mother" target="_blank" rel="noopener">出典1</a> <a href="https://vault.riffology.co/album/pink-floyd-atom-heart-mother-e2f503d7" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Genesis『Trespass』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：当時チャート入りなし</p><p style="margin:8px 0 0">歴史的重要性でS。選出曲は「Stagnation」「The Knife」。The Knifeは革命風刺だが、政治色は無視してよいというHiro判断で採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Trespass_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://thegenesisarchive.co.uk/trespass/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">King Crimson『In the Wake of Poseidon』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 4位・US 31位</p><p style="margin:8px 0 0">選出曲は「Pictures of a City」「Cat Food」（シングル）。同年の『Lizard』は同年2枚目として落選側。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/In_the_Wake_of_Poseidon" target="_blank" rel="noopener">出典1</a> <a href="https://vault.riffology.co/album/king-crimson-in-the-wake-of-poseidon-ef9dfb95" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Yes『Time and a Word』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 45位</p><p style="margin:8px 0 0">有名どころ優先の方針でCaravan／Van der Graaf Generatorと入れ替えて採用。翌年開花前の形成期。選出曲は「Then」「Astral Traveller」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Time_and_a_Word" target="_blank" rel="noopener">出典1</a> <a href="https://classicrockartists.com/time-and-a-word/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jethro Tull『Benefit』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 3位・US 11位</p><p style="margin:8px 0 0">フォーク／ハード境界だが実績と歴史的位置づけで本棚。選出曲は「To Cry You a Song」「Inside」（シングル）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Benefit_%28album%29" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/38193-Jethro-Tull-Benefit" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Emerson, Lake &amp; Palmer『Emerson, Lake &amp; Palmer』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 4位・US 18位</p><p style="margin:8px 0 0">シンフォニックの代表。選出曲は「Knife-Edge」「Lucky Man」（US 48位、バラード）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Emerson,_Lake_%26_Palmer_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://jazzrocksoul.com/artists/emerson-lake-palmer/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Moody Blues『A Question of Balance』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 1位・US 3位</p><p style="margin:8px 0 0">選出曲は「Question」（UK 2位・US 21位、反戦色はHiro判断で無視）「Melancholy Man」（仏1位、バラード）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/A_Question_of_Balance" target="_blank" rel="noopener">出典1</a> <a href="https://progrography.com/moody-blues/review-the-moody-blues-a-question-of-balance-1970/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Traffic『John Barleycorn Must Die』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 11位・US 5位</p><p style="margin:8px 0 0">フォーク／ジャズ境界だがBRITISH棚からの申し送りで本棚。選出曲は「Glad」「John Barleycorn」（伝承バラッド、バラード判定）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/John_Barleycorn_Must_Die" target="_blank" rel="noopener">出典1</a> <a href="https://www.classicrockhistory.com/complete-list-of-traffic-albums-and-discography/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Curved Air『Air Conditioning』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 8位（1970年11月発売確定）</p><p style="margin:8px 0 0">女性ボーカル＋ヴァイオリンの異色の華やかさで採用。選出曲は「It Happened Today」「Vivaldi」（インスト）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Air_Conditioning_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.cherryred.co.uk/curved-air-the-albums-19701973-4cd-clamshell-box-set" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Family『A Song for Me』<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 4位</p><p style="margin:8px 0 0">BRITISH棚から回された本命。有名どころ優先の組み直しで採用。選出曲はタイトル曲「A Song for Me」と「Drowned in Wine」（非バラード）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/A_Song_for_Me" target="_blank" rel="noopener">出典1</a> <a href="https://www.waysidemusic.com/Music-Products/Family-A-Song-For-Me-(expanded)-2-x-CDs__23-ECLEC-spc-22790.aspx" target="_blank" rel="noopener">出典2</a></p></article>
+</section>
+<section><h2>落としたS級と理由</h2>
+<article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Van der Graaf Generator『H to He, Who Am the Only One』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：S・落選</p><p style="margin:8px 0 0">推薦案には入っていたが、有名どころ優先の方針でYes／Familyと入れ替えて落選。同年の『The Least We Can Do...』（UK 47位）も同年2枚目問題で落選側。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/H_to_He,_Who_Am_the_Only_One" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/6471996-Van-Der-Graaf-Generator-H-To-He-Who-Am-The-Only-One" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Caravan『If I Could Do It All Over Again...』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：S・落選</p><p style="margin:8px 0 0">カンタベリー代表として推薦案に入っていたが、有名どころ優先で落選。代表組曲For Richard（約14分）も未採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/If_I_Could_Do_It_All_Over_Again,_I%27d_Do_It_All_Over_You" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/6181800-Caravan-If-I-Could-Do-It-All-Over-Again-Id-Do-It-All-Over-You" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Fairport Convention『Full House』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：S・落選（UK 13位）</p><p style="margin:8px 0 0">フォークプログレ代表。枠不足で落選。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Full_House_(Fairport_Convention_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/17503906-Fairport-Convention-Full-House" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Amon Düül II『Yeti』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：S・落選</p><p style="margin:8px 0 0">クラウトロック／欧州代表、女性ボーカル。欧州枠を入れなかったため落選。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Yeti_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://jazzrocksoul.com/artists/amon-duul-ii/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Ekseption『Ekseption 3』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：S・落選（蘭1位）</p><p style="margin:8px 0 0">欧州シンフォニック代表。枠不足で落選。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://jazzrocksoul.com/artists/ekseption/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Ekseption" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Soft Machine『Third』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：歴史的S・落選（UK 18位）</p><p style="margin:8px 0 0">各面1曲・2曲で約38分となり、20分超を入れない方針と厳格2曲ルールでは実務困難のため落選。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Third_(Soft_Machine_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/1177808-Soft-Machine-Third" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">King Crimson『Lizard』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：S・落選（UK順位は資料差26/29/30位、US 113位）</p><p style="margin:8px 0 0">同年2枚目。タイトル組曲23:25は20分超でもある。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Lizard_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://vault.riffology.co/album/king-crimson-lizard-abe5a8ec" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Family『Anyway』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：S・落選（UK 7位）</p><p style="margin:8px 0 0">半分ライヴ盤＋同年2枚目のため落選。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Anyway_(Family_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.cherryred.co.uk/sales/deals/anthony-phillips-15/family-roger-chapman-15/family-anyway-2cd-remastered-amp-expanded-edition" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Colosseum『Daughter of Time』／Hawkwind『Hawkwind』／Gentle Giant『Gentle Giant』</h3><p style="margin:0;color:var(--muted);font-size:13px">判定：S級次点・落選</p><p style="margin:8px 0 0">ジャズロック／スペースロック先駆／デビュー形成期。いずれも枠不足。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Daughter_of_Time_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Hawkwind_(album)" target="_blank" rel="noopener">出典2</a> <a href="https://en.wikipedia.org/wiki/Gentle_Giant_(album)" target="_blank" rel="noopener">出典3</a></p></article>
+</section>
+<section><h2>A級・B級・除外・対象外</h2>
+<p>A級：Egg『Egg』（カンタベリー次点）、Magma『Magma』（Zeuhl出発点）、Focus『Focus Plays Focus』、Can『Soundtracks』（サウンドトラック集の形式問題）、Captain Beefheart『Lick My Decals Off, Baby』（UK 20位、アヴァン枠）、Pentangle『Cruel Sister』（UK 51位、バラード中心）、Trees、Fotheringay『Fotheringay』（UK 18位）、Procol Harum『Home』（UK 49位・US 34位）。</p>
+<p>B級・除外：Atomic Rooster『Atomic Roooster』（HARD境界）、Barclay James Harvest、Steeleye Span『Hark! The Village Wait』（プログレ要素薄い）、Tangerine Dream『Electronic Meditation』（電子音楽境界で除外）、Frank Zappa『Chunga's Revenge』（米国境界）、Mothers『Weasels Ripped My Flesh』（旧録音集）、Miles Davis『Bitches Brew』（歴史的金字塔だがジャズ主で棚定義を崩すため不採用）、Blood, Sweat &amp; Tears『3』（ARENA落選、ジャズロック境界）。対象外確認：Renaissance『Illusion』は1971年。Uriah Heep・Deep Purple『Deep Purple in Rock』・Chicago『Chicago』は既出ジャンルで選出済みのため再選出不可。</p>
+<p>境界判定：Jethro Tull（フォーク／ハード）とTraffic（フォーク／ジャズ）は実績と歴史的位置づけで本棚。クラウトロックはAmon Düül IIが入替候補筆頭級だったが、有名どころ優先で欧州枠は入れなかった。カテゴリ棚卸し（シンフォニック／カンタベリー／フォークプログレ／女性ボーカル／欧州／米国アヴァン／ジャズロック）済みで取りこぼしなし。未確認事項：YouTube再生回数は全曲未確認、King Crimson『Lizard』のUK順位は資料により不一致、一部候補の主要チャート実績は未確認。</p></section>
+<footer>出典は各候補2ソース以上。発売年は1970年で裏付け済み。YouTube再生回数は全曲未確認。</footer>
+</div>
+</body>
+</html>
