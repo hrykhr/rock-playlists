@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 WEST COAST AOR &amp; SINGER-SONGWRITER 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">WEST COAST AOR &amp; SINGER-SONGWRITER</span></h1>
+  <p class="lead">S級アルバムだけで約19枚の上限超過ゲートを経て、Hiroの決定で20曲超えを認め、<strong>アルバム10枚＋シングル4曲＝24曲</strong>で確定。バラードは5曲（約21%）。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>1970年選出の第5弾（マニュアル順5番）。この棚はシングル中心で、売れた／歴史的に貴重なアルバムからは2曲、シングルは1曲。合計14〜20曲、同一アーティスト複数可、2分以下除外。人気指標は当時のチャート実績を第一証拠とし、YouTube公式再生回数は全曲未確認と明記する。</p>
+<p>S検証の結果はS級アルバム約19枚（各2曲＝38曲分）＋S級シングル複数で上限20曲を大幅超過し、ゲート停止。推薦案20曲（バラード4曲＝20%）を提示したところ、Hiroの決定で「20曲超えてもいいからLennon・McCartneyは入れて、バラードはYEARS &amp; HITSで救おう」となり、Paul McCartney『McCartney』とJohn Lennon『John Lennon/Plastic Ono Band』を追加して<strong>24曲</strong>で確定した。20曲超えは今回限りのHiro承認例外である。</p>
+<p>バラードは「Your Song」「Father and Son」「Fire and Rain」「The Circle Game」「Maybe I'm Amazed」の5曲で<strong>5/24曲＝約21%</strong>。2割上限をわずかに超えるが、20曲超え例外に伴うものとしてHiro承認済み。あふれたバラード名曲（Bread「Make It with You」、Simon &amp; Garfunkel「Bridge Over Troubled Water」、Gordon Lightfoot「If You Could Read My Mind」等）はYEARS &amp; HITSで救う前提とした。「My Sweet Lord」「Teach Your Children」はミドルテンポとして非バラード判定（境界は明示）。</p>
+<p>政治／社会性フラグ：CSNY「Ohio」、Neil Young「Southern Man」、John Lennon「Working Class Hero」「God」、Joan Baez「Joe Hill」等は政治的メッセージが強く外した。「Big Yellow Taxi」（環境）と「Woodstock」（カウンターカルチャー讃歌）は含めた上で明示する。既出4ジャンル77曲と曲重複はない。</p></section>
+<section><h2>最終選出 — S確定（アルバム10枚＋シングル4曲＝24曲）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Crosby, Stills, Nash &amp; Young『Déjà Vu』(1970年3月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 1位、「Woodstock」Hot 100 11位、「Teach Your Children」16位</p><p style="margin:8px 0 0">AMERICAN ROOTY棚からの申し送り通りこの棚で採用。West Coast AOR／SSWの要。アルバム未収録の抗議シングル「Ohio」（Hot 100 14位）は政治色が強く入れなかった。Joni Mitchell版「Woodstock」は同曲重複のため選曲から外した。選出曲は「Woodstock」「Teach Your Children」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(Crosby,_Stills,_Nash_%26_Young_album)" target="_blank" rel="noopener">出典1</a> <a href="https://americansongwriter.com/on-this-day-in-1970-crosby-stills-nash-young-hit-no-1-with-a-folk-rock-record-that-went-7-times-certified-platinum/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">George Harrison『All Things Must Pass』(1970年11月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：米英1位、「My Sweet Lord」Hot 100 1位、「What Is Life」10位（1971年シングル）</p><p style="margin:8px 0 0">ソロBeatlesの本命。選出曲は「My Sweet Lord」「What Is Life」（2014 Remaster収録版）。「My Sweet Lord」はミドルテンポとして非バラード判定（境界は判断点として明示）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/All_Things_Must_Pass" target="_blank" rel="noopener">出典1</a> <a href="https://www.udiscovermusic.com/behind-the-albums/george-harrison-all-things-must-pass/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elton John『Elton John』(1970年4月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 4位、「Your Song」Hot 100 8位・UK 7位</p><p style="margin:8px 0 0">ピアノSSWの出発点。選出曲は「Your Song」（バラード）「Take Me to the Pilot」。同年の『Tumbleweed Connection』は2枚目として落選。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Elton_John_discography" target="_blank" rel="noopener">出典1</a> <a href="https://pophistorydig.com/topics/tag/elton-john-1970s/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cat Stevens『Tea for the Tillerman』(1970年11月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 8位、「Wild World」Hot 100 11位</p><p style="margin:8px 0 0">英国SSW。選出曲は「Wild World」「Father and Son」（バラード）。SpotifyではRemastered 2020収録版を採用し、2020年の再録音盤『Tea for the Tillerman²』は使っていない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Tea_for_the_Tillerman" target="_blank" rel="noopener">出典1</a> <a href="https://ultimateclassicrock.com/cat-stevens-tea-for-the-tillerman/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Taylor『Sweet Baby James』(1970年2月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 3位、「Fire and Rain」Hot 100 3位、「Country Road」37位</p><p style="margin:8px 0 0">SSWブームの象徴。選出曲は「Fire and Rain」（バラード）「Country Road」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Sweet_Baby_James" target="_blank" rel="noopener">出典1</a> <a href="https://encyclopedia.thefreedictionary.com/Sweet+Baby+James" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Van Morrison『Moondance』(1970年)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 29位、「Come Running」Hot 100 39位</p><p style="margin:8px 0 0">発売月は資料により1月／2月と揺れる（年は1970年で一致）。歴史的重要性でS。選出曲は「Moondance」「Come Running」（2013 Remaster収録版）。同年の『His Band and the Street Choir』「Domino」は落選。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Van_Morrison_discography" target="_blank" rel="noopener">出典1</a> <a href="https://progrography.com/van-morrison/van-morrison-discography/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Stephen Stills『Stephen Stills』(1970年11月)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 3位、「Love the One You&#x27;re With」Hot 100 14位</p><p style="margin:8px 0 0">CSNYメンバー単独でもWest Coastの核。選出曲は「Love the One You&#x27;re With」「Sit Yourself Down」。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Stephen_Stills_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://ultimateclassicrock.com/stephen-stills-debut-album/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Joni Mitchell『Ladies of the Canyon』(1970年)<span style="color:var(--accent);font-size:13px"> [S・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 27位・UK 8位、「Big Yellow Taxi」UK 11位・Hot 100 67位</p><p style="margin:8px 0 0">女性SSWの本命。発売月は資料により3月／4月と揺れる（年は1970年で一致）。選出曲は「Big Yellow Taxi」（環境メッセージあり・明示）「The Circle Game」（バラード）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ladies_of_the_Canyon_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://bestclassicbands.com/joni-mitchell-ladies-of-the-canyon-review-6-15-200/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Paul McCartney『McCartney』(1970年4月)<span style="color:var(--accent);font-size:13px"> [S・最終選出（Hiro決定で追加）]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 1位3週、UK 2位、シングルなし</p><p style="margin:8px 0 0">当初案では代表曲「Maybe I&#x27;m Amazed」がバラード枠不足で落選していたが、Hiroの決定（20曲超え可・Lennon／McCartneyを入れる）で追加採用。選出曲は「Maybe I&#x27;m Amazed」（バラード）「That Would Be Something」（Remastered 2011収録版）。「Junk」1:54は2分以下で除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/McCartney_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://mccartney.com/?p=8656" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">John Lennon『John Lennon/Plastic Ono Band』(1970年12月)<span style="color:var(--accent);font-size:13px"> [S・最終選出（Hiro決定で追加）]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 6位、UK 8位、「Mother」Hot 100 43位</p><p style="margin:8px 0 0">歴史的重要性Sだが思想色が強く当初は要判断としていた。Hiroの決定で追加採用し、選曲は個人的な歌の「Mother」「Isolation」とし、「Working Class Hero」「God」は外した（Remastered 2010収録版）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/John_Lennon/Plastic_Ono_Band" target="_blank" rel="noopener">出典1</a> <a href="https://www.beatlesbible.com/1970/12/11/album-release-john-lennon-plastic-ono-band/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Simon &amp; Garfunkel「Cecilia」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 4位。アルバム『Bridge Over Troubled Water』は1位10週</p><p style="margin:8px 0 0">アルバム実績はS級だが、表題曲がバラード枠のため非バラードの「Cecilia」1曲に圧縮した。表題曲「Bridge Over Troubled Water」はYEARS &amp; HITSで救う前提。SpotifyではSingle Mixを採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Bridge_over_Troubled_Water" target="_blank" rel="noopener">出典1</a> <a href="https://simonandgarfunkel.com/news/simon-garfunkels-bridge-over-troubled-water-be-released-deluxe-cddvd-package-march-8th/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Neil Young「When You Dance I Can Really Love」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 93位。アルバム『After the Gold Rush』は8位</p><p style="margin:8px 0 0">「Only Love Can Break Your Heart」（33位）はバラード枠、「Southern Man」は政治性が強く回避し、シングル1曲に圧縮した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/After_the_Gold_Rush" target="_blank" rel="noopener">出典1</a> <a href="https://www.popvortex.com/music/100-greatest-albums/after-the-gold-rush.php" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Melanie「Lay Down (Candles in the Rain)」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 6位、アルバム『Candles in the Rain』17位・UK 5位</p><p style="margin:8px 0 0">女性SSW。アルバム版の実尺表記には揺れ（約7:44説）があるが、Spotifyのアルバム容器収録版はシングル版と同じ3:49のオリジナル録音で、これを採用した。再録音版は使っていない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Candles_in_the_Rain" target="_blank" rel="noopener">出典1</a> <a href="https://classicbands.com/melanie.html" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Dave Mason「Only You Know and I Know」(single, 1970年)<span style="color:var(--accent);font-size:13px"> [シングル・最終選出]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 42位、アルバム『Alone Together』22位</p><p style="margin:8px 0 0">英国SSW。アルバム『Alone Together』収録のオリジナル録音を採用した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Alone_Together_(Dave_Mason_album)" target="_blank" rel="noopener">出典1</a> <a href="https://bestclassicbands.com/dave-mason-alone-together-review-8-7-17/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>S判定 — 未採用（YEARS &amp; HITS等で救済前提）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Bread『On the Waters』「Make It with You」<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 1位、アルバム12位</p><p style="margin:8px 0 0">West Coast AORの原型で本来S級。ソフトなラヴ・バラード寄り判定でバラード枠不足のため落選。バラードの余りとしてYEARS &amp; HITSで救う前提。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Bread_%28band%29" target="_blank" rel="noopener">出典1</a> <a href="https://americansongwriter.com/on-this-day-in-1970-bread-topped-the-charts-for-the-only-time-with-a-soft-rock-classic-with-a-suggestive-theme/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Gordon Lightfoot『Sit Down Young Stranger』「If You Could Read My Mind」<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 5位、アルバム12位</p><p style="margin:8px 0 0">バラード枠で落選。YEARS &amp; HITSで救う前提。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Sit_Down_Young_Stranger" target="_blank" rel="noopener">出典1</a> <a href="https://www.nicholasjennings.com/what-a-tale-his-thoughts-could-tell" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Bob Dylan『New Morning』<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 7位、UK 1位</p><p style="margin:8px 0 0">曲数上限で落選。Dylanを入れるならカバー中心の『Self Portrait』よりこちら。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/New_Morning" target="_blank" rel="noopener">出典1</a> <a href="https://www.classicrockhistory.com/complete-list-of-bob-dylan-albums-and-discography/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Van Morrison『His Band and the Street Choir』「Domino」<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：「Domino」Hot 100 9位</p><p style="margin:8px 0 0">同年Van Morrison 2枚目。『Moondance』を優先した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/His_Band_and_the_Street_Choir" target="_blank" rel="noopener">出典1</a> <a href="https://ultimateclassicrock.com/van-morrison-his-band-and-the-street-choir/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elton John『Tumbleweed Connection』<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 5位、UK 2位</p><p style="margin:8px 0 0">同年Elton John 2枚目。『Elton John』を優先した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Tumbleweed_Connection" target="_blank" rel="noopener">出典1</a> <a href="https://www.udiscovermusic.com/stories/elton-john-tumbleweed-connection-album/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Laura Nyro『Christmas and the Beads of Sweat』<span style="color:var(--accent);font-size:13px"> [S・未採用]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 51位、「Up on the Roof」92位</p><p style="margin:8px 0 0">女性SSW本命級だが曲数上限で落選。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Christmas_and_the_Beads_of_Sweat" target="_blank" rel="noopener">出典1</a> <a href="https://floatingworldrecords.co.uk/blogs/discover/a-deeper-current" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Simon &amp; Garfunkel『Bridge Over Troubled Water』アルバム2曲化／Neil Young『After the Gold Rush』アルバム2曲化<span style="color:var(--accent);font-size:13px"> [S・圧縮]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：前者は1位10週、後者は8位</p><p style="margin:8px 0 0">どちらもバラード枠と曲数上限のためシングル1曲に圧縮した。表題曲「Bridge Over Troubled Water」「Only Love Can Break Your Heart」はYEARS &amp; HITS側で救う前提。</p></article></section>
+<section><h2>A・B候補／除外 — 未採用</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cat Stevens『Mona Bone Jakon』「Lady D&#x27;Arbanville」<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：UK 8位、アルバム164位</p><p style="margin:8px 0 0">アルバム実績が弱く『Tea for the Tillerman』を優先。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Mona_Bone_Jakon" target="_blank" rel="noopener">出典1</a> <a href="https://albumlinernotes.com/Cat_Stevens.html" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Byrds『(Untitled)』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 40位、UK 11位</p><p style="margin:8px 0 0">半分ライヴ盤でROOTY境界。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/(Untitled)_(The_Byrds_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/11638239-The-Byrds-Untitled" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Poco『Poco』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 58位</p><p style="margin:8px 0 0">ROOTY境界。West Coast AOR源流だが実績で一歩譲る。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Poco_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/13506002-Poco-Poco" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Beach Boys『Sunflower』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 151位、UK 29位</p><p style="margin:8px 0 0">当時は商業的失敗、後年評価が高い。歴史的重要性で救う枠。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.udiscovermusic.com/stories/beach-boys-sunflower-album/" target="_blank" rel="noopener">出典1</a> <a href="https://www.goldminemag.com/features/beach-boys-feel-the-flow" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Linda Ronstadt『Silk Purse』「Long, Long Time」<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 25位、アルバム103位</p><p style="margin:8px 0 0">ナッシュヴィル録音でROOTY境界、バラード。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Kris Kristofferson『Kristofferson』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：当時は売れず後年評価</p><p style="margin:8px 0 0">SSW歴史的重要性は最上級だがカントリー／ROOTY本籍。代表曲はROOTY棚でJohnny Cash版を採用済み。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Kristofferson_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/artist/kris-kristofferson-mn0000774588" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Carole King『Writer』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 84位</p><p style="margin:8px 0 0">『Tapestry』は1971年で対象外。1970年では実績が弱い。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Writer_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.grammy.com/news/carole-king-tapestry-anniversary-record" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Randy Newman『12 Songs』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：チャート入りなし</p><p style="margin:8px 0 0">「Mama Told Me Not to Come」はThree Dog Night版が1970年1位。風刺曲は要明示。歴史枠。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/12_Songs_(Randy_Newman_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.rhino.com/article/randy-newman" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Harry Nilsson『Nilsson Sings Newman』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：商業的成功なし</p><p style="margin:8px 0 0">全曲Randy Newman作で、Newman本人と重複し見送り寄り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Nilsson_Sings_Newman" target="_blank" rel="noopener">出典1</a> <a href="https://editorial.americansongwriter.com/remembering-when-harry-nilsson-used-an-entire-album-to-showcase-another-artists-songs-in-1970/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">John Phillips『John, the Wolf King of L.A.』「Mississippi」<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 32位、アルバム181位</p><p style="margin:8px 0 0">Mamas &amp; Papas解散後のLA文脈は完璧だが実績が弱い。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.sessiondays.com/2025/03/1970-john-phillips-john-phillips/" target="_blank" rel="noopener">出典1</a> <a href="https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/phillips-john-edmund-andrew" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Tom Rush『Tom Rush』／Arlo Guthrie『Washington County』<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：76位／33位</p><p style="margin:8px 0 0">SSW前史・フォーク枠でROOTY境界。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Mama Cass「New World Coming」(single)<span style="color:var(--accent);font-size:13px"> [A]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Hot 100 42位</p><p style="margin:8px 0 0">1970年の新作スタジオ盤なし。シングル救済／YEARS向き。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Ringo Starr『Sentimental Journey』／『Beaucoups of Blues』<span style="color:var(--accent);font-size:13px"> [B・不適合／対象外]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：22位・UK 7位／65位</p><p style="margin:8px 0 0">前者は戦前スタンダード集でSSWでもWest Coastでもない。後者は純カントリー盤でROOTY／COUNTRY側、実績も弱い。ソロBeatlesはHarrison／McCartney／Lennonを採用し、Ringoは見送り。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Beaucoups_of_Blues" target="_blank" rel="noopener">出典1</a> <a href="https://www.britannica.com/topic/Sentimental-Journey" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Bob Dylan『Self Portrait』<span style="color:var(--accent);font-size:13px"> [B・見送り]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 4位、UK 1位</p><p style="margin:8px 0 0">カバー／トラッド／ライヴ混在の2枚組でSSW棚の趣旨とずれる。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Self_Portrait_(Bob_Dylan_album)" target="_blank" rel="noopener">出典1</a> <a href="https://thedylanreview.org/2021/07/25/review-of-bob-dylan-1970/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Joan Baez『One Day at a Time』<span style="color:var(--accent);font-size:13px"> [B・見送り]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：Billboard 200 80位</p><p style="margin:8px 0 0">「Joe Hill」等政治色が強く、Hiroの好みと衝突。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/One_Day_at_a_Time_(Joan_Baez_album)" target="_blank" rel="noopener">出典1</a> <a href="https://tsort.info/music/ke7nu2.htm" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Flying Burrito Brothers『Burrito Deluxe』<span style="color:var(--accent);font-size:13px"> [B・ROOTY本籍]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：チャート入りなし</p><p style="margin:8px 0 0">「Wild Horses」先行発表の物語性のみ。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Burrito_Deluxe" target="_blank" rel="noopener">出典1</a> <a href="https://pickersguide.com/artist/the-flying-burrito-brothers/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Seals &amp; Crofts『Down Home』／John Denver 1970年2枚<span style="color:var(--accent);font-size:13px"> [B・実績不足]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：122位／197位・未確認</p><p style="margin:8px 0 0">ブレイク前で実績不足。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Down_Home_(Seals_and_Crofts_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Carpenters『Close to You』<span style="color:var(--accent);font-size:13px"> [YEARS向き]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">実績：アルバム2位、「Close to You」1位、「We&#x27;ve Only Just Begun」2位</p><p style="margin:8px 0 0">実績は最強だがポップ／イージーリスニング寄り。YEARS &amp; HITS向きと判断。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Close_to_You_(The_Carpenters_album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/The_Carpenters_discography" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>境界メモ</h2>
+<p>AMERICAN ROOTYとの境界：Poco、The Byrds、Flying Burrito Brothers、Linda Ronstadt、Kris Kristofferson、Joan Baez、Arlo Guthrie、Ringo Starr『Beaucoups of Blues』はROOTY側が本籍または境界で、この棚には入れなかった。</p>
+<p>YEARS &amp; HITSとの取り合い：「Bridge Over Troubled Water」（表題曲）、「Make It with You」、「If You Could Read My Mind」、「Close to You」、「We've Only Just Begun」、「New World Coming」、「Ohio」はYEARS側で使える。ここで使った曲はYEARSでは使えない。</p>
+<p>対象外確認（発売年2ソース確認済み）：Eagles（デビュー1972年）、Doobie Brothers・America・Loggins &amp; Messina・David Crosbyソロ・Graham Nashソロ・Carole King『Tapestry』・Nick Drake『Bryter Layter』（いずれも1971年）、Bread『Bread』（1969年）、Paul Simonソロ（1972年）、Art Garfunkelソロ（1973年）。発売月の資料差（『Moondance』『Ladies of the Canyon』等）は年が1970年で一致するため採用に影響しない。未確認事項：YouTube公式再生回数は全曲未確認。Cat Stevens「Father and Son」のシングル順位等は未確認。</p></section>
+
+</div>
+</body>
+</html>

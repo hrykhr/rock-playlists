@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 WEST COAST AOR &amp; SINGER-SONGWRITER 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">WEST COAST AOR &amp; SINGER-SONGWRITER</span></h1>
+  <p class="lead">最終<strong>アルバム10枚＋シングル4曲＝24曲</strong>（バラード5曲＝約21%、20曲超えはHiro承認例外）。チャート実績を第一証拠とし、YouTube再生回数は全曲未確認と明記。</p>
+</header>
+
+<section><h2>選出曲一覧（24曲）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Crosby, Stills, Nash &amp; Young — 「Woodstock」<span style="color:var(--accent);font-size:13px"> [3:53]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Déjà Vu』</p><p style="margin:8px 0 0">Hot 100 11位。アルバムはBillboard 200 1位。カウンターカルチャー讃歌として明示。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(Crosby,_Stills,_Nash_%26_Young_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Crosby, Stills, Nash &amp; Young — 「Teach Your Children」<span style="color:var(--accent);font-size:13px"> [2:53]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Déjà Vu』</p><p style="margin:8px 0 0">Hot 100 16位。ミドルテンポとして非バラード判定。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/D%C3%A9j%C3%A0_Vu_(Crosby,_Stills,_Nash_%26_Young_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">George Harrison — 「My Sweet Lord」<span style="color:var(--accent);font-size:13px"> [4:41]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『All Things Must Pass』</p><p style="margin:8px 0 0">Hot 100 1位。ミドルテンポとして非バラード判定（境界明示）。2014 Remaster収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/All_Things_Must_Pass" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">George Harrison — 「What Is Life」<span style="color:var(--accent);font-size:13px"> [4:24]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『All Things Must Pass』</p><p style="margin:8px 0 0">Hot 100 10位（1971年シングル）。2014 Remaster収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/All_Things_Must_Pass" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elton John — 「Your Song」<span style="color:var(--accent);font-size:13px"> [4:01]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Elton John』</p><p style="margin:8px 0 0">Hot 100 8位、UK 7位。バラード。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Elton_John_discography" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elton John — 「Take Me to the Pilot」<span style="color:var(--accent);font-size:13px"> [3:44]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Elton John』</p><p style="margin:8px 0 0">アルバムはBillboard 200 4位。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Elton_John_discography" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cat Stevens — 「Wild World」<span style="color:var(--accent);font-size:13px"> [3:20]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Tea for the Tillerman』</p><p style="margin:8px 0 0">Hot 100 11位。Remastered 2020収録版を採用（2020年再録音盤は使っていない）。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Tea_for_the_Tillerman" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cat Stevens — 「Father and Son」<span style="color:var(--accent);font-size:13px"> [3:41]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Tea for the Tillerman』</p><p style="margin:8px 0 0">バラード。シングル順位は未確認。Remastered 2020収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Tea_for_the_Tillerman" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Taylor — 「Fire and Rain」<span style="color:var(--accent);font-size:13px"> [3:24]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Sweet Baby James』</p><p style="margin:8px 0 0">Hot 100 3位。バラード。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Sweet_Baby_James" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Taylor — 「Country Road」<span style="color:var(--accent);font-size:13px"> [3:22]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Sweet Baby James』</p><p style="margin:8px 0 0">Hot 100 37位。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Sweet_Baby_James" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Van Morrison — 「Moondance」<span style="color:var(--accent);font-size:13px"> [4:34]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Moondance』</p><p style="margin:8px 0 0">表題曲。アルバムはBillboard 200 29位、歴史的重要性で選出。2013 Remaster収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Van_Morrison_discography" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Van Morrison — 「Come Running」<span style="color:var(--accent);font-size:13px"> [2:31]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Moondance』</p><p style="margin:8px 0 0">Hot 100 39位。2013 Remaster収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Van_Morrison_discography" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Stephen Stills — 「Love the One You&#x27;re With」<span style="color:var(--accent);font-size:13px"> [3:04]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Stephen Stills』</p><p style="margin:8px 0 0">Hot 100 14位。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Stephen_Stills_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Stephen Stills — 「Sit Yourself Down」<span style="color:var(--accent);font-size:13px"> [3:05]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Stephen Stills』</p><p style="margin:8px 0 0">アルバムはBillboard 200 3位（1971年1月シングル）。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Stephen_Stills_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Joni Mitchell — 「Big Yellow Taxi」<span style="color:var(--accent);font-size:13px"> [2:14]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Ladies of the Canyon』</p><p style="margin:8px 0 0">UK 11位、Hot 100 67位。環境メッセージあり・明示。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ladies_of_the_Canyon_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Joni Mitchell — 「The Circle Game」<span style="color:var(--accent);font-size:13px"> [4:51]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Ladies of the Canyon』</p><p style="margin:8px 0 0">バラード。アルバムはBillboard 200 27位・UK 8位。アルバム収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ladies_of_the_Canyon_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Paul McCartney — 「Maybe I&#x27;m Amazed」<span style="color:var(--accent);font-size:13px"> [3:49]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『McCartney』</p><p style="margin:8px 0 0">バラード。Hiro決定の追加採用。Remastered 2011収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/McCartney_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Paul McCartney — 「That Would Be Something」<span style="color:var(--accent);font-size:13px"> [2:38]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『McCartney』</p><p style="margin:8px 0 0">アルバムはBillboard 200 1位3週。Remastered 2011収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/McCartney_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">John Lennon — 「Mother」<span style="color:var(--accent);font-size:13px"> [5:36]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『John Lennon/Plastic Ono Band』</p><p style="margin:8px 0 0">Hot 100 43位。Hiro決定の追加採用で、個人的な歌として選曲。Remastered 2010収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/John_Lennon/Plastic_Ono_Band" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">John Lennon — 「Isolation」<span style="color:var(--accent);font-size:13px"> [2:52]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『John Lennon/Plastic Ono Band』</p><p style="margin:8px 0 0">思想色の強い「Working Class Hero」「God」は外し、この曲を選んだ。Remastered 2010収録版を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/John_Lennon/Plastic_Ono_Band" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Simon &amp; Garfunkel — 「Cecilia」<span style="color:var(--accent);font-size:13px"> [2:49]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル選出</p><p style="margin:8px 0 0">Hot 100 4位。アルバム2曲からシングル1曲に圧縮。SpotifyではSingle Mixを採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Bridge_over_Troubled_Water" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Neil Young — 「When You Dance I Can Really Love」<span style="color:var(--accent);font-size:13px"> [3:45]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル選出</p><p style="margin:8px 0 0">Hot 100 93位。アルバム『After the Gold Rush』収録のオリジナル録音を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/After_the_Gold_Rush" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Melanie — 「Lay Down」<span style="color:var(--accent);font-size:13px"> [3:49]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル選出</p><p style="margin:8px 0 0">Hot 100 6位。シングル版3:49のオリジナル録音を採用（再録音版・ロング版は使っていない）。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Candles_in_the_Rain" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Dave Mason — 「Only You Know and I Know」<span style="color:var(--accent);font-size:13px"> [4:07]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル選出</p><p style="margin:8px 0 0">Hot 100 42位。アルバム『Alone Together』収録のオリジナル録音を採用。YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Alone_Together_(Dave_Mason_album)" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>選出ルールと注記</h2>
+<h3>シングル中心ルール（1970年代）と20曲超え例外</h3>
+<p>売れた／歴史的に貴重なアルバムからは2曲、シングルは1曲。今回はS級過多のゲートを経て、Hiroの決定で20曲上限を超え、Paul McCartneyとJohn Lennonを追加してアルバム10枚×2曲＋シングル4曲＝24曲とした（今回限りの例外）。Spotifyではアルバム曲は選出アルバムの収録版（リマスター収録版を含む）、シングル曲はシングル版／オリジナル録音を正解とした。「Cecilia」はSingle Mix、「Lay Down」はシングル版3:49のオリジナル録音（再録音版・ロング版は不使用）、Cat StevensはRemastered 2020収録版で2020年の再録音盤『Tea for the Tillerman²』は使っていない。</p>
+<h3>バラード規定</h3>
+<p>SSW棚はバラード可、全体で2割を超えない選曲が原則。今回は「Your Song」「Father and Son」「Fire and Rain」「The Circle Game」「Maybe I'm Amazed」の5曲で5/24曲＝約21%。20曲超え例外に伴い2割をわずかに超えるがHiro承認済み。あふれたバラード名曲（Bread「Make It with You」、Simon &amp; Garfunkel「Bridge Over Troubled Water」、Gordon Lightfoot「If You Could Read My Mind」等）はYEARS &amp; HITSで救う前提とした。</p>
+<h3>人気指標について</h3>
+<p>当時のチャート順位を第一証拠とし、YouTube公式動画の公開再生回数は全曲未確認と明記して数字を推測で埋めていない。曲長はSpotify収録版の実長で、原盤／シングル版と数秒差のある曲がある。</p></section>
+<section><h2>最終TSV</h2><pre>GENRE	ARTIST	ALBUM	TRACK
+WEST COAST AOR &amp; SINGER-SONGWRITER	Crosby, Stills, Nash &amp; Young	Déjà Vu	Woodstock
+WEST COAST AOR &amp; SINGER-SONGWRITER	Crosby, Stills, Nash &amp; Young	Déjà Vu	Teach Your Children
+WEST COAST AOR &amp; SINGER-SONGWRITER	George Harrison	All Things Must Pass	My Sweet Lord
+WEST COAST AOR &amp; SINGER-SONGWRITER	George Harrison	All Things Must Pass	What Is Life
+WEST COAST AOR &amp; SINGER-SONGWRITER	Elton John	Elton John	Your Song
+WEST COAST AOR &amp; SINGER-SONGWRITER	Elton John	Elton John	Take Me to the Pilot
+WEST COAST AOR &amp; SINGER-SONGWRITER	Cat Stevens	Tea for the Tillerman	Wild World
+WEST COAST AOR &amp; SINGER-SONGWRITER	Cat Stevens	Tea for the Tillerman	Father and Son
+WEST COAST AOR &amp; SINGER-SONGWRITER	James Taylor	Sweet Baby James	Fire and Rain
+WEST COAST AOR &amp; SINGER-SONGWRITER	James Taylor	Sweet Baby James	Country Road
+WEST COAST AOR &amp; SINGER-SONGWRITER	Van Morrison	Moondance	Moondance
+WEST COAST AOR &amp; SINGER-SONGWRITER	Van Morrison	Moondance	Come Running
+WEST COAST AOR &amp; SINGER-SONGWRITER	Stephen Stills	Stephen Stills	Love the One You&#x27;re With
+WEST COAST AOR &amp; SINGER-SONGWRITER	Stephen Stills	Stephen Stills	Sit Yourself Down
+WEST COAST AOR &amp; SINGER-SONGWRITER	Joni Mitchell	Ladies of the Canyon	Big Yellow Taxi
+WEST COAST AOR &amp; SINGER-SONGWRITER	Joni Mitchell	Ladies of the Canyon	The Circle Game
+WEST COAST AOR &amp; SINGER-SONGWRITER	Paul McCartney	McCartney	Maybe I&#x27;m Amazed
+WEST COAST AOR &amp; SINGER-SONGWRITER	Paul McCartney	McCartney	That Would Be Something
+WEST COAST AOR &amp; SINGER-SONGWRITER	John Lennon	John Lennon/Plastic Ono Band	Mother
+WEST COAST AOR &amp; SINGER-SONGWRITER	John Lennon	John Lennon/Plastic Ono Band	Isolation
+WEST COAST AOR &amp; SINGER-SONGWRITER	Simon &amp; Garfunkel	Cecilia (single)	Cecilia
+WEST COAST AOR &amp; SINGER-SONGWRITER	Neil Young	When You Dance I Can Really Love (single)	When You Dance I Can Really Love
+WEST COAST AOR &amp; SINGER-SONGWRITER	Melanie	Lay Down (single)	Lay Down
+WEST COAST AOR &amp; SINGER-SONGWRITER	Dave Mason	Only You Know and I Know (single)	Only You Know and I Know</pre></section>
+
+</div>
+</body>
+</html>
