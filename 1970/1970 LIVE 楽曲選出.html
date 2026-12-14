@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 LIVE 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">LIVE</span></h1>
+  <p class="lead">最終<strong>アルバム10枚×2曲＝20曲</strong>（バラード1曲＝5%）。LIVE特別枠として初発売年1970年のライヴ盤のみから選出し、チャート実績を第一証拠とした。YouTube再生回数は全曲未確認と明記。</p>
+</header>
+<section><h2>選出曲一覧（20曲）</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Who — 「Summertime Blues」<span style="color:var(--accent);font-size:13px"> [3:22]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Live at Leeds』</p><p style="margin:8px 0 0">US 4位のアルバム。Expanded Edition収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_at_Leeds" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Who — 「My Generation」<span style="color:var(--accent);font-size:13px"> [15:46]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Live at Leeds』</p><p style="margin:8px 0 0">Expanded Editionのメドレー表記・長尺版を採用（原盤は14:27）。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_at_Leeds" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Rolling Stones — 「Midnight Rambler」<span style="color:var(--accent);font-size:13px"> [9:04]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Get Yer Ya-Ya's Out!』</p><p style="margin:8px 0 0">UK 1位（ライヴ盤史上初）・US 6位。オーバーダブなし曲。Remastered盤収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Get_Yer_Ya-Ya's_Out!" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Rolling Stones — 「Sympathy for the Devil」<span style="color:var(--accent);font-size:13px"> [6:51]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Get Yer Ya-Ya's Out!』</p><p style="margin:8px 0 0">オーバーダブなし曲。Remastered盤収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Get_Yer_Ya-Ya's_Out!" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jimi Hendrix — 「Machine Gun」<span style="color:var(--accent);font-size:13px"> [12:39]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Band of Gypsys』</p><p style="margin:8px 0 0">US 5位・UK 6位。反戦色が強い＝政治色明示。この盤の核のためHiro判断で採用。50th Anniversary盤収録版。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://hypersongs.com/library/jimi-hendrix/album/band-of-gypsys" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jimi Hendrix — 「Message of Love」<span style="color:var(--accent);font-size:13px"> [5:23]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Band of Gypsys』</p><p style="margin:8px 0 0">Spotify表記は「Message To Love」。50th Anniversary盤収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://hypersongs.com/library/jimi-hendrix/album/band-of-gypsys" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Doors — 「When the Music's Over」<span style="color:var(--accent);font-size:13px"> [16:16]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Absolutely Live』</p><p style="margin:8px 0 0">US 8位。Morrison存命中の唯一の公式ライヴ盤。Spotify収録版は原盤表記より長尺。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Absolutely_Live_(The_Doors_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Doors — 「Soul Kitchen」<span style="color:var(--accent);font-size:13px"> [7:15]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Absolutely Live』</p><p style="margin:8px 0 0">複数公演の編集（編集程度は未確定）。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Absolutely_Live_(The_Doors_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Grand Funk Railroad — 「Inside Looking Out」<span style="color:var(--accent);font-size:13px"> [13:42]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Live Album』</p><p style="margin:8px 0 0">US 5位・UK 29位。2002 Remaster収録版（原盤表記より長尺）。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_Album_(Grand_Funk_Railroad_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Grand Funk Railroad — 「Are You Ready?」<span style="color:var(--accent);font-size:13px"> [3:38]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Live Album』</p><p style="margin:8px 0 0">2002 Remaster収録版を採用。「Heartbreaker」はバラード寄りのため回避。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_Album_(Grand_Funk_Railroad_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Joe Cocker — 「The Letter」<span style="color:var(--accent);font-size:13px"> [4:46]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Mad Dogs &amp; Englishmen』</p><p style="margin:8px 0 0">US 2位・UK 16位。シングル版はスタジオ録音のため、アルバム収録のライヴ版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Mad_Dogs_%26_Englishmen_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Joe Cocker — 「Cry Me a River」<span style="color:var(--accent);font-size:13px"> [4:00]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Mad Dogs &amp; Englishmen』</p><p style="margin:8px 0 0">バラード判定（トーチソング、高速アレンジ）。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Mad_Dogs_%26_Englishmen_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Delaney &amp; Bonnie &amp; Friends — 「Coming Home」<span style="color:var(--accent);font-size:13px"> [6:52]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『On Tour with Eric Clapton』</p><p style="margin:8px 0 0">US 29位・UK 39位。Spotify表記は「Comin' Home」。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/On_Tour_with_Eric_Clapton" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Delaney &amp; Bonnie &amp; Friends — 「Things Get Better」<span style="color:var(--accent);font-size:13px"> [4:18]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『On Tour with Eric Clapton』</p><p style="margin:8px 0 0">「Only You Know and I Know」は既出シングルと重複するため回避。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/On_Tour_with_Eric_Clapton" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Steppenwolf — 「Born to Be Wild」<span style="color:var(--accent);font-size:13px"> [5:42]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Steppenwolf Live』</p><p style="margin:8px 0 0">US 6/7位（資料差）・UK 15位。スタジオ混入曲を避けた純ライヴ曲。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Steppenwolf_Live" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Steppenwolf — 「Magic Carpet Ride」<span style="color:var(--accent);font-size:13px"> [4:15]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Steppenwolf Live』</p><p style="margin:8px 0 0">スタジオ混入曲を避けた純ライヴ曲。政治曲「Monster」「Draft Resister」は回避。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Steppenwolf_Live" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Iron Butterfly — 「In-A-Gadda-Da-Vida」<span style="color:var(--accent);font-size:13px"> [18:50]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Live』</p><p style="margin:8px 0 0">US 20位。20分未満だが突出して長い。Hiro判断で採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_(Iron_Butterfly_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Iron Butterfly — 「In the Time of Our Lives」<span style="color:var(--accent);font-size:13px"> [4:41]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Live』</p><p style="margin:8px 0 0">原盤尺は資料差があり、Spotify収録版の実長を記載。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_(Iron_Butterfly_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cream — 「N.S.U.」<span style="color:var(--accent);font-size:13px"> [10:12]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Live Cream』</p><p style="margin:8px 0 0">UK 4位・US 15位。スタジオ曲「Lawdy Mama」を避けた選曲。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_Cream" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cream — 「Sleepy Time Time」<span style="color:var(--accent);font-size:13px"> [6:50]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Live Cream』</p><p style="margin:8px 0 0">1968年録音・解散後発売。アルバム収録版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_Cream" target="_blank" rel="noopener">出典1</a></p></article></section>
+<section><h2>選出ルールと注記</h2>
+<h3>LIVE枠ルール</h3>
+<p>ライヴ盤専用、完全アルバム単位、各2曲。最低枚数の縛りはなく（1枚でも可、なければ選出なし）、歴史的重要性は2ソース以上の裏付けを必須とした。発売年は録音年ではなく初発売年で判定し、Deep Purple『Concerto for Group and Orchestra』は初発売1969年12月のため1969年側として除外した。ベスト盤・コンピ盤は対象外。Elvis Presley『On Stage』とJames Brown『Sex Machine』は歴史的重要性ではS級だが、ポップ／ソウル側の境界としてHiro判断で足さなかった。VA形式の『Woodstock』、スプリット盤、半分ライヴ盤も除外した。</p>
+<h3>音源の版について</h3>
+<p>全曲、選出ライヴ盤の収録版を採用した。Joe Cocker「The Letter」はシングル版がスタジオ録音のためアルバム収録のライヴ版を必須とした。Steppenwolf『Steppenwolf Live』とCream『Live Cream』はスタジオ混入曲があるが、選曲で回避して純ライヴ曲のみを採用した。The Rolling Stonesの2曲はオーバーダブなし曲を選んだ。拡張版・リマスター盤収録のため原盤表記と尺が異なる曲（The Who「My Generation」、The Doors「When the Music's Over」、Grand Funk Railroad「Inside Looking Out」など）は、Spotify収録版の実長を記載した。</p>
+<h3>バラード規定と政治色</h3>
+<p>バラードはJoe Cocker「Cry Me a River」の1曲で<strong>1/20曲＝5%</strong>。Jimi Hendrix「Machine Gun」は反戦色が強い曲として明示し、この盤の核であるためHiro判断で採用した。Iron Butterfly「In-A-Gadda-Da-Vida」はSpotify収録版18:50で20分未満だが突出して長く、明示したうえで採用した。</p>
+<h3>人気指標について</h3>
+<p>当時のチャート順位を第一証拠とし、YouTube公式動画の公開再生回数は全曲未確認と明記して数字を推測で埋めていない。曲長はSpotify収録版の実長。</p></section>
+<section><h2>最終TSV</h2><pre>GENRE	ARTIST	ALBUM	TRACK
+LIVE	The Who	Live at Leeds	Summertime Blues
+LIVE	The Who	Live at Leeds	My Generation
+LIVE	The Rolling Stones	Get Yer Ya-Ya's Out!	Midnight Rambler
+LIVE	The Rolling Stones	Get Yer Ya-Ya's Out!	Sympathy for the Devil
+LIVE	Jimi Hendrix	Band of Gypsys	Machine Gun
+LIVE	Jimi Hendrix	Band of Gypsys	Message of Love
+LIVE	The Doors	Absolutely Live	When the Music's Over
+LIVE	The Doors	Absolutely Live	Soul Kitchen
+LIVE	Grand Funk Railroad	Live Album	Inside Looking Out
+LIVE	Grand Funk Railroad	Live Album	Are You Ready?
+LIVE	Joe Cocker	Mad Dogs &amp; Englishmen	The Letter
+LIVE	Joe Cocker	Mad Dogs &amp; Englishmen	Cry Me a River
+LIVE	Delaney &amp; Bonnie &amp; Friends	On Tour with Eric Clapton	Coming Home
+LIVE	Delaney &amp; Bonnie &amp; Friends	On Tour with Eric Clapton	Things Get Better
+LIVE	Steppenwolf	Steppenwolf Live	Born to Be Wild
+LIVE	Steppenwolf	Steppenwolf Live	Magic Carpet Ride
+LIVE	Iron Butterfly	Live	In-A-Gadda-Da-Vida
+LIVE	Iron Butterfly	Live	In the Time of Our Lives
+LIVE	Cream	Live Cream	N.S.U.
+LIVE	Cream	Live Cream	Sleepy Time Time
+</pre></section>
+<footer>出典は各アルバム2ソース以上（候補一覧ページ参照）。YouTube再生回数は全曲未確認。</footer>
+</div>
+</body>
+</html>
