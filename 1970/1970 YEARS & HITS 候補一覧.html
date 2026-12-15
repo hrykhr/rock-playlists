@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1970 YEARS &amp; HITS 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1970</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">YEARS &amp; HITS</span></h1>
+  <p class="lead">1970年最後の枠。完全シングル中心<strong>25曲</strong>（Hiro決定で20曲から拡大）。1970年を象徴する／世界的に売れた・話題になった曲を、ジャンル分けなし・ポップ枠上限なしで選出。既出7ジャンル141曲との重複は除外（Kinks「Lola」、Dave Edmunds「I Hear You Knockin'」はBRITISH棚選出済みで使用不可）。人気指標は当時チャート中心、YouTube再生回数は全曲未確認。候補プール約55曲から、救済前提・ロック中心のバランス・バラード割合で絞った。</p>
+</header>
+<section><h2>選出の流れ — 概要</h2>
+<p>年間チャートの核を押さえた構成。Billboard Year-End Hot 100 1970は1位「Bridge Over Troubled Water」、2位「Close to You」、6位「Ain't No Mountain High Enough」、7位「I'll Be There」、10位「Band of Gold」を採用。UK年間ベストセラーは1位「In the Summertime」、2位「The Wonder of You」、3位「Band of Gold」、4位「Spirit in the Sky」、5位「Bridge Over Troubled Water」、9位「Yellow River」、10位「The Tears of a Clown」、11位「Love Grows」を採用。SSW棚からあふれたバラード名曲（Bread「Make It with You」、Bridge Over Troubled Water表題曲、Gordon Lightfoot「If You Could Read My Mind」）の救済が前提。日本の曲は従来YEARLY通り対象外（洋楽中心）。</p>
+<p>バラードは厳密判定4曲＝16%（Bridge Over Troubled Water／If You Could Read My Mind／I'll Be There／The Wonder of You）。境界のソフト・バラード寄り2曲（Make It with You／Close to You）まで数えると6曲＝24%で2割目安を超過するが、救済枠の性格上Hiroの了承で許容。内訳目安はロック／ロック寄り13曲、ソウル／ポップ7曲、SSW・バラード救済5曲（重なりあり）。</p>
+<p>境界例2曲を採用：Norman Greenbaum「Spirit in the Sky」（1969年12月発売・1970年ピーク・UK年間4位）とSmokey Robinson &amp; the Miracles「The Tears of a Clown」（1967年初出・1970年初シングル化で英米1位）。政治色の強いEdwin Starr「War」、The Temptations「Ball of Confusion」、CSNY「Ohio」は実績S級だが除外。Beatles「The Long and Winding Road」はHiro判断で外した。</p>
+</section>
+<section><h2>最終選出 — S確定（シングル25曲）</h2>
+<article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Simon &amp; Garfunkel — 「Bridge Over Troubled Water」<span style="color:var(--accent);font-size:13px"> [4:56]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年1月 ／ US 1位6週／UK 1位3週</p><p style="margin:8px 0 0">Billboard年間US 1位。SSW棚からあふれたバラード名曲の救済。バラード。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.OfficialCharts.com/songs/simon-and-garfunkel-bridge-over-troubled-water/" target="_blank" rel="noopener">出典1</a> ／ <a href="https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1970" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Carpenters — 「(They Long to Be) Close to You」<span style="color:var(--accent);font-size:13px"> [3:42]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年5月14日 ／ US 1位4週／UK 6位</p><p style="margin:8px 0 0">Billboard年間US 2位。ポップ寄りのためYEARLYで救済。ソフト・バラード境界。シングル尺の版を採用（アルバム版は約4:33）。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/(They_Long_to_Be)_Close_to_You" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.udiscovermusic.com/stories/carpenters-close-to-you-song/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Bread — 「Make It with You」<span style="color:var(--accent);font-size:13px"> [3:18]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年6月頃（月は表記揺れ） ／ US 1位／UK 5位</p><p style="margin:8px 0 0">SSW棚救済の本命。West Coast AORの原型。ソフト・バラード境界。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.rhino.com/article/june-1970-bread-release-make-it-with-you" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.officialcharts.com/search/singles/Make%20It%20With%20You" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Gordon Lightfoot — 「If You Could Read My Mind」<span style="color:var(--accent);font-size:13px"> [3:48]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年12月 ／ US 5位（1971年2月ピーク）／UK 30位</p><p style="margin:8px 0 0">SSW棚救済。年末発売でチャート・ピークは1971年。バラード。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/If_You_Could_Read_My_Mind" target="_blank" rel="noopener">出典1</a> ／ <a href="http://www.thecanadianencyclopedia.ca/en/article/gordon-lightfoot-emc/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elvis Presley — 「The Wonder of You」<span style="color:var(--accent);font-size:13px"> [2:34]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年4月20日 ／ US 9位／UK 1位6週</p><p style="margin:8px 0 0">UK年間2位。原盤はライヴ録音のためライヴ版を採用。バラード。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Wonder_of_You" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.officialcharts.com/search/The%20Wonder%20Of%20You/?artists=0&albums=0&films=0" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jackson 5 — 「ABC」<span style="color:var(--accent);font-size:13px"> [2:57]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年2月24日 ／ US 1位2週／UK 8位</p><p style="margin:8px 0 0">Motown現象の象徴。シングル尺のオリジナル録音を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/ABC_(The_Jackson_5_song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://elpee.jp/single/ABC/The%20Jackson%205/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jackson 5 — 「I'll Be There」<span style="color:var(--accent);font-size:13px"> [3:57]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年8月28日 ／ US 1位5週／UK 4位</p><p style="margin:8px 0 0">Billboard年間US 7位。バラード。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/I'll_Be_There_(Jackson_5_song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://elpee.jp/single/I%27ll%20Be%20There/The%20Jackson%205/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Diana Ross — 「Ain't No Mountain High Enough」<span style="color:var(--accent);font-size:13px"> [3:34]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年7月 ／ US 1位3週／UK 6位</p><p style="margin:8px 0 0">Billboard年間US 6位。アルバム版6:18ではなくシングル編集版（Edit表記）を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ain%27t_No_Mountain_High_Enough" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.officialcharts.com/charts/uk-top-40-singles-chart/19701018/750140/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Freda Payne — 「Band of Gold」<span style="color:var(--accent);font-size:13px"> [2:58]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年2月頃（月は表記揺れ） ／ US 3位／UK 1位6週</p><p style="margin:8px 0 0">年間US 10位・UK年間3位。Single Mixを採用。再録音版は回避。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Band_of_Gold_(Freda_Payne_song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.officialcharts.com/charts/uk-top-40-singles-chart/19701018/750140/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Smokey Robinson &amp; the Miracles — 「The Tears of a Clown」<span style="color:var(--accent);font-size:13px"> [3:02]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 シングル1970年7月UK・9月US（初出1967年アルバム） ／ US 1位／UK 1位</p><p style="margin:8px 0 0">境界例：1967年初出だが1970年に初シングル化され英米1位。シングル年基準で採用（Hiro了承）。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Tears_of_a_Clown" target="_blank" rel="noopener">出典1</a> ／ <a href="https://trax5000.com/tracks/1970-0014" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Aretha Franklin — 「Don't Play That Song」<span style="color:var(--accent);font-size:13px"> [3:02]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年（月未確定） ／ US 11位（R&amp;B 1位）／UK 13位</p><p style="margin:8px 0 0">Aretha救済枠。オリジナル録音を採用（オーケストラ共演版は回避）。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Spirit_in_the_Dark" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.officialcharts.com/artist/12994/aretha-franklin/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Mungo Jerry — 「In the Summertime」<span style="color:var(--accent);font-size:13px"> [3:31]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年5月頃 ／ US 3位／UK 1位7週</p><p style="margin:8px 0 0">UK年間1位。BRITISH棚のYEARSプールから救済。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/In_the_Summertime_(Mungo_Jerry_song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://faroutmagazine.co.uk/summer-classic-that-spent-seven-weeks-at-number-one-in-1970/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Christie — 「Yellow River」<span style="color:var(--accent);font-size:13px"> [2:45]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年4月23日 ／ US 23位／UK 1位</p><p style="margin:8px 0 0">UK年間9位。戦争帰還テーマで、米国ではベトナム反戦文脈で受容された点のみ明示。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Yellow_River_(song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.officialcharts.com/artist/14027/Christie/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Edison Lighthouse — 「Love Grows (Where My Rosemary Goes)」<span style="color:var(--accent);font-size:13px"> [2:54]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年1月9日 ／ US 5位／UK 1位5週</p><p style="margin:8px 0 0">1970年代最初の新UK 1位。オリジナル録音を採用。再録音版・ライヴ版は回避。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Love_Grows_(Where_My_Rosemary_Goes)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.classicrockhistory.com/top-10-edison-lighthouse-songs/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Norman Greenbaum — 「Spirit in the Sky」<span style="color:var(--accent);font-size:13px"> [4:02]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1969年12月（1970年ピーク） ／ US 3位／UK 1位</p><p style="margin:8px 0 0">境界例：1969年12月発売・1970年チャート・ピーク、UK年間4位。1970年を象徴する曲として採用（Hiro了承）。Remastered 2023収録のオリジナル録音。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/spirit_in_the_sky" target="_blank" rel="noopener">出典1</a> ／ <a href="https://parade.com/entertainment/1970-hit-by-norman-greenbaum-never-a-no-1-on-billboard-ranked-among-greatest-songs-of-all-time" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Van Morrison — 「Domino」<span style="color:var(--accent);font-size:13px"> [3:08]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年10〜11月 ／ US 9位／UK圏外（未確認）</p><p style="margin:8px 0 0">SSW棚落選からの救済。DominoのUK最高位はチャート入り記録が見つからず未確認。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Domino_(Van_Morrison_song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://classicbands.com/vanmorrison.html" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Creedence Clearwater Revival — 「Up Around the Bend」<span style="color:var(--accent);font-size:13px"> [2:41]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年4月 ／ US 4位／UK 3位</p><p style="margin:8px 0 0">ROOTY棚選出2曲とは別曲。重複除外を満たす。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Up_Around_the_Bend" target="_blank" rel="noopener">出典1</a> ／ <a href="https://parade.com/entertainment/1970-feel-good-rock-classic-became-beloved-road-trip-anthem-ccr" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Guess Who — 「Share the Land」<span style="color:var(--accent);font-size:13px"> [3:53]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年9月 ／ US 10位／UK未入賞</p><p style="margin:8px 0 0">ARENA棚で落とした同名アルバムの表題曲をシングルとして救済。反戦・共同体の含みは弱い。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Share_the_Land_(song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://classicsongoftheday.com/tag/guess-who/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Three Dog Night — 「Mama Told Me (Not to Come)」<span style="color:var(--accent);font-size:13px"> [3:18]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年5月 ／ US 1位2週／UK 3位</p><p style="margin:8px 0 0">Billboard年間US 11位。Randy Newman作。Single Version表記の版を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Mama_Told_Me_Not_To_Come" target="_blank" rel="noopener">出典1</a> ／ <a href="https://slicethelife.com/2020/06/01/every-billboard-hot-100-single-1970-254-mama-told-me-not-to-come-three-dog-night/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Neil Diamond — 「Cracklin' Rosie」<span style="color:var(--accent);font-size:13px"> [2:59]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年7月30日頃 ／ US 1位／UK 3位</p><p style="margin:8px 0 0">初の全米1位。Single Versionを採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Cracklin%27_Rosie" target="_blank" rel="noopener">出典1</a> ／ <a href="https://classicsongoftheday.com/cracklin-rosie-neil-diamond/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Sugarloaf — 「Green-Eyed Lady」<span style="color:var(--accent);font-size:13px"> [3:38]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年8月頃（月は表記揺れ） ／ US 3位／UK未確認</p><p style="margin:8px 0 0">アルバム版6:49ではなくシングル編集版を採用（コンピレーション収録のオリジナル録音。再録音版は回避）。UK最高位は未確認。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Green-Eyed_Lady" target="_blank" rel="noopener">出典1</a> ／ <a href="https://bestclassicbands.com/sugarloaf-green-eyed-lady-jerry-corbetta-obituary-9-18-16/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Ides of March — 「Vehicle」<span style="color:var(--accent);font-size:13px"> [2:57]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年3月 ／ US 2位／UK 31位</p><p style="margin:8px 0 0">ブラスロック大ヒット。ARENA棚の例外候補だった曲を救済。Single Version; Remasteredを採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Vehicle_(song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://parade.com/entertainment/1970-rock-song-with-19-year-old-singer-from-a-chicago-suburb-became-a-career-defining-hit" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Blood, Sweat &amp; Tears — 「Hi-De-Ho」<span style="color:var(--accent);font-size:13px"> [3:58]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年8月 ／ US 14位</p><p style="margin:8px 0 0">Carole King作、ジャズロック。アルバム版4:27ではなくSingle Version（Hi-De-Ho That Old Sweet Roll表記）を採用。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Blood,_Sweat_&_Tears_3" target="_blank" rel="noopener">出典1</a> ／ <a href="https://classicsongoftheday.com/hi-de-ho-that-old-sweet-roll-blood-sweat-tears/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Eric Clapton — 「After Midnight」<span style="color:var(--accent);font-size:13px"> [2:51]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年10月 ／ US 18位</p><p style="margin:8px 0 0">ソロ初シングル。オリジナル録音を採用（ライヴ版は回避）。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/After_Midnight_(J._J._Cale_song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://slicethelife.com/2020/10/28/every-billboard-hot-100-single-1970-513-after-midnight-eric-clapton/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Canned Heat — 「Let's Work Together」<span style="color:var(--accent);font-size:13px"> [2:50]</span></h3><p style="margin:0;color:var(--muted);font-size:13px">シングル発売 1970年1月UK・8月US ／ US 26位／UK 2位</p><p style="margin:8px 0 0">ブルースロック補強。シングル尺の版を採用（アルバム版は約3:13）。 YouTube公式再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Let%27s_Stick_Together_(song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://www.songswithearlierhistories.com/lets-work-together/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>落としたS級・境界候補と理由</h2>
+<article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Beatles「The Long and Winding Road」</h3><p style="margin:0;color:var(--muted);font-size:13px">1970年5月USシングル、US 1位2週、バラード</p><p style="margin:8px 0 0">Beatles最後のUS 1位だが、BRITISH棚で既に3曲選出済みでバラード割合も重いため、Hiro判断で外した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Long_and_Winding_Road" target="_blank" rel="noopener">出典1</a> ／ <a href="https://parade.com/entertainment/legendary-60s-rock-band-scored-its-final-no-1-hit-56-years-ago-setting-multiple-records" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Edwin Starr「War」</h3><p style="margin:0;color:var(--muted);font-size:13px">US 1位3週／UK 3位、Billboard年間US 5位</p><p style="margin:8px 0 0">実績はS級だが明確な反戦メッセージのため、政治色を避ける方針で除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/War_(Edwin_Starr_song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://bestclassicbands.com/edwin-starr-war-25-miles-2-10-20/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Temptations「Ball of Confusion」</h3><p style="margin:0;color:var(--muted);font-size:13px">US 3位／UK 7位</p><p style="margin:8px 0 0">社会批判の列挙で政治色が強いため除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ball_of_Confusion" target="_blank" rel="noopener">出典1</a> ／ <a href="https://classicsongoftheday.com/ball-of-confusion-thats-what-the-world-is-today-the-temptations/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">CSNY「Ohio」</h3><p style="margin:0;color:var(--muted);font-size:13px">US 14位</p><p style="margin:8px 0 0">ケント州立大銃撃事件への直接的抗議曲。歴史的重要性は最上級だが、政治的メッセージの強い曲を好まないHiroの方針に正面から触れるため除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Ohio_(Crosby,_Stills,_Nash_%26_Young_song)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://bestclassicbands.com/csny-ohio-kent-state-5-4-17/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jackson 5「The Love You Save」</h3><p style="margin:0;color:var(--muted);font-size:13px">US 1位2週／UK 7位</p><p style="margin:8px 0 0">実績S級だが、Jackson 5が3曲になるため調整で落選。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Carpenters「We've Only Just Begun」</h3><p style="margin:0;color:var(--muted);font-size:13px">US 2位、バラード</p><p style="margin:8px 0 0">「Close to You」と同型バラードで重複感があるため落選。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jimi Hendrix「Voodoo Child (Slight Return)」</h3><p style="margin:0;color:var(--muted);font-size:13px">UK 1位、1970年10月死後シングル</p><p style="margin:8px 0 0">初出は1968年アルバム曲。初発売年厳守の観点で除外。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Voodoo_Child_(Slight_Return)" target="_blank" rel="noopener">出典1</a> ／ <a href="https://ukmusicarchive.com/artist/jimi-hendrix-experience/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Sly &amp; the Family Stone「Thank You (Falettinme Be Mice Elf Agin)」</h3><p style="margin:0;color:var(--muted);font-size:13px">1969年12月発売、US 1位</p><p style="margin:8px 0 0">Spirit in the Skyと同じ境界例だが、ファンク枠の比率調整で落選。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">B.J. Thomas「Raindrops Keep Fallin' on My Head」／Shocking Blue「Venus」</h3><p style="margin:0;color:var(--muted);font-size:13px">1969年10月／1969年7月発売、ともにUS 1位</p><p style="margin:8px 0 0">1969年発売で境界が遠く、原則除外（RaindropsはBillboard年間US 4位）。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Hotlegs「Neanderthal Man」</h3><p style="margin:0;color:var(--muted);font-size:13px">UK 2位／US 22位</p><p style="margin:8px 0 0">ノヴェルティ色と4:19の長尺で落選。BRITISH棚のYEARSプール候補だった。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elvis Presley「Kentucky Rain」</h3><p style="margin:0;color:var(--muted);font-size:13px">US 16位／UK 21位、バラード寄り</p><p style="margin:8px 0 0">「The Wonder of You」に実績で劣るため落選。ROOTY棚からの救済候補だった。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cat Stevens「Lady D'Arbanville」／Clarence Carter「Patches」／The 5th Dimension「One Less Bell to Answer」／Ray Stevens「Everything Is Beautiful」</h3><p style="margin:0;color:var(--muted);font-size:13px">UK 8位／US 4位・UK 2位／US 2位／US 1位</p><p style="margin:8px 0 0">いずれもバラード（Ray Stevensは寛容メッセージ）で、バラード割合のため落選。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">R. Dean Taylor「Indiana Wants Me」／Chairmen of the Board「Give Me Just a Little More Time」／The Delfonics「Didn't I」</h3><p style="margin:0;color:var(--muted);font-size:13px">US 5位・UK 2位／US 3位・UK 3位／US 10位</p><p style="margin:8px 0 0">ソウル／ポップ比率調整で落選。</p></article></section>
+<section><h2>A級・除外・対象外</h2>
+<p>年ズレ：Neil Diamond「Holly Holy」（1969年10月）、The Band「Up on Cripple Creek」（1969年11月）、Melanie「Brand New Key」（1971年10月）、CCR「Have You Ever Seen the Rain」（1970年12月29日説／1971年1月説、チャート入り1971年のため1971年枠が安全）、Bob Dylan「If Not for You」（1970年はアルバム曲、シングルは1971年欧州のみ）。</p>
+<p>実績不足：Laura Nyro「Up on the Roof」（US 92位）、Elton John「Border Song」（US 92位）、Traffic「Empty Pages」（US 74位）、Mountain「For Yasgur's Farm」（107位）、The Byrds「Chestnut Mare」（US 121位、UK 19位は1971年）、Anne Murray「Snowbird」（US 8位だが次点）、Glen Campbell「It's Only Make Believe」（US 10位、カバー）、The Four Tops「Still Water (Love)」（US 11位）、Bobby Bloom「Montego Bay」（US 8位／UK 3位、一発屋色）、The Equals「Black Skin Blue Eyed Boys」（UK 9位、人種テーマ明示）、Christie「San Bernadino」（UK 7位、Yellow Riverと重複）。</p>
+<p>絶対除外（ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ）は本枠でも維持。曲長2分以下は除外。未確認事項：発売月の表記揺れ（Make It with You、Domino、Band of Gold、Don't Play That Song、Green-Eyed Lady。ただし年は全て1970年で一致。Spirit in the SkyとThe Tears of a Clownは境界例として明記）、DominoとGreen-Eyed LadyのUK最高位。</p>
+</section>
+<footer>出典は各曲2ソース以上。シングル発売年とチャート実績で裏付け済み（境界例2曲は本文に明記）。YouTube再生回数は全曲未確認。</footer>
+</div>
+</body>
+</html>
