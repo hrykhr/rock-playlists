@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1971 ARENA ROCK / STADIUM ANTHEMS 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1971</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">ARENA ROCK / STADIUM ANTHEMS</span></h1>
+  <p class="lead">候補を検証し、Hiroの判断で推薦案通り<strong>アルバム9枚＋曲のみ例外2曲＝20曲</strong>で確定した。バラード10%。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>1971年 ARENA ROCK / STADIUM ANTHEMS はアルバム単位棚。各アルバム2曲、シングルヒットがアルバム未収録等の場合は曲のみ例外最大3曲（アルバム枚数外）、合計14〜20曲、同一アーティスト複数可、バラードは同一アルバム2曲とも不可・1ジャンル2割以下、2分以下除外。絶対除外（ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ）に該当する候補はなかった。</p>
+<p>Hiroの判断で推薦案通り<strong>アルバム9枚＋曲のみ例外2曲＝20曲、バラード2/20＝10%</strong>で確定（An Old Fashioned Love Song はバラード境界、Sour Suite は厳密バラード）。「Won't Get Fooled Again」は政治色中（革命・権力への懐疑）と明記して採用。Grand Funk の反戦・環境曲、James Gang「White Man, Black Man」、Three Dog Night「The Family of Man」は外した。</p>
+<p>曲のみ例外2曲：The Who「Let's See Action」（1971年10月15日非アルバム・シングル、UK16位）、The Guess Who「Albert Flasher」（1971年 non-LP single、US29位）。Who と Guess Who はアルバム2曲＋例外1曲で各3曲になる。</p></section>
+<section><h2>最終選出 — アルバム9枚</h2>
+<article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Who『Who's Next』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年8月。UK1位・US4位。Hard rock/arena rock。HARD棚から規模・合唱性でARENA棚へ振り分け。選出曲：Baba O'Riley／Won't Get Fooled Again（政治色中＝革命・権力への懐疑、明記して採用）</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Who%27s_Next" target="_blank" rel="noopener">出典1</a> <a href="https://www.thewho.com/music/whos-next/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Grand Funk Railroad『E Pluribus Funk』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年11月15日。US5位・Platinum。選出曲：Footstompin' Music／Upsetter。反戦・環境曲2曲は外した</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.udiscovermusic.com/stories/grand-funk-railroad-e-pluribus-funk-album/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Grand_Funk_Railroad_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Santana『Santana III』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年9月24日。US1位5週・UK6位。Latin rock境界。選出曲：Everybody's Everything／No One to Depend On</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Santana_(1971_album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Santana_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Doors『L.A. Woman』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年4月19日。US9位・UK28位。Blues rock境界。選出曲：L.A. Woman／Love Her Madly。Riders on the Storm はYEARS &amp; HITS救済候補</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/L.A._Woman" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/The_Doors_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Chicago『Chicago III』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年1月11日。US2位・UK9位。Jazz rock境界・ホーン系。選出曲：Free／Lowdown</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Chicago_III" target="_blank" rel="noopener">出典1</a> <a href="https://www.rhino.com/article/january-1971-chicago-release-chicago-iii" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Three Dog Night『Harmony』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年9月30日。US8位・Gold。選出曲：Never Been to Spain／An Old Fashioned Love Song（バラード境界）</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Harmony_(Three_Dog_Night_album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Three_Dog_Night_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rare Earth『One World』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年6月2日。US28位・Gold。Funk/soul rock。選出曲：I Just Want to Celebrate／What'd I Say（Ray Charlesカバー）。Hey Big Brother は本作未収録</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/One_World_(Rare_Earth_album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/I_Just_Want_to_Celebrate" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Gang『Thirds』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年4月。US27位・Gold。Hard rock。選出曲：Walk Away／Midnight Man。White Man, Black Man は社会色のため外した</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Thirds_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://jazzrocksoul.com/artists/james-gang/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Guess Who『So Long, Bannatyne』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年7月19日。US52位・カナダ10位。選出曲：Rain Dance／Sour Suite（バラード）。Albert Flasher は本作未収録</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/So_Long,_Bannatyne" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/The_Guess_Who_discography" target="_blank" rel="noopener">出典2</a></p></article>
+</section>
+<section><h2>境界振り分け — 他棚で救う</h2>
+<p>Faces『A Nod Is as Good as a Wink...』（1971年11月17日、UK2位・US6位、「Stay with Me」UK6位・US17位）はARENA採用可だが<strong>BRITISH棚で救う本命</strong>。Slade は1971年スタジオ盤がないためBRITISH棚でシングル「Get Down and Get with It」（UK16位）「Coz I Luv You」（UK1位）を救済。CCR も1971年盤がなく「Sweet Hitch-Hiker」（US6位）は AMERICAN ROOTY／YEARS &amp; HITS 側。Alice Cooper「I'm Eighteen」は YEARS &amp; HITS 救済候補。Steppenwolf「Ride with Me」は YEARS &amp; HITS 可。</p>
+<p>その他：Stones『Sticky Fingers』・T. Rex『Electric Warrior』・Bowie『Hunky Dory』・Kinks『Muswell Hillbillies』→BRITISH、Tull『Aqualung』・Yes・Pink Floyd『Meddle』・Genesis『Nursery Cryme』等→PROGRESSIVE、The Band『Cahoots』・Little Feat→AMERICAN ROOTY、Carole King『Tapestry』・Joni Mitchell『Blue』等→WEST COAST/SSW、Allman Brothers『At Fillmore East』・Humble Pie『Performance: Rockin' the Fillmore』・Free『Free Live!』・Johnny Winter And『Live Johnny Winter And』→LIVE。</p></section>
+<section><h2>A組・落選候補と理由</h2>
+<p>Bloodrock『Bloodrock 3』（1971年4月、US27位・Gold）はヒット不在・長尺で次点。Grand Funk Railroad『Survival』（1971年4月15日、US6位・Platinum）はシングル2曲ともカバー（Gimme Shelter／Feelin' Alright）でカバー偏重のため見送り、両作採用は非推奨。Humble Pie『Rock On』（US118位）は実績弱でLIVE盤優先。Blood, Sweat &amp; Tears『B, S &amp; T; 4』（US10位・Gold）はChicagoとホーン系重複で次点。REO Speedwagon デビュー盤は当時無名、Black Oak Arkansas はサザン色でROOTY競合、Edgar Winter's White Trash はソウル／ファンク寄り、Cactus『Restrictions』はHARD/BLUES寄り、Status Quo『Dog of Two Head』はBRITISH歴史枠向き。</p>
+<p>B組・対象外：Steppenwolf『For Ladies Only』はフェミニズム主題の政治的コンセプト作で政治色強。ZZ Top デビュー盤はブルース・ロックで歴史性のみ。Mountain『Flowers of Evil』は半分ライヴ盤でARENA不適。Sweet 等バブルガム・ポップはARENA除外でBRITISH/YEARS側。</p>
+<p>既出確認：累積リストで1970年ARENA既出盤および1971年HARD既出9枚＋例外2曲と重複なし。</p></section>
+<section><h2>TSV</h2>
+<pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:16px 18px;overflow:auto">GENRE	ARTIST	ALBUM	YEAR
+ARENA ROCK / STADIUM ANTHEMS	The Who	Who's Next	1971
+ARENA ROCK / STADIUM ANTHEMS	Grand Funk Railroad	E Pluribus Funk	1971
+ARENA ROCK / STADIUM ANTHEMS	Santana	Santana III	1971
+ARENA ROCK / STADIUM ANTHEMS	The Doors	L.A. Woman	1971
+ARENA ROCK / STADIUM ANTHEMS	Chicago	Chicago III	1971
+ARENA ROCK / STADIUM ANTHEMS	Three Dog Night	Harmony	1971
+ARENA ROCK / STADIUM ANTHEMS	Rare Earth	One World	1971
+ARENA ROCK / STADIUM ANTHEMS	James Gang	Thirds	1971
+ARENA ROCK / STADIUM ANTHEMS	The Guess Who	So Long, Bannatyne	1971
+</pre></section>
+
+<footer>発売年・チャートは出典URLで検証。1970年代はチャート中心（Hiro決定2026-12-12）のためYouTube再生回数は未確認と明記し、第三者集計では埋めていない。Spotifyプレイリストへのリンクは載せていない。</footer>
+</div>
+</body>
+</html>
