@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1971 HARD ROCK / BLUES ROCK 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1971</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">HARD ROCK / BLUES ROCK</span></h1>
+  <p class="lead">最終<strong>アルバム9枚・20曲</strong>（曲のみ例外2曲を含む）。バラード0/20＝0%。</p>
+</header>
+<section><h2>選出曲一覧（20曲）</h2><p>アルバム曲は選出アルバム収録版、例外2曲はシングル版。人気指標は1970年代のためチャート中心で、YouTube再生回数は全曲未確認。バラード0/20＝0%。</p><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Led Zeppelin — 「Black Dog」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Led Zeppelin IV』／4:55</p><p style="margin:8px 0 0">USシングル15位。Stairway to Heaven は YEARS &amp; HITS で救うため本棚では採用しない YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Led Zeppelin — 「Rock and Roll」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Led Zeppelin IV』／3:40</p><p style="margin:8px 0 0">US47位 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Deep Purple — 「Fireball」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Fireball』／3:25</p><p style="margin:8px 0 0">UKシングル15位。UK原盤収録版 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Deep Purple — 「Demon&#x27;s Eye」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Fireball』／5:21</p><p style="margin:8px 0 0">UK／欧州原盤収録（US盤ではStrange Kind of Womanに差し替え） YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Black Sabbath — 「Sweet Leaf」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Master of Reality』／5:03</p><p style="margin:8px 0 0">2009 Remaster収録版 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Black Sabbath — 「Children of the Grave」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Master of Reality』／5:16</p><p style="margin:8px 0 0">反戦色が明確（Louder「anti-conflict manifesto」）だが、代表曲としてHiro判断で採用。Into the Void は落選として記録 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Uriah Heep — 「Look at Yourself」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Look at Yourself』／5:10</p><p style="margin:8px 0 0">2017 Remaster収録版 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Uriah Heep — 「July Morning」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Look at Yourself』／10:35</p><p style="margin:8px 0 0">牧歌的導入から大作化する代表曲。Tears in My Eyes と差し替えて採用。バラード判定は非バラード（大作型）で、バラード総数は0/20 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Alice Cooper — 「Under My Wheels」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Killer』／2:52</p><p style="margin:8px 0 0">US59位 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Alice Cooper — 「Halo of Flies」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Killer』／8:22</p><p style="margin:8px 0 0">『Love It to Death』の「I'm Eighteen」は YEARS &amp; HITS 救済候補として記録 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Mountain — 「Nantucket Sleighride」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Nantucket Sleighride』／5:52</p><p style="margin:8px 0 0">正式題は Nantucket Sleighride (To Owen Coffin) YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Mountain — 「Don&#x27;t Look Around」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Nantucket Sleighride』／3:44</p><p style="margin:8px 0 0">選出アルバム収録版。 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Groundhogs — 「Cherry Red」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Split』／5:44</p><p style="margin:8px 0 0">2003 Remastered Version収録版 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Groundhogs — 「Split - Part One」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Split』／4:30</p><p style="margin:8px 0 0">Spotify表記は Split, Pt. 1 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rory Gallagher — 「Used to Be」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Deuce』／5:06</p><p style="margin:8px 0 0">選出アルバム収録版。 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rory Gallagher — 「Crest of a Wave」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Deuce』／5:52</p><p style="margin:8px 0 0">選出アルバム収録版。 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Budgie — 「Guts」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Budgie』／4:21</p><p style="margin:8px 0 0">歴史枠。2013 Remaster収録版 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Budgie — 「Homicidal Suicidal」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Budgie』／6:42</p><p style="margin:8px 0 0">歴史枠 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Deep Purple — 「Strange Kind of Woman」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Strange Kind of Woman (single)』／3:52</p><p style="margin:8px 0 0">曲のみ例外。シングル版（UK8位）。USアルバム版は約4:04で別尺 YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Free — 「My Brother Jake」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『My Brother Jake (single)』／2:50</p><p style="margin:8px 0 0">曲のみ例外。非アルバム・シングル（UK4位） YouTube再生回数は未確認。</p><p style="margin:8px 0 0;font-size:13px"></p></article>
+</section>
+<section><h2>落選曲と理由</h2>
+<p>「Stairway to Heaven」は YEARS &amp; HITS で救うため本棚では不採用。「Into the Void」は「Children of the Grave」採用により落選。「Tears in My Eyes」は「July Morning」採用により落選。「I'm Eighteen」は YEARS &amp; HITS 救済候補。Atomic Rooster「Devil's Answer」の例外追加は見送り。</p></section>
+<section><h2>TSV</h2>
+<pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:16px 18px;overflow:auto">GENRE	ARTIST	ALBUM	TRACK
+HARD ROCK / BLUES ROCK	Led Zeppelin	Led Zeppelin IV	Black Dog
+HARD ROCK / BLUES ROCK	Led Zeppelin	Led Zeppelin IV	Rock and Roll
+HARD ROCK / BLUES ROCK	Deep Purple	Fireball	Fireball
+HARD ROCK / BLUES ROCK	Deep Purple	Fireball	Demon&#x27;s Eye
+HARD ROCK / BLUES ROCK	Black Sabbath	Master of Reality	Sweet Leaf
+HARD ROCK / BLUES ROCK	Black Sabbath	Master of Reality	Children of the Grave
+HARD ROCK / BLUES ROCK	Uriah Heep	Look at Yourself	Look at Yourself
+HARD ROCK / BLUES ROCK	Uriah Heep	Look at Yourself	July Morning
+HARD ROCK / BLUES ROCK	Alice Cooper	Killer	Under My Wheels
+HARD ROCK / BLUES ROCK	Alice Cooper	Killer	Halo of Flies
+HARD ROCK / BLUES ROCK	Mountain	Nantucket Sleighride	Nantucket Sleighride
+HARD ROCK / BLUES ROCK	Mountain	Nantucket Sleighride	Don&#x27;t Look Around
+HARD ROCK / BLUES ROCK	The Groundhogs	Split	Cherry Red
+HARD ROCK / BLUES ROCK	The Groundhogs	Split	Split - Part One
+HARD ROCK / BLUES ROCK	Rory Gallagher	Deuce	Used to Be
+HARD ROCK / BLUES ROCK	Rory Gallagher	Deuce	Crest of a Wave
+HARD ROCK / BLUES ROCK	Budgie	Budgie	Guts
+HARD ROCK / BLUES ROCK	Budgie	Budgie	Homicidal Suicidal
+HARD ROCK / BLUES ROCK	Deep Purple	Strange Kind of Woman (single)	Strange Kind of Woman
+HARD ROCK / BLUES ROCK	Free	My Brother Jake (single)	My Brother Jake
+</pre></section>
+
+<footer>発売年・チャートは出典URLで検証。1970年代はチャート中心（Hiro決定2026-12-12）のためYouTube再生回数は未確認と明記し、第三者集計では埋めていない。Spotifyプレイリストへのリンクは載せていない。</footer>
+</div>
+</body>
+</html>

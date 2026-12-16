@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1971 HARD ROCK / BLUES ROCK 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1971</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">HARD ROCK / BLUES ROCK</span></h1>
+  <p class="lead">候補を検証し、Hiroの判断で<strong>アルバム9枚＋曲のみ例外2曲＝20曲</strong>で確定した。バラード0%。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>1971年 HARD ROCK / BLUES ROCK はアルバム単位棚。各アルバム2曲、シングルヒットがアルバム未収録等の場合は曲のみ例外最大3曲（アルバム枚数外）、合計14〜20曲、同一アーティスト複数可、バラードは同一アルバム2曲とも不可・1ジャンル2割以下、2分以下除外。絶対除外（ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ）に該当する候補はなかった。</p>
+<p>Hiroの判断で<strong>アルバム9枚＋曲のみ例外2曲＝20曲、バラード0/20＝0%</strong>で確定。「Stairway to Heaven」は本棚に入れず <strong>YEARS &amp; HITS で救う</strong>。「Children of the Grave」は反戦色が明確だが代表曲として採用（Into the Void は落選）。「July Morning」を採用（Tears in My Eyes は落選）。Alice Cooper は『Killer』を採用し、『Love It to Death』の「I'm Eighteen」は YEARS &amp; HITS 救済候補として記録。Budgie は歴史枠で残した。</p>
+<p>曲のみ例外2曲：Deep Purple「Strange Kind of Woman」（1971年2月12日シングル、UK8位、UK盤『Fireball』未収録）、Free「My Brother Jake」（1971年4月、UK4位、非アルバム・シングル。Freeは1971年スタジオ盤なし）。</p></section>
+<section><h2>最終選出 — アルバム9枚</h2>
+<article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Led Zeppelin『Led Zeppelin IV』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年11月。UK1位・US2位、US24×プラチナ。Hard rock/blues rock/folk rock</p><p style="margin:8px 0 0;font-size:13px"><a href="https://citizendium.org/wiki/Led_Zeppelin_IV" target="_blank" rel="noopener">出典1</a> <a href="https://vault.riffology.co/album/led-zeppelin-led-zeppelin-iv-2e61da88" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Deep Purple『Fireball』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">US1971年7月・UK9月3日。UK1位・US32位、US Gold。UK原盤はDemon&#x27;s Eye収録、US盤はStrange Kind of Woman収録</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Fireball_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://ultimateclassicrock.com/deep-purple-fireball/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Black Sabbath『Master of Reality』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年7〜8月（月は資料割れ、年確定）。UK5位・US8位、US2×プラチナ</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Master_of_Reality" target="_blank" rel="noopener">出典1</a> <a href="https://www.black-sabbath.com/discography/blacksabbath/masterofreality/" target="_blank" rel="noopener">出典2</a> <a href="https://www.allmusic.com/album/master-of-reality-mw0000189231" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Uriah Heep『Look at Yourself』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年9〜10月。UK39位・US93位・フィンランド1位・日本5位</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Look_at_Yourself_(Uriah_Heep_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/look-at-yourself-mw0000461717" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Alice Cooper『Killer』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年11月。US21位・UK27位、US Platinum</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Killer_(Alice_Cooper_album)" target="_blank" rel="noopener">出典1</a> <a href="https://vault.riffology.co/album/alice-cooper-killer-8a2be060" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Mountain『Nantucket Sleighride』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年1月。US16位・UK43位、US Gold</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Nantucket_Sleighride_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/3368559-Mountain-Nantucket-Sleighride" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Groundhogs『Split』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年3月。UK5位。Blues rock/progressive rock</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Split_(Groundhogs_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.loudersound.com/reviews/groundhogs-split-album-of-the-week-club-review" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rory Gallagher『Deuce』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年11月28日。UK39位。Blues rock</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Deuce_(Rory_Gallagher_album)" target="_blank" rel="noopener">出典1</a> <a href="https://shopuk.rorygallagher.com/collections/music/products/deuce-cd" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Budgie『Budgie』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出</p><p style="margin:8px 0 0">1971年夏（6〜7月資料割れ）。UK圏外・豪36位。NWOBHM・Metallicaへの影響で歴史枠として採用</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Budgie_(album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.loudersound.com/reviews/budgie-budgie-album-of-the-week-club-review" target="_blank" rel="noopener">出典2</a> <a href="https://www.discogs.com/master/42124-Budgie-Budgie" target="_blank" rel="noopener">出典3</a></p></article>
+</section>
+<section><h2>境界振り分け — 他棚で救う</h2>
+<p>大物境界3枚は本棚に入れず他棚で救う。The Who『Who's Next』（1971年8月、UK1位・US4位）は音はHARDだが規模・合唱性から <strong>ARENA棚</strong>。The Rolling Stones『Sticky Fingers』（1971年4月23日、UK/US1位）は音はBLUESだが棚設計から <strong>BRITISH棚</strong>（Brown Sugar の歌詞論争は倫理的境界例として明記）。Jethro Tull『Aqualung』（1971年3月19日、UK4位・US7位）は全体像から <strong>PROGRESSIVE棚</strong>（B面は組織宗教批判が主題）。</p>
+<p>その他：Uriah Heep『Salisbury』→PROGRESSIVE棚（「Lady in Black」は反戦的寓話で政治色フラグ）、Grand Funk Railroad『Survival』『E Pluribus Funk』→ARENA棚（後者には反戦・環境の明示曲あり）、Humble Pie『Performance Rockin' the Fillmore』・Free『Free Live!』・Johnny Winter『Live Johnny Winter And』→LIVE棚。</p>
+<p>出典：<a href="https://www.discogs.com/master/68469-Who-Whos-Next" target="_blank" rel="noopener">Who's Next</a> <a href="https://www.discogs.com/release/17443864-The-Rolling-Stones-Sticky-Fingers" target="_blank" rel="noopener">Sticky Fingers</a> <a href="https://www.strawberrybricks.com/guide/releases/aqualung" target="_blank" rel="noopener">Aqualung</a> <a href="https://en.wikipedia.org/wiki/Salisbury_(album)" target="_blank" rel="noopener">Salisbury</a> <a href="https://en.wikipedia.org/wiki/Free_Live!" target="_blank" rel="noopener">Free Live!</a> <a href="https://en.wikipedia.org/wiki/Live_Johnny_Winter_And" target="_blank" rel="noopener">Live Johnny Winter And</a></p></section>
+<section><h2>A組・落選候補と理由</h2>
+<p>Alice Cooper『Love It to Death』（1971年3月、US35位・UK28位、「I'm Eighteen」US21位）は同年2枚のため『Killer』を優先し、「I'm Eighteen」はYEARS &amp; HITS救済候補。Humble Pie『Rock On』は質は高いが実績弱（US118位）でLIVE盤を優先。Ten Years After『A Space in Time』は代表曲「I'd Love to Change the World」の社会・政治色が明確。Rory Gallagher『Rory Gallagher』は『Deuce』との選択で落選。Bloodrock『Bloodrock 3』、James Gang『Thirds』、Cactus『One Way... or Another』は米国中堅でBudgieの歴史枠を優先。Atomic Rooster『In Hearing of Atomic Rooster』はPROG境界で、「Devil's Answer」（UK4位）の例外追加は見送り。Wishbone Ash『Pilgrimage』、Golden Earring『Seven Tears』はPROGRESSIVE棚候補。Savoy Brown、Dust、Sir Lord Baltimore、Edgar Broughton Band、MC5は歴史枠・中堅で落選。Steppenwolf『For Ladies Only』は政治的コンセプト色が強い。Canned Heat『Historical Figures and Ancient Heads』は年末発売境界・過渡期作。</p>
+<p>B組・対象外：Lucifer's Friend『Lucifer's Friend』は初発売年1970/1971両説で未確定のため推薦外。Leaf Hound『Growers of Mushroom』は1970年独盤先行で初発売年ルールにより対象外。Fleetwood Mac『Future Games』はWEST COAST/BRITISH側、UFO・HawkwindはPROG側。Thin Lizzy、Status Quo、Nazareth、Mott the Hoople等はブレイク前・実績弱でB組（MottはBRITISH競合）。Black Widowは発売年が割れ未確定。</p>
+<p>既出確認：累積リストで1970年選出盤との重複なし。『Paranoid』は1970既出のため「Iron Man」USシングル1971年でも救済対象外。</p></section>
+
+<section><h2>TSV</h2>
+<pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:16px 18px;overflow:auto">GENRE	ARTIST	ALBUM	YEAR
+HARD ROCK / BLUES ROCK	Led Zeppelin	Led Zeppelin IV	1971
+HARD ROCK / BLUES ROCK	Deep Purple	Fireball	1971
+HARD ROCK / BLUES ROCK	Black Sabbath	Master of Reality	1971
+HARD ROCK / BLUES ROCK	Uriah Heep	Look at Yourself	1971
+HARD ROCK / BLUES ROCK	Alice Cooper	Killer	1971
+HARD ROCK / BLUES ROCK	Mountain	Nantucket Sleighride	1971
+HARD ROCK / BLUES ROCK	The Groundhogs	Split	1971
+HARD ROCK / BLUES ROCK	Rory Gallagher	Deuce	1971
+HARD ROCK / BLUES ROCK	Budgie	Budgie	1971
+</pre></section>
+<footer>発売年・チャートは出典URLで検証。1970年代はチャート中心（Hiro決定2026-12-12）のためYouTube再生回数は未確認と明記し、第三者集計では埋めていない。Spotifyプレイリストへのリンクは載せていない。</footer>
+</div>
+</body>
+</html>
