@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1971 BRITISH ROCK & GLAM ROCK 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1971</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">BRITISH ROCK &amp; GLAM ROCK</span></h1>
+  <p class="lead">候補を検証し、Hiro承認済みの推奨案で<strong>アルバム5枚×2曲＋シングル10曲＝20曲</strong>に確定した。バラード厳密0%、境界最大5%。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>1971年 BRITISH ROCK &amp; GLAM ROCK はシングル中心棚。売れた／歴史的に貴重なアルバムは2曲、シングルは1曲、合計14〜20曲、同一アーティスト複数可、2分以下除外。バラードはGLAM棚のみ原則除外。絶対除外（ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ）に該当する候補はなかった。</p>
+<p>Hiro承認済みの推奨案で<strong>アルバム5枚×2曲＋シングル10曲＝20曲</strong>に確定。バラードは厳密0/20＝0%、境界はDay After Dayのみで最大1/20＝5%。「20th Century Man」は政治・社会色中〜強、「Brown Sugar」は歌詞論争を明記して採用。人気指標は当時チャート中心で、YouTube再生回数は全曲未確認。</p>
+<p>既出回避：1971年HARD ROCK 20曲・ARENA ROCK 20曲と重複なし。Bowie『The Man Who Sold the World』は1970年選出済みのため再選出せず、Free「My Brother Jake」はHARD棚の例外で使用済み。Faces「Stay with Me」はこの棚で救済し、Sladeは1971年アルバムなしのためシングル2曲、StonesはBRITISH棚とした。</p></section>
+<section><h2>最終選出 — アルバム5枚</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Rolling Stones『Sticky Fingers』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年4月23日発売。UK／US1位。選出曲：Brown Sugar（US1位・UK2位。奴隷貿易・性的搾取の描写をめぐる歌詞論争があり、2021年ライヴ除外も含め明記して採用）／Can't You Hear Me Knocking。StonesはBRITISH棚で救済。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://vault.riffology.co/album/the-rolling-stones-sticky-fingers-4a4213d0" target="_blank" rel="noopener">出典1</a> <a href="https://www.recordbyrecord.app/en/blog/sticky-fingers-rolling-stones/" target="_blank" rel="noopener">出典2</a> <a href="https://www.uncut.co.uk/features/these-songs-were-once-huge-hits-today-theyre-causing-all-kinds-of-trouble-157216/" target="_blank" rel="noopener">出典3</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Faces『A Nod Is as Good as a Wink...』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年11月17日発売。UK2位・US6位。選出曲：Stay with Me（UK6位・US17位。ARENA棚から本棚で救済）／Miss Judy's Farm。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/A_Nod_Is_as_Good_as_a_Wink...To_a_Blind_Horse" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/14815197-Faces-A-Nod-Is-As-Good-As-A-Wink-To-A-Blind-Horse" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">T. Rex『Electric Warrior』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年9月24日発売。UK1位・US32位。選出曲：Get It On（UK1位4週）／Jeepster（UK2位）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Electric_Warrior" target="_blank" rel="noopener">出典1</a> <a href="https://www.rhino.com/article/september-1971-t-rex-release-electric-warrior" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">David Bowie『Hunky Dory』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年12月17日発売。当初は不発で1972年にUK3位となった後年評価型。選出曲：Changes／Queen Bitch。Life on Mars? はバラードのためGLAM棚原則除外を貫徹し採用しなかった。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://simple.wikipedia.org/wiki/Hunky_Dory" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/David_Bowie_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Badfinger『Straight Up』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年12月13日US発売（UKは1972年2月）。US31位。選出曲：Day After Day（US4位・UK10位。ミディアム・スローのバラード境界）／Baby Blue（シングル化は1972年）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Straight_Up_(Badfinger_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/master/92505-Badfinger-Straight-Up" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>最終選出 — シングル10曲</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">T. Rex「Hot Love」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル1曲</p><p style="margin:8px 0 0">1971年2月発売の非アルバム・シングル。UK1位6週。アルバム2曲と合わせT. Rexは計3曲。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Hot_Love_(T._Rex_song)" target="_blank" rel="noopener">出典1</a> <a href="https://americansongwriter.com/on-the-charts-55-years-ago-t-rex-sat-at-no-1-for-six-weeks-with-this-glam-rock-classic-that-was-featured-in-a-psychological-romantic-film/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Slade「Coz I Luv You」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル1曲</p><p style="margin:8px 0 0">1971年10月8日発売。UK1位4週。Sladeは1971年アルバムがないためシングルで救済。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Coz_I_Luv_You" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Slade_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Slade「Get Down and Get with It」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル1曲</p><p style="margin:8px 0 0">1971年5月21日発売。UK16位、初のUKヒット。シングル版指定。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Get_Down_and_Get_with_It" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Slade_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Sweet「Co-Co」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル1曲</p><p style="margin:8px 0 0">1971年6月4日発売。UK2位・US99位。バブルガム境界だが、候補3曲の中で最もグラム寄りで実績も最強。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Funny_How_Sweet_Co-Co_Can_Be" target="_blank" rel="noopener">出典1</a> <a href="https://sweet.thesweetweb.com/charts/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Mungo Jerry「Baby Jump」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル1曲</p><p style="margin:8px 0 0">1971年1〜2月発売。UK1位2週。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Baby_Jump" target="_blank" rel="noopener">出典1</a> <a href="https://www.officialcharts.com/songs/mungo-jerry-baby-jump/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Atomic Rooster「Devil's Answer」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル1曲</p><p style="margin:8px 0 0">1971年6月発売。UK4位。UK盤アルバム未収録シングルで、John Du Cann歌唱のUKシングル版指定必須（US盤は別ボーカル）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Devil%27s_Answer" target="_blank" rel="noopener">出典1</a> <a href="https://hypersongs.com/library/atomic-rooster/song/devil-s-answer" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Family「In My Own Time」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル1曲</p><p style="margin:8px 0 0">1971年発売。UK4位。『Fearless』未収録シングルを本棚で救済し、PROGRESSIVE棚ではアルバム側と重複させない整理。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/In_My_Own_Time_(Family_song)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Family_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Move「Tonight」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル1曲</p><p style="margin:8px 0 0">1971年5月発売の非アルバム・シングル。UK11位。ELOへの橋渡し。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/The_Move_discography" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Message_from_the_Country" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Kinks「20th Century Man」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル枠1曲（『Muswell Hillbillies』収録）</p><p style="margin:8px 0 0">アルバムは1971年11月24日発売。UK圏外・US100位（48位説あり未確定）。福祉国家・官僚制・監視批判を含む政治・社会色中〜強と明記して採用。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.discogs.com/release/5427954-The-Kinks-Muswell-Hillbillies" target="_blank" rel="noopener">出典1</a> <a href="https://americansongwriter.com/the-kinks-lyric-that-saw-nothing-but-terror-and-trouble-in-the-modern-world/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Electric Light Orchestra「10538 Overture」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル枠1曲（デビュー盤収録）</p><p style="margin:8px 0 0">デビュー盤は1971年12月3日発売、UK32位。シングル化は1972年でUK9位。アルバム初発売年により1971年対象内とし、ヒット年が1972年である点を明記。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.eloalbums.co.uk/the-electric-light-orchestra" target="_blank" rel="noopener">出典1</a> <a href="https://www.classicrockhistory.com/complete-list-of-electric-light-orchestra-albums-and-songs/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>境界判定</h2>
+<p><strong>Day After Day</strong>はミディアム・スローのバラード境界グレーとして数え、厳密バラード0曲・最大5%とした。Life on Mars?／Wild Horses／Reason to Believe等のバラードは推奨案に入れていない。</p>
+<p><strong>Family「In My Own Time」</strong>はPROGRESSIVE境界だが、『Fearless』未収録のUK4位シングルとして本棚で救済し、PROG棚ではアルバム側と重複させない。<strong>Curved Air「Back Street Luv」</strong>もPROG境界で、PROG棚で拾わない場合の救済筆頭としてA組に置いた。</p>
+<p><strong>The Sweet</strong>はバブルガム境界。「Co-Co」は候補の中で最もグラム寄りでUK2位の実績も最強のため1曲採用し、「Funny, Funny」追加によるバブルガム色の増加は避けた。</p>
+<p><strong>政治・社会色</strong>は「20th Century Man」（中〜強）を明記。「Brown Sugar」は政治色ではなく、奴隷貿易・性的搾取の描写をめぐる歌詞論争として明記した。</p></section>
+<section><h2>A組 — 昇格・差し替え候補</h2>
+<p>Curved Air「Back Street Luv」（1971年6月18日、UK4位）はPROG境界で、PROG棚で拾わない場合の救済筆頭（<a href="https://en.wikipedia.org/wiki/Back_Street_Luv" target="_blank" rel="noopener">出典</a>）。英国シングル勢の次点はThe Hollies「Hey Willy」（UK22位）、Marmalade「Cousin Norman」（UK6位）、Ashton, Gardner &amp; Dyke「The Resurrection Shuffle」（UK3位、長さ未確認）、John Kongos「He's Gonna Step on You Again」（UK4位、長さ未確認）。</p>
+<p>The Move「Chinatown」（UK23位）はTonightとの2曲化候補。The Sweet「Funny, Funny」（UK13位）はバブルガム色が最も強く、2曲化は棚を薄める。Mott the Hoople『Brain Capers』（1971年11月、チャート実績なし）「Death May Be Your Santa Claus」はプレ・グラムとして入れるなら1曲。Status Quo『Dog of Two Head』「Mean Girl」は1971年実績が薄く枠余り時。Stones「Bitch」はCan't You Hear Me Knockingが長い場合の差し替え候補。Bowie「Life on Mars?」はバラード例外を認める場合のみQueen Bitchと差し替え。</p></section>
+<section><h2>他棚で救う・対象外</h2>
+<p>Rod Stewart『Every Picture Tells a Story』（UK／US1位、「Maggie May」英米1位）は5. WEST COAST AOR &amp; SINGER-SONGWRITER（またはROOTY）へ回し、Facesとの同年重複を避ける。Stones「Wild Horses」（バラード）はYEARS &amp; HITS救済候補。</p>
+<p>ソロ・ビートルズ（Ram／Imagine／Bangla Desh／It Don't Come Easy）は1970年の扱いに合わせSSW／YEARSへ。Imagineはバラード＋政治色強、Bangla Deshはチャリティ／政治色。My Sweet Lordは1970年発売のため1971年採用不可。Elton John『Madman Across the Water』、Fleetwood Mac『Future Games』はSSW側／見送り。</p>
+<p>Procol Harum『Broken Barricades』、Family『Fearless』アルバムはPROGRESSIVE棚本籍（Familyシングルは本棚救済と整理）。Thin Lizzy／Nazarethデビュー盤は1971年チャート実績なしで見送り。Christieは1971年UK実績なし。Sweet「Alexander Graham Bell」（UK33位）はノベルティ寄りで除外。Roxy Musicは1972年。Middle of the Road／Dawn／New Seekers等のポップ大ヒットはYEARS &amp; HITS記録のみ。</p></section>
+<section><h2>TSV</h2>
+<pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:16px 18px;overflow:auto">GENRE	ARTIST	ALBUM	YEAR
+BRITISH ROCK &amp; GLAM ROCK	The Rolling Stones	Sticky Fingers	1971
+BRITISH ROCK &amp; GLAM ROCK	Faces	A Nod Is as Good as a Wink...	1971
+BRITISH ROCK &amp; GLAM ROCK	T. Rex	Electric Warrior	1971
+BRITISH ROCK &amp; GLAM ROCK	David Bowie	Hunky Dory	1971
+BRITISH ROCK &amp; GLAM ROCK	Badfinger	Straight Up	1971
+</pre></section>
+
+<footer>発売年・チャートは出典URLで検証。1970年代はチャート中心（Hiro決定2026-12-12）のためYouTube再生回数は全曲未確認と明記し、第三者集計では埋めていない。Spotifyプレイリストへのリンクは載せていない。</footer>
+</div>
+</body>
+</html>
