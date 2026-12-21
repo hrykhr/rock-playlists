@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1971 PROGRESSIVE ROCK 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1971</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">PROGRESSIVE ROCK</span></h1>
+  <p class="lead">候補を検証し、<strong>アルバム10枚×2曲＝20曲</strong>に確定した。バラード厳密0/20＝0%、境界込み最大2/20＝10%。20分超の曲はなし。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>1971年 PROGRESSIVE ROCK はアルバム単位棚。各アルバム2曲、曲のみ例外は最大3曲・アルバム枚数外、合計14〜20曲。バラードは可だが同一アルバム2曲ともバラードにはせず、1ジャンル2割以下で割合を報告する。曲長2:00以下は除外。絶対除外（ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ）に該当する候補はなかった。1970年と同様、有名どころを押さえ、20分超の曲は入れず、この棚に限って政治色は無視してよい方針を踏襲した。</p>
+<p>確定は<strong>アルバム10枚×2曲＝20曲</strong>（曲のみ例外なし）。バラードは厳密0/20＝0%。境界としてBetween Blue and Me（Family）とThe Only Way (Hymn)（Emerson, Lake &amp; Palmer、賛美歌的な静謐さ）を含めても最大2/20＝10%で、2割以下に収まる。人気指標は当時チャート中心で、YouTube再生回数は全曲未確認。</p>
+<p>既出回避：1971年他棚102曲と曲重複なし。Familyシングル「In My Own Time」はBRITISH棚で救済済みのため二重取りせず、アルバム『Fearless』から別曲を選んだ。曲順は1971年現行の並び（アルファベット順は次の年から）。</p></section>
+<section><h2>確定の経緯</h2>
+<p>推奨案20曲（アルバム10枚×2曲）を<strong>Hiro委任でそのまま確定</strong>した。20曲で収め、SSW棚のように広げてはいない。落とした大物はYes『The Yes Album』、Traffic『The Low Spark of High Heeled Boys』、Procol Harum『Broken Barricades』、Van der Graaf Generator『Pawn Hearts』、Caravan『In the Land of Grey and Pink』などで、落選候補として下に記録した。</p>
+<p>Emerson, Lake &amp; Palmer『Tarkus』は当初、組曲「Tarkus」の分割トラック「Stones of Years」＋「Bitches Crystal」の案だったが、<strong>組曲分割トラックがSpotify／YouTube Music両方に無く、B面2曲（The Only Way (Hymn)／Bitches Crystal）に変更</strong>した。代用音源では埋めていない。</p>
+<p>20分超の扱いは1970年方針を踏襲し、Pink Floyd「Echoes」（23:31）、Focus「Eruption」（22:35）、組曲「Tarkus」まるごと約20:40はいずれも入れていない。Jethro Tull『Aqualung』はハード／フォーク境界だがPROG棚に置き、宗教批判色の強い曲は選曲で回避した。Genesis『Nursery Cryme』とKing Crimson『Islands』はチャート弱者だが、歴史的重要性で採用した。</p></section>
+<section><h2>最終選出 — アルバム10枚</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Yes『Fragile』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年11月12日（UK）発売。UK7位・US4位。選出曲：Roundabout（US13位、8:36）／Heart of the Sunrise（11:26）。同年の『The Yes Album』（UK4位・US40位）は落選候補として記録。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Fragile_(Yes_album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Yes_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Emerson, Lake &amp; Palmer『Tarkus』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年6月発売（発売日は6月4日説・6月14日説があり、年帰属に影響なし）。UK1位・US9位。選出曲：The Only Way (Hymn)（3:47）／Bitches Crystal（3:58）。当初は組曲「Tarkus」の分割トラック「Stones of Years」を入れる案だったが、組曲分割トラックがSpotify／YouTube Music両方に無く、B面2曲に変更した。組曲まるごと約20:40は20分超のため入れていない。The Only Way (Hymn)は賛美歌的な静謐さからバラード境界として数える。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Tarkus" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/Emerson,_Lake_%26_Palmer_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Pink Floyd『Meddle』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年10〜11月発売（発売日は表記揺れあり、年は確定）。UK3位・US70位。選出曲：One of These Days（5:55）／Fearless（6:08）。「Echoes」（23:31）は20分超のため除外した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Meddle" target="_blank" rel="noopener">出典1</a> <a href="https://www.officialcharts.com/albums/pink-floyd-meddle/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Genesis『Nursery Cryme』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年11月12日発売。当時UKチャート圏外（1974年に39位）、イタリア4位。チャートは弱いが歴史的重要性で採用。選出曲：The Musical Box（10:25）／The Return of the Giant Hogweed（8:09）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.loudersound.com/features/the-story-of-genesis-and-nursery-cryme" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">King Crimson『Islands』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年12月3日（UK）発売。UK30位・US76位。チャートは弱いが歴史的重要性で採用。選出曲：Sailor's Tale（7:29）／Ladies of the Road（5:34）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Islands_(King_Crimson_album)" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/King_Crimson_discography" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Jethro Tull『Aqualung』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年3月19日発売。UK4位・US7位。ハードロック／フォークとの境界にある盤だが、PROGRESSIVE ROCK棚に置く。宗教批判色の強い曲は選曲で回避した。選出曲：Aqualung（6:36）／Locomotive Breath（4:26）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Aqualung_(album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Moody Blues『Every Good Boy Deserves Favour』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年7月23日発売。UK1位・US2位。選出曲：The Story in Your Eyes（2:57、シングルUS23位）／One More Time to Live（5:42）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://www.officialcharts.com/albums/moody-blues-every-good-boy-deserves-favour/" target="_blank" rel="noopener">出典1</a> <a href="https://en.wikipedia.org/wiki/The_Story_in_Your_Eyes" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Focus『Moving Waves』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年10月発売。UK2位・US8位。選出曲：Hocus Pocus（6:44）／Focus II（4:07）。組曲「Eruption」（22:35）は20分超のため除外した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Moving_Waves" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Curved Air『Second Album』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年9月発売。UK11位。選出曲：Back Street Luv（3:37、シングルUK4位）／Piece of Mind（12:59）。1970年もこの棚で採用しており、BRITISHかPROGかは本棚で整理する。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Second_Album_(Curved_Air_album)" target="_blank" rel="noopener">出典1</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Family『Fearless』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年10月29日発売。UK14位・US177位。選出曲：Between Blue and Me（5:02、バラード境界として数える）／Spanish Tide（4:02）。シングル「In My Own Time」はBRITISH棚で救済済みのため二重取りしない。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Fearless_(Family_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.officialcharts.com/albums/family-fearless/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>境界判定</h2>
+<p><strong>バラード</strong>は厳密0/20＝0%。境界はBetween Blue and Me（Family）とThe Only Way (Hymn)（Emerson, Lake &amp; Palmer、賛美歌的な静謐さ）の2曲で、含めても最大2/20＝10%。同一アルバム2曲ともバラードにはしていない。</p>
+<p><strong>20分超</strong>：Echoes（23:31）、Eruption（22:35）、組曲Tarkusまるごと（約20:40）は除外。確定20曲に20分超はない（最長はCurved Air「Piece of Mind」12:59）。</p>
+<p><strong>ジャンル境界</strong>：Jethro Tull『Aqualung』はハードロック／フォークとの境界だがPROG棚に置いた。Curved Airは1970年もこの棚で、BRITISHかPROGかは本棚で整理する。TrafficはROOTY／ARENA境界、Soft Machineはジャズ境界として落選候補に記録した。</p>
+<p><strong>表記揺れ・未確認</strong>：『Tarkus』発売日（6月4日説・6月14日説）、『Meddle』発売日は年確定・日揺れ。Van der Graaf Generator『Pawn Hearts』のイタリア・チャート順位は1位説と12位説が食い違い、未確定として注記する。YouTube再生回数は全曲未確認。</p></section>
+<section><h2>落選候補と救済先</h2>
+<p><strong>A組（入替順）</strong>：Yes『The Yes Album』（1971年2月19日、UK4位・US40位。『Fragile』と同年2枚のため落選。Yours Is No Disgrace／Starship Trooper、<a href="https://en.wikipedia.org/wiki/The_Yes_Album" target="_blank" rel="noopener">出典</a>）。Traffic『The Low Spark of High Heeled Boys』（US7位・UK圏外、タイトル曲11:41／Rock &amp; Roll Stew、ROOTY／ARENA境界、<a href="https://en.wikipedia.org/wiki/The_Low_Spark_of_High_Heeled_Boys" target="_blank" rel="noopener">出典</a>）。Procol Harum『Broken Barricades』（UK42位・US32位、Simple Sister／Broken Barricades、<a href="https://en.wikipedia.org/wiki/Broken_Barricades" target="_blank" rel="noopener">出典</a>）。Van der Graaf Generator『Pawn Hearts』（Lemmings／Man-Erg、イタリア順位は資料食い違いで要注記、核心曲23:04は20分超、<a href="https://en.wikipedia.org/wiki/Pawn_Hearts" target="_blank" rel="noopener">出典</a>）。Caravan『In the Land of Grey and Pink』（Golf Girl／Winter Wine、カンタベリー代表、Nine Feet Underground 22:40は20分超、<a href="https://en.wikipedia.org/wiki/In_the_Land_of_Grey_and_Pink" target="_blank" rel="noopener">出典</a>）。</p>
+<p>その他A組：Gentle Giant『Acquiring the Taste』（チャートなし）、Wishbone Ash『Pilgrimage』（UK14位・US174位、最終曲はライヴ録音に注意）、Hawkwind『In Search of Space』（UK18位、スペースロック）、Atomic Rooster『In Hearing of Atomic Rooster』（UK18位。「Devil's Answer」はUK盤未収録でBRITISH棚救済済み）、Soft Machine『Fourth』（UK32位、全インスト／ジャズ境界）。</p>
+<p><strong>B組</strong>：Strawbs『From the Witchwood』（UK39位、Rick Wakeman在籍最後）、Barclay James Harvest『Barclay James Harvest and Other Short Stories』（チャート未確認、同年『Once Again』と要比較）、Renaissance『Illusion』（1971年は独等のみ・英1976年の変則）、Egg『The Polite Force』、Can『Tago Mago』（長尺中心）、Gong『Camembert Electrique』、Le Orme『Collage』、Audience『The House on the Hill』（UK／US収録差）、If『If 3』（US171位、ジャズロック）、Man、East of Eden、Arthur Brown's Kingdom Come。長尺のみで重いものとしてFaust、Magma『1001° Centigrades』（最短8分超）、Amon Düül II『Tanz der Lemminge』（面単位組曲）、Popol Vuh（17分＋19分、電子色・年境界）も記録した。カテゴリ棚卸しとしてシンフォニック、カンタベリー、フォークプログレ、女性ボーカル、欧州、ジャズロック、スペースロックを確認済み。</p>
+<p><strong>救済先</strong>：Emerson, Lake &amp; Palmer『Pictures at an Exhibition』（1971年ライヴ盤、UK3位・US10位）は対象外確定とし、<strong>LIVE棚（LIVE MASTERPIECES）候補</strong>とする（ELPは同年スタジオ盤と併存可、<a href="https://en.wikipedia.org/wiki/Pictures_at_an_Exhibition_(Emerson,_Lake_%26_Palmer_album)" target="_blank" rel="noopener">出典</a>）。Pink Floyd『Relics』はコンピレーションのため対象外。Neu!、Kraftwerk 2、PFM、Banco、Matching Moleは1972年、Colosseum『Daughter of Time』は1970年のため対象外。</p></section>
+<section><h2>TSV</h2>
+<pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:16px 18px;overflow:auto">GENRE	ARTIST	ALBUM	YEAR
+PROGRESSIVE ROCK	Yes	Fragile	1971
+PROGRESSIVE ROCK	Emerson, Lake & Palmer	Tarkus	1971
+PROGRESSIVE ROCK	Pink Floyd	Meddle	1971
+PROGRESSIVE ROCK	Genesis	Nursery Cryme	1971
+PROGRESSIVE ROCK	King Crimson	Islands	1971
+PROGRESSIVE ROCK	Jethro Tull	Aqualung	1971
+PROGRESSIVE ROCK	The Moody Blues	Every Good Boy Deserves Favour	1971
+PROGRESSIVE ROCK	Focus	Moving Waves	1971
+PROGRESSIVE ROCK	Curved Air	Second Album	1971
+PROGRESSIVE ROCK	Family	Fearless	1971
+</pre></section>
+
+<footer>発売年・チャートは出典URLで検証。1970年代はチャート中心（Hiro決定2026-12-12）のためYouTube再生回数は全曲未確認と明記し、第三者集計では埋めていない。Spotifyプレイリストへのリンクは載せていない。</footer>
+</div>
+</body>
+</html>
