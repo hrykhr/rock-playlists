@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1971 WEST COAST AOR & SINGER-SONGWRITER 楽曲選出</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1971</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>楽曲選出<span class="en">WEST COAST AOR &amp; SINGER-SONGWRITER</span></h1>
+  <p class="lead">最終<strong>アルバム9枚×2曲＋シングル4曲＝22曲</strong>。バラード厳密18.2%、境界込み22.7%（Imagine追加承認済みの例外）。</p>
+</header>
+
+<section><h2>選出曲一覧（22曲）</h2><p>アルバム9枚×2曲＋シングル4曲。アルバム曲は選出アルバム収録版（リマスター／Deluxe優先）、シングル曲はシングル版。人気指標は1970年代のためチャート中心で、YouTube再生回数は全曲未確認。バラード厳密4/22＝18.2%（You've Got a Friend／Tiny Dancer／Without You／Imagine）、境界It's Too Lateを含めると5/22＝22.7%で2割を超えるが、Imagine追加承認済みの例外として明記する。政治色はPeace Train（中・平和希求）、Imagine（強）、American Pie（社会批評・中）を明記。Without You／American Pie／Brand New Key／A Horse with No Name は発売1971年・1位ピーク1972年の年またぎ。</p>
+<article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Carole King — 「I Feel the Earth Move」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Tapestry』／2:59</p><p style="margin:8px 0 0">両A面US1位5週。非バラード。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Carole King — 「It's Too Late」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Tapestry』／3:54</p><p style="margin:8px 0 0">両A面US1位5週。バラード寄りの境界として数える。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Joni Mitchell — 「Carey」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Blue』／3:03</p><p style="margin:8px 0 0">US93位。非バラード。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Joni Mitchell — 「California」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Blue』／3:51</p><p style="margin:8px 0 0">非バラード寄りの境界。シングルチャート実績は未確認。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Taylor — 「You've Got a Friend」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Mud Slide Slim and the Blue Horizon』／4:29</p><p style="margin:8px 0 0">US1位・UK4位。バラード。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">James Taylor — 「Love Has Brought Me Around」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Mud Slide Slim and the Blue Horizon』／2:45</p><p style="margin:8px 0 0">非バラード。シングル2曲ともバラードのため組み替え。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rod Stewart — 「Maggie May」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Every Picture Tells a Story』／5:51</p><p style="margin:8px 0 0">英米1位5週。非バラード・政治色なし。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Rod Stewart — 「Every Picture Tells a Story」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Every Picture Tells a Story』／6:00</p><p style="margin:8px 0 0">非バラード。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cat Stevens — 「Peace Train」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Teaser and the Firecat』／4:14</p><p style="margin:8px 0 0">US7位。政治色中（平和希求）と明記。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Cat Stevens — 「Moonshadow」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Teaser and the Firecat』／2:49</p><p style="margin:8px 0 0">US30位・UK22位。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elton John — 「Tiny Dancer」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Madman Across the Water』／6:16</p><p style="margin:8px 0 0">US41位。バラード。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elton John — 「Madman Across the Water」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Madman Across the Water』／5:58</p><p style="margin:8px 0 0">非〜境界。Levonはバラード寄りのため回避。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Paul McCartney — 「Uncle Albert/Admiral Halsey」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Ram』／4:56</p><p style="margin:8px 0 0">US1位。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Paul McCartney — 「Too Many People」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Ram』／4:11</p><p style="margin:8px 0 0">非バラード。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Harry Nilsson — 「Without You」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Nilsson Schmilsson』／3:21</p><p style="margin:8px 0 0">バラード。発売1971年・1位ピーク1972年2月（年またぎ明記）。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Harry Nilsson — 「Gotta Get Up」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Nilsson Schmilsson』／2:25</p><p style="margin:8px 0 0">非バラード。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Don McLean — 「American Pie」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル／8:37</p><p style="margin:8px 0 0">発売1971年・1位ピーク1972年1月（年またぎ明記）。社会批評色・中と明記。シングル版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Melanie — 「Brand New Key」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル／2:28</p><p style="margin:8px 0 0">US1位は1971年末〜1972年初（年またぎ明記）。シングル版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">John Denver — 「Take Me Home, Country Roads」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル／3:11</p><p style="margin:8px 0 0">US2位。シングル版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">America — 「A Horse with No Name」</h3><p style="margin:0;color:var(--muted);font-size:13px">シングル／4:13</p><p style="margin:8px 0 0">1971年英国シングル扱い（英初版アルバム未収録・米盤1972年1月）。US1位は1972年3月（年またぎ明記）。シングル版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">John Lennon — 「Imagine」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Imagine』／3:08</p><p style="margin:8px 0 0">バラード。政治色強と明記。Hiro承認で追加。選出アルバム収録版。 YouTube再生回数は未確認。</p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">John Lennon — 「Oh Yoko!」</h3><p style="margin:0;color:var(--muted);font-size:13px">アルバム『Imagine』／4:21</p><p style="margin:8px 0 0">Hiro承認で追加。選出アルバム収録版。 YouTube再生回数は未確認。</p></article></section>
+<section><h2>落選曲と理由</h2>
+<p>Van Morrison『Tupelo Honey』の2曲（Wild Night／I Wanna Roo You）は追加予定だったが、Spotify／YouTube Musicともカタログ自体がなくHiro決定で外し、22曲で確定した。代用音源では埋めていない。</p>
+<p>Bread「If」（US4位）はバラード枠不足で落選。Graham Nash「Chicago」「Military Madness」、David Crosby「What Are Their Names」は政治色強、John Prine「Sam Stone」は政治色中〜強で見送り。Stephen Stills 2、Carly Simon『Anticipation』、Loggins and Messina『Sittin' In』は入替候補として記録。George Harrison「Bangla Desh」、Ringo Starr「It Don't Come Easy」、Bill Withers「Ain't No Sunshine」、Joan Baez「The Night They Drove Old Dixie Down」はYEARS &amp; HITS救済候補。Neil Youngは1971年スタジオ盤がなく、『Harvest』（1972年2月）とともに1972年へ温存。</p></section>
+<section><h2>TSV</h2>
+<pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:16px 18px;overflow:auto">GENRE	ARTIST	ALBUM	TRACK
+WEST COAST AOR & SINGER-SONGWRITER	Carole King	Tapestry	I Feel the Earth Move
+WEST COAST AOR & SINGER-SONGWRITER	Carole King	Tapestry	It's Too Late
+WEST COAST AOR & SINGER-SONGWRITER	Joni Mitchell	Blue	Carey
+WEST COAST AOR & SINGER-SONGWRITER	Joni Mitchell	Blue	California
+WEST COAST AOR & SINGER-SONGWRITER	James Taylor	Mud Slide Slim and the Blue Horizon	You've Got a Friend
+WEST COAST AOR & SINGER-SONGWRITER	James Taylor	Mud Slide Slim and the Blue Horizon	Love Has Brought Me Around
+WEST COAST AOR & SINGER-SONGWRITER	Rod Stewart	Every Picture Tells a Story	Maggie May
+WEST COAST AOR & SINGER-SONGWRITER	Rod Stewart	Every Picture Tells a Story	Every Picture Tells a Story
+WEST COAST AOR & SINGER-SONGWRITER	Cat Stevens	Teaser and the Firecat	Peace Train
+WEST COAST AOR & SINGER-SONGWRITER	Cat Stevens	Teaser and the Firecat	Moonshadow
+WEST COAST AOR & SINGER-SONGWRITER	Elton John	Madman Across the Water	Tiny Dancer
+WEST COAST AOR & SINGER-SONGWRITER	Elton John	Madman Across the Water	Madman Across the Water
+WEST COAST AOR & SINGER-SONGWRITER	Paul McCartney	Ram	Uncle Albert/Admiral Halsey
+WEST COAST AOR & SINGER-SONGWRITER	Paul McCartney	Ram	Too Many People
+WEST COAST AOR & SINGER-SONGWRITER	Harry Nilsson	Nilsson Schmilsson	Without You
+WEST COAST AOR & SINGER-SONGWRITER	Harry Nilsson	Nilsson Schmilsson	Gotta Get Up
+WEST COAST AOR & SINGER-SONGWRITER	Don McLean	American Pie (single)	American Pie
+WEST COAST AOR & SINGER-SONGWRITER	Melanie	Brand New Key (single)	Brand New Key
+WEST COAST AOR & SINGER-SONGWRITER	John Denver	Take Me Home, Country Roads (single)	Take Me Home, Country Roads
+WEST COAST AOR & SINGER-SONGWRITER	America	A Horse with No Name (single)	A Horse with No Name
+WEST COAST AOR & SINGER-SONGWRITER	John Lennon	Imagine	Imagine
+WEST COAST AOR & SINGER-SONGWRITER	John Lennon	Imagine	Oh Yoko!
+</pre></section>
+
+<footer>発売年・チャートは出典URLで検証。1970年代はチャート中心（Hiro決定2026-12-12）のためYouTube再生回数は全曲未確認と明記し、第三者集計では埋めていない。Spotifyプレイリストへのリンクは載せていない。</footer>
+</div>
+</body>
+</html>
