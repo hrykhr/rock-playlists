@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>1971 LIVE MASTERPIECES 候補一覧</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="year-line"><span class="year">1971</span><span class="year-sub">Rock / Metal Playlist Selection</span></div>
+  <h1>候補一覧<span class="en">LIVE MASTERPIECES</span></h1>
+  <p class="lead">候補を検証し、<strong>ライヴ盤10枚×2曲＝20曲</strong>に確定した。バラード厳密0/20＝0%、境界込み最大2/20＝10%。20分超の曲はなし。</p>
+</header>
+
+<section><h2>選出の流れ — 概要</h2>
+<p>1971年 LIVE MASTERPIECES はライヴ盤専用の特別枠で、完全アルバム単位・各2曲。最低枚数の縛りはなく（1枚でも可、なければ選出なし）、無理に埋めない。歴史的重要性は2ソース以上の裏付けを必須とし、発売年は録音年ではなく初発売年で1971年を2ソース＋出典URLで裏付けた。ベスト盤・コンピレーション盤は対象外。スタジオ混入がある盤は明示して選曲で回避し、同一アーティストの同年スタジオ盤との併存は可とした。絶対除外（ラップ／ヒップホップ、ミクスチャー／ニューメタル、トランス／エレクトロニカ）に該当する候補はなかった。Hiro希望リストに1971年盤はなく、ベンチマークは『At Fillmore East』（1971）。</p>
+<p>確定は<strong>アルバム10枚×2曲＝20曲</strong>（1970年と同じ形）。ロック本命にソウル／ブルースの金字塔（Aretha Franklin／B.B. King）を加えた構成で、Hiro承認済み。バラードは厳密0/20＝0%。境界としてTeach Your Children（フォーク寄り）とThe Thrill Is Gone（スローブルース）を含めても最大2/20＝10%で、2割以下に収まる。20分超の曲はなく、最長はElton Johnのメドレー18:20。政治色の強い選曲はなく、Respectの公民権的含意のみ境界として明記する。人気指標は当時チャート中心で、YouTube再生回数は全曲未確認。</p>
+<p>既出回避：1971年既出6ジャンル122曲と曲重複なし（Chicago「Lowdown」はジャンル2と重複のため回避）。Teach Your Childrenは1970年棚の曲で1971年既出曲ではない。曲順は1971年現行の並び（アルファベット順は次の年から）。合計尺は約2時間35分。</p></section>
+<section><h2>確定の経緯</h2>
+<p>推奨案20曲（アルバム10枚×2曲）を<strong>Hiro承認でそのまま確定</strong>した。ゲートの論点は枚数と境界の線引きで、S級は十分に揃い、A級入替候補も厚かった。ソウル／ブルース枠はAretha Franklin＋B.B. Kingまでとし、James Brown／Ike &amp; Tina TurnerはA級入替候補として記録した。日本盤（タイガース／モップス）は採用していない。</p>
+<p>境界の許容点として明記する：Emerson, Lake &amp; Palmer『Pictures at an Exhibition』の組曲トラック分割は便宜的、Elton John『17-11-70』はラジオ生放送録音（観客あり）、Free『Free Live!』は最終曲のみスタジオ録音（選曲回避済み）、Chicago『Chicago at Carnegie Hall』は批評に賛否がある。いずれも明示の上で採用した。</p>
+<p>20分超は避ける方針で、Allman Brothers Band「Whipping Post」（23:03）とHumble Pie「Gilded Splinters」（23:25）は入れていない。15分超はElton Johnのメドレー（18:20）のみ。政治曲（CSNY「Ohio」「Southern Man」、Chicago「It Better End Soon」等）は選曲で回避し、Respectの公民権的含意のみ境界として明記した。</p></section>
+<section><h2>最終選出 — アルバム10枚</h2><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">The Allman Brothers Band『At Fillmore East』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年7月発売。米13位。議会図書館National Recording Registry登録、Rolling Stone史上最高ライヴ盤2位とされるベンチマーク盤。選出曲：Statesboro Blues（4:17）／In Memory of Elizabeth Reed（13:04）。Whipping Post（23:03）は20分超のため回避。In Memory of Elizabeth Reedには編集接合がある。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://parade.com/news/1971-allman-brothers-album-ranked-no-1-greatest-live-album-of-all-time" target="_blank" rel="noopener">出典1</a> <a href="https://www.discogs.com/release/15935743-The-Allman-Brothers-Band-The-Allman-Brothers-Band-At-Fillmore-East" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Crosby, Stills, Nash &amp; Young『4 Way Street』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年4月発売。米1位・英5位。AllMusic「金字塔」評。選出曲：Teach Your Children（2:46、フォーク寄りのためバラード境界として数える）／Carry On（13:06）。政治曲Ohio／Southern Manは選曲で回避した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/4_Way_Street" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/4-way-street-mw0000677989" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Humble Pie『Performance: Rockin' the Fillmore』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年秋発売（発売月は9月／10月／11月の異説あり、年は1971で一致）。米21位・英32位、初のゴールド。選出曲：Four Day Creep（3:46）／I Don't Need No Doctor（9:15、編集シングル米73位）。Gilded Splinters（23:25）は20分超のため回避。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Performance:_Rockin%27_the_Fillmore" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/release/performance-rockin-the-fillmore-the-complete-recordings-mr0004025646" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Free『Free Live!』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年6月発売（9月説もあり、年は一致）。英4位・米89位。AllMusic「70年代最高のライヴ盤の一つ」。最終曲のみスタジオ録音のため選曲で回避した。選出曲：All Right Now（6:24）／Fire and Water（3:56）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Free_Live!" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/free-live%21-mw0000202193" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Johnny Winter『Live Johnny Winter And』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年3月発売。米40位・英20位、唯一のゴールド。Christgau「ライヴ盤はこうあるべき」。選出曲：Jumpin' Jack Flash（4:26、シングル米89位）／Mean Town Blues（8:59）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_Johnny_Winter_And" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/mw0000202543" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Emerson, Lake &amp; Palmer『Pictures at an Exhibition』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年11月英発売（米1972年1月）。英3位・米10位。1001 Albums収録。組曲のトラック分割は便宜的なものである点を明記する。PROGRESSIVE ROCK棚では対象外とし本棚で採用（同年スタジオ盤『Tarkus』と併存可）。選出曲：The Great Gates of Kiev（6:27）／Nutrocker（4:33、アンコール曲）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Pictures_at_an_Exhibition_(Emerson,_Lake_%26_Palmer_album)" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/mw0000189897" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Chicago『Chicago at Carnegie Hall』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年10月発売。米3位。4枚組最多売級、Trendsetter賞。批評は賛否がある点を明記する。選出曲：25 or 6 to 4（6:37）／Beginnings（6:42）。政治曲It Better End Soon等は選曲で回避。Lowdownは既出ジャンル2（ARENA ROCK）と重複するため回避した。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Chicago_at_Carnegie_Hall" target="_blank" rel="noopener">出典1</a> <a href="https://chicagotheband.com/js_albums/chicago-at-carnegie-hall/" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Elton John『17-11-70』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年4月発売。米11位・英20位。ラジオ生放送録音（観客あり）である点を明記する。選出曲：Take Me to the Pilot（6:43）／Burn Down the Mission〜My Baby Left Me〜Get Back（18:20、本人「自分のベスト・ライヴ演奏」。確定20曲中の最長）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/17-11-70" target="_blank" rel="noopener">出典1</a> <a href="https://www.eltonjohn.com/stories/ten-things-you-didnt-know-about-17-11-70" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">Aretha Franklin『Aretha Live at Fillmore West』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年5月発売。米7位・R&amp;B1位、ゴールド。PopMatters「ライヴ盤の金字塔」。選出曲：Respect（3:53、公民権的含意は政治色境界として明記）／Spirit in the Dark (Reprise with Ray Charles)（8:38）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Aretha_Live_at_Fillmore_West" target="_blank" rel="noopener">出典1</a> <a href="https://www.popmatters.com/aretha-franklin-live-at-fillmore-west-2495692068.html" target="_blank" rel="noopener">出典2</a></p></article><article style="background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:12px 0"><h3 style="margin:0 0 4px">B.B. King『Live in Cook County Jail』</h3><p style="margin:0;color:var(--muted);font-size:13px">S・最終選出／アルバム2曲</p><p style="margin:8px 0 0">1971年1月発売。米25位・R&amp;B1位。Rolling Stone 500選499位、Blues Hall of Fame。刑務所録音の先駆例。選出曲：How Blue Can You Get?（5:09）／The Thrill Is Gone（5:21、スローブルースのためバラード境界として数える）。</p><p style="margin:8px 0 0;font-size:13px"><a href="https://en.wikipedia.org/wiki/Live_in_Cook_County_Jail" target="_blank" rel="noopener">出典1</a> <a href="https://www.udiscovermusic.com/stories/rediscover-live-in-cook-county-jail/" target="_blank" rel="noopener">出典2</a></p></article></section>
+<section><h2>境界判定</h2>
+<p><strong>バラード</strong>は厳密0/20＝0%。境界はTeach Your Children（Crosby, Stills, Nash &amp; Young、フォーク寄り）とThe Thrill Is Gone（B.B. King、スローブルース）の2曲で、含めても最大2/20＝10%。同一アルバム2曲ともバラードにはしていない。</p>
+<p><strong>政治色</strong>：強い選曲はない。Respect（Aretha Franklin）の公民権的含意のみ境界として明記する。CSNY「Ohio」「Southern Man」、Chicago「It Better End Soon」等は選曲で回避した。</p>
+<p><strong>20分超</strong>：Whipping Post（23:03）、Gilded Splinters（23:25）は除外。確定20曲に20分超はなく、最長はElton Johnのメドレー18:20（15分超はこの1曲のみ）。</p>
+<p><strong>盤の性格</strong>：Free『Free Live!』最終曲のみスタジオ録音（選曲回避）、Elton John『17-11-70』はラジオ生放送録音（観客あり）、Emerson, Lake &amp; Palmer『Pictures at an Exhibition』の組曲トラック分割は便宜的、Chicago『Chicago at Carnegie Hall』は批評賛否あり。いずれも明示の上で採用。</p>
+<p><strong>表記揺れ・未確認</strong>：発売月の異説はHumble Pie（9月／10月／11月）、Free（6月／9月）。年は1971で一致。Muddy Waters盤・モップス『雷舞』のチャートは未確認。YouTube再生回数は全曲未確認。</p></section>
+<section><h2>A級入替候補と落選理由</h2>
+<p><strong>A級・入替候補（理由付き）</strong>：Grateful Dead『Grateful Dead』（Skull and Roses、1971年9月、米25位、初のゴールド。Bertha／Playing in the Band。ジャムバンド境界、オーバーダブあり、<a href="https://en.wikipedia.org/wiki/Grateful_Dead_(album)" target="_blank" rel="noopener">出典</a>）。Ike &amp; Tina Turner『What You Hear Is What You Get』（1971年7月、米25位・ソウル7位、ゴールド。Honky Tonk Women／I Want to Take You Higher。Proud Maryは3分割収録。同年欧州盤『Live in Paris』もあり、<a href="https://en.wikipedia.org/wiki/What_You_Hear_Is_What_You_Get_–_Live_at_Carnegie_Hall" target="_blank" rel="noopener">出典</a>）。Taste『Live Taste』（1971年2月、英14位。Same Old Story／Sugar Mama。同年『Live at the Isle of Wight』もあり年表記に異説、どちらか1枚、<a href="https://en.wikipedia.org/wiki/Live_Taste" target="_blank" rel="noopener">出典</a>）。Traffic『Welcome to the Canteen』（1971年9月、米26位。Dear Mr. Fantasy／Gimme Some Lovin'。契約消化盤で名盤リスト級の裏付けが弱い、<a href="https://en.wikipedia.org/wiki/Welcome_to_the_Canteen" target="_blank" rel="noopener">出典1</a> <a href="https://www.allmusic.com/album/welcome-to-the-canteen-mw0000651895" target="_blank" rel="noopener">出典2</a>）。Colosseum『Colosseum Live』（1971年、英17位。Walking in the Park／Lost Angeles。ジャズロック境界、<a href="https://en.wikipedia.org/wiki/Colosseum_Live" target="_blank" rel="noopener">出典</a>）。James Brown『Revolution of the Mind』（1971年12月、米39位・R&amp;B7位。Sex Machine等。ソウル／ファンク境界、1970年もJames Brownは見送り、<a href="https://www.allmusic.com/album/MW0000094861" target="_blank" rel="noopener">出典1</a> <a href="https://news.umgcatalog.com/james-brown-live-apollo-turns-50/" target="_blank" rel="noopener">出典2</a>）。Hot Tuna『First Pull Up, Then Pull Down』（1971年6月、米43位。Been So Long／Candy Man）。Muddy Waters『Live (At Mr. Kelly's)』（1971年10月、チャート未確認。Country Boy／Blow Wind Blow。Mannish Boy未収録）。Tom Jones『Live at Caesars Palace』（1971年11月、米43位・英27位。ラスベガス／ポップ境界）。日本盤：モップス『雷舞』（1971年10月5日、チャート未確認）、タイガース『サウンズ・イン・コロシアム』（1971年2月20日・国内3位）、『フィナーレ』（1971年7月10日・国内10位）。GS境界。</p>
+<p><strong>落選・対象外（理由）</strong>：Mountain『Flowers of Evil』はA面スタジオ／B面ライヴの半分ライヴで、ライヴ側2曲には24:27のDream Sequenceが必須のため対象外。James Brown『Super Bad』はスタジオ録音＋拍手オーバーダブのフェイク・ライヴのため対象外。Merle Haggard『The Land of Many Churches』はゴスペル中心・複数教会録音でカントリー境界、発売月・順位に異説あり。</p>
+<p><strong>1972年側（初発売年ルールで対象外）</strong>：Rory Gallagher『Live! in Europe』（1972年5月、UK9位）、The Band『Rock of Ages』（1972年8月、米6位）、Cream『Live Cream Volume II』（1972年）、Procol Harum『Live with Edmonton Symphony』（1972年4月、米5位）、King Crimson『Earthbound』（1972年）、Velvet Underground『Live at Max's Kansas City』（1972年）、Mountain『Live: The Road Goes Ever On』（1972年）。</p>
+<p><strong>1971年公式ライヴ盤なし確認</strong>：Led Zeppelin、Deep Purple、Black Sabbath、Uriah Heep、Jethro Tull、Grand Funk、Santana、Jefferson Airplane本体、Yes、Genesis、Pink Floyd、Elvis Presley、Sly &amp; the Family Stone、Doors、MC5、Stooges、Can、はっぴいえんど、フラワー・トラヴェリン・バンド。Moody Blues／Focus／Golden Earringは未確認として断定しない。</p></section>
+<section><h2>TSV</h2>
+<pre style="white-space:pre-wrap;background:var(--surface);border:1px solid var(--line);padding:16px 18px;overflow:auto">GENRE	ARTIST	ALBUM	YEAR
+LIVE	The Allman Brothers Band	At Fillmore East	1971
+LIVE	Crosby, Stills, Nash &amp; Young	4 Way Street	1971
+LIVE	Humble Pie	Performance: Rockin' the Fillmore	1971
+LIVE	Free	Free Live!	1971
+LIVE	Johnny Winter	Live Johnny Winter And	1971
+LIVE	Emerson, Lake &amp; Palmer	Pictures at an Exhibition	1971
+LIVE	Chicago	Chicago at Carnegie Hall	1971
+LIVE	Elton John	17-11-70	1971
+LIVE	Aretha Franklin	Aretha Live at Fillmore West	1971
+LIVE	B.B. King	Live in Cook County Jail	1971
+</pre></section>
+
+<footer>発売年・チャートは出典URLで検証。1970年代はチャート中心（Hiro決定2026-12-12）のためYouTube再生回数は全曲未確認と明記し、第三者集計では埋めていない。Spotifyプレイリストへのリンクは載せていない。</footer>
+</div>
+</body>
+</html>
