@@ -1,0 +1,156 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>1971 YEARS & HITS 候補一覧</title><style>
+  :root{
+    --bg:#f3f2ef;
+    --surface:#ffffff;
+    --surface-2:#eceae6;
+    --ink:#191817;
+    --ink-2:#4b4844;
+    --muted:#76716b;
+    --line:#ddd9d2;
+    --line-strong:#191817;
+    --accent:#b91c1c;
+    --accent-ink:#ffffff;
+    --accent-soft:#fdecec;
+    --gold:#8a6d1b;
+    --gold-bg:#f7ecd0;
+    --silver:#5b5f66;
+    --silver-bg:#e8eaed;
+    --bronze:#7c4a1e;
+    --bronze-bg:#f3e2d3;
+    --warn-bg:#fff7e6;
+    --warn-line:#e3c878;
+    --warn-ink:#5c4a12;
+    --shadow:0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#131211;
+      --surface:#1e1d1b;
+      --surface-2:#262422;
+      --ink:#f0ede8;
+      --ink-2:#c9c4bb;
+      --muted:#9a958c;
+      --line:#35322e;
+      --line-strong:#f0ede8;
+      --accent:#e5484d;
+      --accent-soft:#3a1d1e;
+      --gold:#e3c878;
+      --gold-bg:#332b14;
+      --silver:#c3c8cf;
+      --silver-bg:#2a2d31;
+      --bronze:#e0a878;
+      --bronze-bg:#33241a;
+      --warn-bg:#2e2712;
+      --warn-line:#6b5a22;
+      --warn-ink:#e8d48a;
+      --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:"Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size:15px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent); text-underline-offset:3px}
+  a:hover{text-decoration-thickness:2px}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 20px 64px}
+
+  header{padding:40px 0 0}
+  .year-line{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .year{font-family:"Oswald",sans-serif;font-weight:700;font-size:64px;line-height:.95;letter-spacing:.01em}
+  .year-sub{font-family:"Oswald",sans-serif;font-weight:600;font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  h1{margin:10px 0 0;font-size:clamp(26px,4.6vw,40px);line-height:1.25;font-weight:900;letter-spacing:.01em}
+  h1 .en{display:block;font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.06em;font-size:.62em;color:var(--ink-2);margin-top:6px}
+  .lead{margin:16px 0 0;color:var(--ink-2);max-width:46em;font-size:15.5px}
+  .lead strong{color:var(--ink)}
+
+  .flow{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--line-strong);box-shadow:var(--shadow);padding:20px 20px 18px}
+  .flow h2{margin:0 0 14px;font-size:13px;letter-spacing:.14em;font-weight:900}
+  .flow-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .step{padding:0 14px;border-left:1px solid var(--line)}
+  .step:first-child{padding-left:0;border-left:none}
+  .step .num{font-family:"Oswald",sans-serif;font-weight:700;font-size:34px;line-height:1}
+  .step .num small{font-size:16px;color:var(--muted);font-weight:600}
+  .step .label{margin-top:6px;font-weight:700;font-size:13.5px;line-height:1.5}
+  .step .note{margin-top:2px;color:var(--muted);font-size:12.5px;line-height:1.55}
+  .step.final .num{color:var(--accent)}
+  @media (max-width:760px){
+    .flow-steps{grid-template-columns:1fr 1fr}
+    .step{padding:10px 12px 10px 0;border-left:none;border-top:1px solid var(--line)}
+    .step:nth-child(-n+2){border-top:none;padding-top:0}
+    .step:nth-child(even){padding-left:14px;border-left:1px solid var(--line)}
+  }
+
+  section{margin-top:44px}
+  .sec-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:2px solid var(--line-strong);padding-bottom:10px}
+  .sec-no{font-family:"Oswald",sans-serif;font-weight:700;font-size:15px;color:var(--accent);letter-spacing:.08em}
+  .sec-head h2{margin:0;font-size:clamp(20px,3.4vw,26px);font-weight:900;line-height:1.3}
+  .sec-head .count{margin-left:auto;font-family:"Oswald",sans-serif;font-weight:600;font-size:14px;color:var(--muted);letter-spacing:.06em;white-space:nowrap}
+  .sec-desc{margin:12px 0 0;color:var(--ink-2);max-width:52em}
+  .sec-desc strong{color:var(--ink)}
+
+  .table-card{margin-top:16px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  thead th{background:var(--surface-2);text-align:left;font-size:12px;letter-spacing:.1em;font-weight:900;padding:10px 14px;border-bottom:1px solid var(--line);white-space:nowrap;color:var(--ink-2)}
+  tbody td{padding:14px;border-bottom:1px solid var(--line);vertical-align:top}
+  tbody tr:last-child td{border-bottom:none}
+  .artist{font-weight:900;font-size:15px;line-height:1.4}
+  .album{font-weight:700;font-size:15px;line-height:1.4}
+  .album .formal{display:block;margin-top:4px;font-weight:500;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .date{font-family:"Oswald",sans-serif;font-weight:600;letter-spacing:.03em;white-space:nowrap;font-size:14.5px}
+  .basis{color:var(--ink-2);line-height:1.7}
+  .basis strong{color:var(--ink)}
+  .sources{display:flex;flex-direction:column;gap:2px;min-width:132px}
+  .sources a{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:4px 0;font-size:13px;font-weight:700;text-decoration:none;line-height:1.35}
+  .sources a:hover{text-decoration:underline}
+  .sources a::after{content:"↗";font-size:11px;opacity:.7}
+  .no-cell{font-family:"Oswald",sans-serif;font-weight:700;color:var(--muted);font-size:15px}
+
+  .badge{display:inline-block;font-family:"Oswald",sans-serif;font-weight:700;font-size:13px;letter-spacing:.08em;padding:2px 10px;border-radius:999px;line-height:1.6;white-space:nowrap}
+  .badge-s{background:var(--accent);color:var(--accent-ink)}
+  .badge-a{background:var(--gold-bg);color:var(--gold)}
+  .badge-b{background:var(--silver-bg);color:var(--silver)}
+  .badge-down{background:var(--bronze-bg);color:var(--bronze)}
+
+  .flag{display:block;margin-top:8px;background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);font-size:12.5px;line-height:1.6;padding:7px 10px;border-radius:6px;font-weight:500}
+  .flag b{font-weight:900}
+
+  .group-row td{background:var(--surface-2);font-weight:900;font-size:12.5px;letter-spacing:.1em;padding:8px 14px;color:var(--ink-2)}
+
+  @media (max-width:760px){
+    .year{font-size:48px}
+    header{padding-top:28px}
+    .table-card{border:none;box-shadow:none;background:transparent;overflow:visible}
+    table, thead, tbody, tr, td{display:block;width:100%}
+    thead{display:none}
+    tbody tr{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:12px;padding:6px 2px}
+    tbody td{border-bottom:1px dashed var(--line);padding:10px 14px}
+    tbody td:last-child{border-bottom:none}
+    td::before{content:attr(data-label);display:block;font-size:11px;letter-spacing:.12em;font-weight:900;color:var(--muted);margin-bottom:4px}
+    td.no-cell::before, td.rank-cell::before{margin-bottom:2px}
+    .no-cell{font-size:13px}
+    .group-row td{margin:18px 0 10px;border:1px solid var(--line);box-shadow:none}
+    .group-row td::before{display:none}
+    .sources{min-width:0}
+    .date{white-space:normal}
+  }
+
+  .notes{margin-top:16px;display:grid;gap:12px}
+  .note-card{background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);padding:16px 18px}
+  .note-card h3{margin:0 0 6px;font-size:15px;font-weight:900}
+  .note-card h3 .who{color:var(--accent)}
+  .note-card p{margin:0;color:var(--ink-2)}
+  .note-card p strong{color:var(--ink)}
+
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);font-size:12.5px;line-height:1.7}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+</style><style>table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{background:var(--surface-2)}</style></head><body><div class="wrap"><header><div class="year-line"><span class="year">1971</span><span class="year-sub">YEARS &amp; HITS</span></div><h1>1971 YEARS & HITS 候補一覧</h1></header><p class="lead">完全シングル中心25曲。他棚142曲と重複除外し、こぼれた名曲を救う棚。候補プール約80曲から、救済前提・ロック中心・バラード割合・政治色で絞り、Hiro承認で確定。バラード厳密4/25＝16%（Wild Horses／Just My Imagination／Ain't No Sunshine／How Can You Mend a Broken Heart）。</p>
+<section><h2>確定25曲</h2><table><tr><th>#</th><th>アーティスト</th><th>曲</th><th>シングル発売</th><th>US/UK最高位</th><th>長さ</th><th>備考</th><th>出典</th></tr><tr><td>1</td><td>Led Zeppelin</td><td>Stairway to Heaven</td><td>シングルなし（アルバム1971-11-08）</td><td>圏外／—</td><td>8:02</td><td>救済本命、バラード境界</td><td><a href="https://en.wikipedia.org/wiki/Stairway_to_Heaven">出典</a></td></tr><tr><td>2</td><td>Alice Cooper</td><td>I&#x27;m Eighteen</td><td>1970-11（英1971-04）</td><td>21／圏外</td><td>2:59</td><td>境界年</td><td><a href="https://en.wikipedia.org/wiki/I%27m_Eighteen">出典</a></td></tr><tr><td>3</td><td>The Doors</td><td>Riders on the Storm</td><td>1971-06</td><td>14／22</td><td>シングル4:35／アルバム7:14</td><td>シングル版指定</td><td><a href="https://en.wikipedia.org/wiki/Riders_on_the_Storm">出典</a></td></tr><tr><td>4</td><td>The Rolling Stones</td><td>Wild Horses</td><td>1971-06（米のみ）</td><td>28／—</td><td>5:38</td><td>バラード</td><td><a href="https://en.wikipedia.org/wiki/Wild_Horses_(The_Rolling_Stones_song)">出典</a></td></tr><tr><td>5</td><td>CCR</td><td>Have You Ever Seen the Rain</td><td>1971-01</td><td>8／36</td><td>2:39</td><td>アルバム1970年境界</td><td><a href="https://en.wikipedia.org/wiki/Have_You_Ever_Seen_the_Rain">出典</a></td></tr><tr><td>6</td><td>Three Dog Night</td><td>Joy to the World</td><td>1971-02</td><td>1／24</td><td>シングル3:17</td><td>年間US1位</td><td><a href="https://en.wikipedia.org/wiki/Joy_to_the_World_(Three_Dog_Night_song)">出典</a></td></tr><tr><td>7</td><td>Janis Joplin</td><td>Me and Bobby McGee</td><td>1971-01-12</td><td>1／未確認</td><td>シングル4:09</td><td>没後1位、年間11位</td><td><a href="https://en.wikipedia.org/wiki/Me_and_Bobby_McGee">出典</a></td></tr><tr><td>8</td><td>George Harrison</td><td>My Sweet Lord</td><td>米1970-11／英1971-01</td><td>1／1</td><td>4:39</td><td>境界年、UK年間1位、宗教色</td><td><a href="https://en.wikipedia.org/wiki/My_Sweet_Lord">出典</a></td></tr><tr><td>9</td><td>Paul McCartney</td><td>Another Day</td><td>1971-02-19</td><td>5／2</td><td>3:41</td><td>ソロ初シングル</td><td><a href="https://en.wikipedia.org/wiki/Another_Day_(Paul_McCartney_song)">出典</a></td></tr><tr><td>10</td><td>Ringo Starr</td><td>It Don&#x27;t Come Easy</td><td>1971-04-09</td><td>4／4</td><td>3:00</td><td></td><td><a href="https://en.wikipedia.org/wiki/It_Don%27t_Come_Easy">出典</a></td></tr><tr><td>11</td><td>George Harrison</td><td>What Is Life</td><td>1971-02-15</td><td>10／—</td><td>4:18</td><td>アルバム1970年境界</td><td><a href="https://en.wikipedia.org/wiki/What_Is_Life">出典</a></td></tr><tr><td>12</td><td>Dawn</td><td>Knock Three Times</td><td>1970-11</td><td>1／1</td><td>2:57</td><td>境界年、年間US10位・UK4位</td><td><a href="https://en.wikipedia.org/wiki/Knock_Three_Times">出典</a></td></tr><tr><td>13</td><td>Middle of the Road</td><td>Chirpy Chirpy Cheep Cheep</td><td>UK1971-01-15</td><td>—／1</td><td>2:56</td><td>バブルガム色、UK年間3位</td><td><a href="https://en.wikipedia.org/wiki/Chirpy_Chirpy_Cheep_Cheep">出典</a></td></tr><tr><td>14</td><td>Dave and Ansell Collins</td><td>Double Barrel</td><td>UK1970-08／US1971-05</td><td>22／1</td><td>2:44</td><td>レゲエ</td><td><a href="https://en.wikipedia.org/wiki/Double_Barrel_(song)">出典</a></td></tr><tr><td>15</td><td>The Temptations</td><td>Just My Imagination</td><td>1971-01-14</td><td>1／8</td><td>3:54</td><td>バラード、年間9位</td><td><a href="https://en.wikipedia.org/wiki/Just_My_Imagination_(Running_Away_with_Me)">出典</a></td></tr><tr><td>16</td><td>Bill Withers</td><td>Ain&#x27;t No Sunshine</td><td>1971-07</td><td>3／圏外</td><td>2:04</td><td>バラード、年間23位</td><td><a href="https://en.wikipedia.org/wiki/Ain%27t_No_Sunshine">出典</a></td></tr><tr><td>17</td><td>Isaac Hayes</td><td>Theme from Shaft</td><td>1971-09-30</td><td>1／4</td><td>シングル3:15／アルバム4:34</td><td>シングル版指定推奨</td><td><a href="https://en.wikipedia.org/wiki/Theme_from_Shaft">出典</a></td></tr><tr><td>18</td><td>Sly &amp; The Family Stone</td><td>Family Affair</td><td>1971-10〜11</td><td>1／15</td><td>3:05</td><td>社会色・中</td><td><a href="https://en.wikipedia.org/wiki/Family_Affair_(Sly_and_the_Family_Stone_song)">出典</a></td></tr><tr><td>19</td><td>Marvin Gaye</td><td>What&#x27;s Going On</td><td>1971-01</td><td>2／圏外</td><td>シングル3:40</td><td>政治・社会色・強、Hiro承認</td><td><a href="https://en.wikipedia.org/wiki/What%27s_Going_On_(song)">出典</a></td></tr><tr><td>20</td><td>Aretha Franklin</td><td>Rock Steady</td><td>1971-10-11</td><td>9／未確認</td><td>3:15</td><td>アルバム1972年</td><td><a href="https://en.wikipedia.org/wiki/Young,_Gifted_and_Black">出典</a></td></tr><tr><td>21</td><td>Ike &amp; Tina Turner</td><td>Proud Mary</td><td>1971-01-14</td><td>4／未確認</td><td>シングル3:15／アルバム4:48</td><td>シングル版指定推奨</td><td><a href="https://en.wikipedia.org/wiki/Proud_Mary">出典</a></td></tr><tr><td>22</td><td>Tom Jones</td><td>She&#x27;s a Lady</td><td>1971-01</td><td>2／13</td><td>2:53</td><td>年間25位</td><td><a href="https://en.wikipedia.org/wiki/She%27s_a_Lady">出典</a></td></tr><tr><td>23</td><td>Cher</td><td>Gypsys, Tramps &amp; Thieves</td><td>1971-09-01</td><td>1／4</td><td>2:36</td><td>物語歌</td><td><a href="https://en.wikipedia.org/wiki/Gypsys,_Tramps_%26_Thieves">出典</a></td></tr><tr><td>24</td><td>Bee Gees</td><td>How Can You Mend a Broken Heart</td><td>1971-05-28</td><td>1／圏外</td><td>3:57</td><td>バラード、年間5位</td><td><a href="https://en.wikipedia.org/wiki/How_Can_You_Mend_a_Broken_Heart">出典</a></td></tr><tr><td>25</td><td>Honey Cone</td><td>Want Ads</td><td>1971-03</td><td>1／未確認</td><td>シングル2:34</td><td>年間13位</td><td><a href="https://en.wikipedia.org/wiki/Want_Ads">出典</a></td></tr></table></section>
+<section><h2>境界判断</h2><ul><li>境界年6曲（I'm Eighteen／My Sweet Lord／Knock Three Times／Chirpy Chirpy Cheep Cheep／Have You Ever Seen the Rain／What Is Life）は1970年の境界例採用を前例に許容。</li><li>Stairway to Heavenは商業シングルなし・8:02のアルバム曲を救済例外として採用。</li><li>What's Going Onは政治・社会色・強と明記した上でHiro承認。</li><li>年間チャート出典: <a href="https://en.wikipedia.org/wiki/Billboard_Year-End_Hot_100_singles_of_1971">Billboard Year-End Hot 100 1971</a>／<a href="https://en.wikipedia.org/wiki/1971_in_British_music">1971 in British music</a></li></ul></section>
+<section><h2>落としたS級・入替候補</h2><ul><li>Carpenters「Superstar」: バラード割合で次点。</li><li>Jean Knight「Mr. Big Stuff」: Double Barrel入替候補だったが原案維持。</li><li>Al Green「Tired of Being Alone」、Diana Ross「I'm Still Waiting」、The Who「Behind Blue Eyes」: 枠・バラード・既出調整で落選。</li><li>Raiders「Indian Reservation」、Five Man Electrical Band「Signs」、John Lennon「Power to the People」、George Harrison「Bangla Desh」: 社会・政治色で除外。</li><li>Osmonds／Donny Osmond: ティーン・ポップ色と境界年で落選。Benny Hill／Clive Dunn: ノヴェルティ色で落選。</li></ul></section><footer><p>人気指標は当時チャート中心。YouTube再生回数は全曲未確認。Spotifyプレイリストへのリンクは載せていません。</p></footer></div></body></html>
